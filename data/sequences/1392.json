@@ -1,0 +1,859 @@
+{
+  "Metadata": {
+    "Game": "USUM",
+    "Name": "Shed Tail",
+    "Description": ""
+  },
+  "Data": [
+    {
+      "GrpNo": 0,
+      "GroupOptions": {},
+      "Commands": [
+        {
+          "Name": "CameraReset",
+          "StartFrame": 0,
+          "EndFrame": 0,
+          "Parameters": {
+            "move": 0
+          }
+        },
+        {
+          "Name": "GaugeDispAll",
+          "StartFrame": 0,
+          "EndFrame": 0,
+          "Parameters": {
+            "visible": 0
+          }
+        },
+        {
+          "Name": "EffSpBackColFlg",
+          "StartFrame": 0,
+          "EndFrame": 0,
+          "Parameters": {
+            "visible": 1,
+            "col": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha": 0.0
+          }
+        },
+        {
+          "Name": "Sound3DSetParam",
+          "StartFrame": 0,
+          "EndFrame": 0,
+          "Parameters": {
+            "priReduction": 0,
+            "panRange": 1.0,
+            "sonic": 11.30000019,
+            "interiaSize": 300.0,
+            "maxVolDist": 200.0,
+            "unitDist": 1800.0
+          }
+        },
+        {
+          "Name": "EffSpBackColSet",
+          "StartFrame": 1,
+          "EndFrame": 22,
+          "Parameters": {
+            "col": [
+              0.009,
+              0.027,
+              0.021
+            ],
+            "alpha": 0.72000003
+          }
+        },
+        {
+          "Name": "CameraMoveRelativePoke",
+          "StartFrame": 1,
+          "EndFrame": 44,
+          "Parameters": {
+            "poke": 0,
+            "node": 16,
+            "pos": [
+              360.0,
+              170.0,
+              800.0
+            ],
+            "trg": [
+              0.0,
+              30.0,
+              0.0
+            ],
+            "fov": 48.0,
+            "rate": 100,
+            "isFlip": 1,
+            "isScale": 0,
+            "isRot": 1,
+            "forceUpdate": 0,
+            "move": 1
+          }
+        },
+        {
+          "Name": "Sound3DPlay",
+          "StartFrame": 14,
+          "EndFrame": 14,
+          "Parameters": {
+            "file": 52,
+            "category": 12,
+            "player": -1,
+            "volume": 72,
+            "pan": 0,
+            "pitch": 15,
+            "debug": 0
+          }
+        },
+        {
+          "Name": "Sound3DMoveRelativePoke",
+          "StartFrame": 14,
+          "EndFrame": 14,
+          "Parameters": {
+            "trg": 0,
+            "node": 5,
+            "pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rate": 100
+          }
+        },
+        {
+          "Name": "CameraMoveRelativePoke",
+          "StartFrame": 45,
+          "EndFrame": 139,
+          "Parameters": {
+            "poke": 0,
+            "node": 16,
+            "pos": [
+              520.0,
+              320.0,
+              1140.0
+            ],
+            "trg": [
+              0.0,
+              35.0,
+              -60.0
+            ],
+            "fov": 53.0,
+            "rate": 100,
+            "isFlip": 1,
+            "isScale": 0,
+            "isRot": 1,
+            "forceUpdate": 0,
+            "move": 1
+          }
+        },
+        {
+          "Name": "Sound3DStop",
+          "StartFrame": 47,
+          "EndFrame": 47,
+          "Parameters": {
+            "fade": 4
+          }
+        },
+        {
+          "Name": "PokemonAttackMotion",
+          "StartFrame": 54,
+          "EndFrame": 54,
+          "Parameters": {
+            "alternate_timing?": 0,
+            "motion": 31
+          }
+        },
+        {
+          "Name": "CameraMoveRelativePoke",
+          "StartFrame": 140,
+          "EndFrame": 192,
+          "Parameters": {
+            "poke": 0,
+            "node": 16,
+            "pos": [
+              400.0,
+              210.0,
+              930.0
+            ],
+            "trg": [
+              0.0,
+              30.0,
+              0.0
+            ],
+            "fov": 48.0,
+            "rate": 100,
+            "isFlip": 1,
+            "isScale": 0,
+            "isRot": 1,
+            "forceUpdate": 0,
+            "move": 1
+          }
+        },
+        {
+          "Name": "EffSpBackColSet",
+          "StartFrame": 192,
+          "EndFrame": 214,
+          "Parameters": {
+            "col": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha": 0.0
+          }
+        },
+        {
+          "Name": "EffSpBackColFlg",
+          "StartFrame": 215,
+          "EndFrame": 215,
+          "Parameters": {
+            "visible": 0,
+            "col": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha": 0.0
+          }
+        },
+        {
+          "Name": "PokemonMoveReset",
+          "StartFrame": 217,
+          "EndFrame": 217,
+          "Parameters": {
+            "trg": 0
+          }
+        },
+        {
+          "Name": "PokemonMoveReset",
+          "StartFrame": 217,
+          "EndFrame": 217,
+          "Parameters": {
+            "trg": 1
+          }
+        },
+        {
+          "Name": "CameraReset",
+          "StartFrame": 219,
+          "EndFrame": 219,
+          "Parameters": {
+            "move": 0
+          }
+        },
+        {
+          "Name": "GaugeDispAll",
+          "StartFrame": 222,
+          "EndFrame": 222,
+          "Parameters": {
+            "visible": 1
+          }
+        }
+      ]
+    },
+    {
+      "GrpNo": 1,
+      "GroupOptions": {},
+      "Commands": [
+        {
+          "Name": "Sound3DSetParam",
+          "StartFrame": 0,
+          "EndFrame": 0,
+          "Parameters": {
+            "priReduction": 0,
+            "panRange": 1.0,
+            "sonic": 11.30000019,
+            "interiaSize": 300.0,
+            "maxVolDist": 200.0,
+            "unitDist": 1800.0
+          }
+        },
+        {
+          "Name": "Sound3DPlay",
+          "StartFrame": 48,
+          "EndFrame": 48,
+          "Parameters": {
+            "file": 343,
+            "category": 12,
+            "player": -1,
+            "volume": 82,
+            "pan": 0,
+            "pitch": 20,
+            "debug": 0
+          }
+        },
+        {
+          "Name": "Sound3DMoveRelativePoke",
+          "StartFrame": 48,
+          "EndFrame": 48,
+          "Parameters": {
+            "trg": 0,
+            "node": 5,
+            "pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rate": 100
+          }
+        },
+        {
+          "Name": "Sound3DStop",
+          "StartFrame": 91,
+          "EndFrame": 91,
+          "Parameters": {
+            "fade": 4
+          }
+        }
+      ]
+    },
+    {
+      "GrpNo": 2,
+      "GroupOptions": {},
+      "Commands": [
+        {
+          "Name": "Sound3DSetParam",
+          "StartFrame": 0,
+          "EndFrame": 0,
+          "Parameters": {
+            "priReduction": 0,
+            "panRange": 1.0,
+            "sonic": 11.30000019,
+            "interiaSize": 300.0,
+            "maxVolDist": 200.0,
+            "unitDist": 1800.0
+          }
+        },
+        {
+          "Name": "Sound3DPlay",
+          "StartFrame": 87,
+          "EndFrame": 87,
+          "Parameters": {
+            "file": 111,
+            "category": 12,
+            "player": -1,
+            "volume": 83,
+            "pan": 0,
+            "pitch": 25,
+            "debug": 0
+          }
+        },
+        {
+          "Name": "Sound3DMoveRelativePoke",
+          "StartFrame": 87,
+          "EndFrame": 87,
+          "Parameters": {
+            "trg": 0,
+            "node": 5,
+            "pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rate": 100
+          }
+        },
+        {
+          "Name": "Sound3DStop",
+          "StartFrame": 129,
+          "EndFrame": 129,
+          "Parameters": {
+            "fade": 4
+          }
+        }
+      ]
+    },
+    {
+      "GrpNo": 3,
+      "GroupOptions": {},
+      "Commands": [
+        {
+          "Name": "Sound3DSetParam",
+          "StartFrame": 0,
+          "EndFrame": 0,
+          "Parameters": {
+            "priReduction": 0,
+            "panRange": 1.0,
+            "sonic": 11.30000019,
+            "interiaSize": 300.0,
+            "maxVolDist": 200.0,
+            "unitDist": 1800.0
+          }
+        },
+        {
+          "Name": "Sound3DPlay",
+          "StartFrame": 110,
+          "EndFrame": 110,
+          "Parameters": {
+            "file": 402,
+            "category": 12,
+            "player": -1,
+            "volume": 85,
+            "pan": 0,
+            "pitch": 20,
+            "debug": 0
+          }
+        },
+        {
+          "Name": "Sound3DMoveRelativePoke",
+          "StartFrame": 110,
+          "EndFrame": 110,
+          "Parameters": {
+            "trg": 0,
+            "node": 5,
+            "pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rate": 100
+          }
+        },
+        {
+          "Name": "Sound3DStop",
+          "StartFrame": 158,
+          "EndFrame": 158,
+          "Parameters": {
+            "fade": 4
+          }
+        }
+      ]
+    },
+    {
+      "GrpNo": 4,
+      "GroupOptions": {},
+      "Commands": [
+        {
+          "Name": "Sound3DSetParam",
+          "StartFrame": 0,
+          "EndFrame": 0,
+          "Parameters": {
+            "priReduction": 0,
+            "panRange": 1.0,
+            "sonic": 11.30000019,
+            "interiaSize": 300.0,
+            "maxVolDist": 200.0,
+            "unitDist": 1800.0
+          }
+        },
+        {
+          "Name": "Sound3DPlay",
+          "StartFrame": 143,
+          "EndFrame": 143,
+          "Parameters": {
+            "file": 294,
+            "category": 12,
+            "player": -1,
+            "volume": 90,
+            "pan": 0,
+            "pitch": 35,
+            "debug": 0
+          }
+        },
+        {
+          "Name": "Sound3DMoveRelativePoke",
+          "StartFrame": 143,
+          "EndFrame": 143,
+          "Parameters": {
+            "trg": 0,
+            "node": 5,
+            "pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rate": 100
+          }
+        },
+        {
+          "Name": "Sound3DStop",
+          "StartFrame": 198,
+          "EndFrame": 198,
+          "Parameters": {
+            "fade": 4
+          }
+        }
+      ]
+    },
+    {
+      "GrpNo": 10,
+      "GroupOptions": {},
+      "Commands": [
+        {
+          "Name": "ParticleCreate",
+          "StartFrame": 14,
+          "EndFrame": 78,
+          "Parameters": {
+            "file": 2912,
+            "index": 0,
+            "isMulti": 0,
+            "drawType": 0,
+            "rotOrder": 0
+          }
+        },
+        {
+          "Name": "ParticleMoveRelativePoke",
+          "StartFrame": 14,
+          "EndFrame": 14,
+          "Parameters": {
+            "trg": 0,
+            "node": 0,
+            "pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rate": 100,
+            "isFlip": 0,
+            "isScale": 0,
+            "isRot": 1,
+            "isRotPos": 1,
+            "forceUpdate": 0
+          }
+        },
+        {
+          "Name": "ParticleScale",
+          "StartFrame": 14,
+          "EndFrame": 14,
+          "Parameters": {
+            "scale": [
+              0.75,
+              0.75,
+              0.75
+            ],
+            "relative": 0
+          }
+        },
+        {
+          "Name": "ParticleStop",
+          "StartFrame": 66,
+          "EndFrame": 66,
+          "Parameters": {}
+        },
+        {
+          "Name": "ParticleDelete",
+          "StartFrame": 78,
+          "EndFrame": 78,
+          "Parameters": {}
+        }
+      ]
+    },
+    {
+      "GrpNo": 20,
+      "GroupOptions": {},
+      "Commands": [
+        {
+          "Name": "ModelCreate",
+          "StartFrame": 48,
+          "EndFrame": 113,
+          "Parameters": {
+            "file": 4982,
+            "isMulti": 0,
+            "drawType": 1,
+            "rotOrder": 0
+          }
+        },
+        {
+          "Name": "ModelSetAnimation",
+          "StartFrame": 48,
+          "EndFrame": 48,
+          "Parameters": {
+            "file": 4983,
+            "loop": 0,
+            "slot": 0
+          }
+        },
+        {
+          "Name": "ModelMoveRelativePoke",
+          "StartFrame": 48,
+          "EndFrame": 48,
+          "Parameters": {
+            "trg": 0,
+            "node": 16,
+            "pos": [
+              0.0,
+              25.0,
+              -80.0
+            ],
+            "rate": 100,
+            "isFlip": 0,
+            "isScale": 0,
+            "isRot": 1,
+            "isRotPos": 1,
+            "forceUpdate": 0
+          }
+        },
+        {
+          "Name": "ModelScale",
+          "StartFrame": 48,
+          "EndFrame": 48,
+          "Parameters": {
+            "scale": [
+              0.64999998,
+              0.64999998,
+              0.64999998
+            ],
+            "relative": 0
+          }
+        },
+        {
+          "Name": "ModelSetConstantColor",
+          "StartFrame": 48,
+          "EndFrame": 48,
+          "Parameters": {
+            "matName": "Comb2_Manual",
+            "colNo": 0,
+            "col": [
+              0.22,
+              0.75,
+              0.40000001
+            ],
+            "alpha": 1.0
+          }
+        },
+        {
+          "Name": "ModelSetConstantColor",
+          "StartFrame": 48,
+          "EndFrame": 48,
+          "Parameters": {
+            "matName": "Comb2_Manual",
+            "colNo": 1,
+            "col": [
+              0.22,
+              0.75,
+              0.40000001
+            ],
+            "alpha": 1.0
+          }
+        },
+        {
+          "Name": "ModelMoveRelativePoke",
+          "StartFrame": 49,
+          "EndFrame": 90,
+          "Parameters": {
+            "trg": 0,
+            "node": 16,
+            "pos": [
+              100.0,
+              10.0,
+              -120.0
+            ],
+            "rate": 100,
+            "isFlip": 0,
+            "isScale": 0,
+            "isRot": 0,
+            "isRotPos": 1,
+            "forceUpdate": 0
+          }
+        },
+        {
+          "Name": "ModelScale",
+          "StartFrame": 92,
+          "EndFrame": 112,
+          "Parameters": {
+            "scale": [
+              0.02,
+              0.02,
+              0.02
+            ],
+            "relative": 0
+          }
+        },
+        {
+          "Name": "ModelDelete",
+          "StartFrame": 113,
+          "EndFrame": 113,
+          "Parameters": {}
+        }
+      ]
+    },
+    {
+      "GrpNo": 21,
+      "GroupOptions": {},
+      "Commands": [
+        {
+          "Name": "ParticleCreate",
+          "StartFrame": 87,
+          "EndFrame": 146,
+          "Parameters": {
+            "file": 1938,
+            "index": 0,
+            "isMulti": 0,
+            "drawType": 0,
+            "rotOrder": 0
+          }
+        },
+        {
+          "Name": "ParticleMoveRelativePoke",
+          "StartFrame": 87,
+          "EndFrame": 87,
+          "Parameters": {
+            "trg": 0,
+            "node": 0,
+            "pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rate": 100,
+            "isFlip": 0,
+            "isScale": 0,
+            "isRot": 1,
+            "isRotPos": 1,
+            "forceUpdate": 0
+          }
+        },
+        {
+          "Name": "ParticleScale",
+          "StartFrame": 87,
+          "EndFrame": 87,
+          "Parameters": {
+            "scale": [
+              1.10000002,
+              1.10000002,
+              1.10000002
+            ],
+            "relative": 0
+          }
+        },
+        {
+          "Name": "ParticleStop",
+          "StartFrame": 134,
+          "EndFrame": 134,
+          "Parameters": {}
+        },
+        {
+          "Name": "ParticleDelete",
+          "StartFrame": 146,
+          "EndFrame": 146,
+          "Parameters": {}
+        }
+      ]
+    },
+    {
+      "GrpNo": 30,
+      "GroupOptions": {},
+      "Commands": [
+        {
+          "Name": "ParticleCreate",
+          "StartFrame": 108,
+          "EndFrame": 174,
+          "Parameters": {
+            "file": 2009,
+            "index": 0,
+            "isMulti": 0,
+            "drawType": 0,
+            "rotOrder": 0
+          }
+        },
+        {
+          "Name": "ParticleMoveRelativePoke",
+          "StartFrame": 108,
+          "EndFrame": 108,
+          "Parameters": {
+            "trg": 0,
+            "node": 15,
+            "pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rate": 100,
+            "isFlip": 0,
+            "isScale": 0,
+            "isRot": 1,
+            "isRotPos": 1,
+            "forceUpdate": 0
+          }
+        },
+        {
+          "Name": "ParticleScale",
+          "StartFrame": 108,
+          "EndFrame": 108,
+          "Parameters": {
+            "scale": [
+              1.10000002,
+              1.10000002,
+              1.10000002
+            ],
+            "relative": 0
+          }
+        },
+        {
+          "Name": "ParticleStop",
+          "StartFrame": 162,
+          "EndFrame": 162,
+          "Parameters": {}
+        },
+        {
+          "Name": "ParticleDelete",
+          "StartFrame": 174,
+          "EndFrame": 174,
+          "Parameters": {}
+        }
+      ]
+    },
+    {
+      "GrpNo": 31,
+      "GroupOptions": {},
+      "Commands": [
+        {
+          "Name": "ParticleCreate",
+          "StartFrame": 135,
+          "EndFrame": 192,
+          "Parameters": {
+            "file": 2112,
+            "index": 0,
+            "isMulti": 0,
+            "drawType": 0,
+            "rotOrder": 0
+          }
+        },
+        {
+          "Name": "ParticleMoveRelativePoke",
+          "StartFrame": 135,
+          "EndFrame": 135,
+          "Parameters": {
+            "trg": 0,
+            "node": 0,
+            "pos": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rate": 100,
+            "isFlip": 0,
+            "isScale": 0,
+            "isRot": 1,
+            "isRotPos": 1,
+            "forceUpdate": 0
+          }
+        },
+        {
+          "Name": "ParticleScale",
+          "StartFrame": 135,
+          "EndFrame": 135,
+          "Parameters": {
+            "scale": [
+              1.20000005,
+              1.20000005,
+              1.20000005
+            ],
+            "relative": 0
+          }
+        },
+        {
+          "Name": "ParticleStop",
+          "StartFrame": 180,
+          "EndFrame": 180,
+          "Parameters": {}
+        },
+        {
+          "Name": "ParticleDelete",
+          "StartFrame": 192,
+          "EndFrame": 192,
+          "Parameters": {}
+        }
+      ]
+    }
+  ]
+}

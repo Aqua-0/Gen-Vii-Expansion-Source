@@ -1,0 +1,519 @@
+field,value,count,examples
+quality,0,441,——— / Pound / Karate Chop / Double Slap / Comet Punch / Mega Punch
+quality,1,31,Sing / Supersonic / Leech Seed / Poison Powder / Stun Spore / Sleep Powder
+quality,2,69,Swords Dance / Sand Attack / Tail Whip / Leer / Growl / Growth
+quality,3,16,Recover / Soft-Boiled / Milk Drink / Morning Sun / Synthesis / Moonlight
+quality,4,97,Fire Punch / Ice Punch / Thunder Punch / Bind / Body Slam / Wrap
+quality,5,3,Swagger / Flatter / Toxic Thread
+quality,6,60,Acid / Bubble Beam / Aurora Beam / Psychic / Constrict / Bubble
+quality,7,36,Steel Wing / Metal Claw / Ancient Power / Superpower / Meteor Mash / Overheat
+quality,8,12,Absorb / Mega Drain / Dream Eater / Leech Life / Giga Drain / Drain Punch
+quality,9,4,Guillotine / Horn Drill / Fissure / Sheer Cold
+quality,10,19,Haze / Sandstorm / Rain Dance / Sunny Day / Hail / Mud Sport
+quality,11,15,Mist / Light Screen / Reflect / Spikes / Safeguard / Tailwind
+quality,12,2,Whirlwind / Roar
+quality,13,116,Disable / Teleport / Mimic / Focus Energy / Metronome / Mirror Move
+target,0,676,——— / Pound / Karate Chop / Double Slap / Comet Punch / Mega Punch
+target,1,1,Acupressure
+target,2,5,Helping Hand / Aromatic Mist / Hold Hands / Coaching / Dragon Cheer
+target,3,2,Me First / Doodle
+target,4,20,Surf / Earthquake / Self-Destruct / Explosion / Magnitude / Teeter Dance
+target,5,60,Razor Wind / Tail Whip / Leer / Growl / Acid / Blizzard
+target,6,7,Heal Bell / Aromatherapy / Magnetic Flux / Gear Up / Life Dew / Jungle Healing
+target,7,99,Swords Dance / Growth / Meditate / Agility / Teleport / Double Team
+target,8,4,Perish Song / Rototiller / Flower Shield / Teatime
+target,9,6,Thrash / Petal Dance / Struggle / Outrage / Uproar / Raging Fury
+target,10,20,Haze / Sandstorm / Rain Dance / Sunny Day / Hail / Mud Sport
+target,11,4,Spikes / Toxic Spikes / Stealth Rock / Sticky Web
+target,12,12,Mist / Light Screen / Reflect / Safeguard / Tailwind / Lucky Chant
+target,13,5,Counter / Curse / Mirror Coat / Metal Burst / Comeuppance
+inflict,0,788,——— / Pound / Karate Chop / Double Slap / Comet Punch / Mega Punch
+inflict,1,23,Thunder Punch / Body Slam / Stun Spore / Thunder Shock / Thunderbolt / Thunder Wave
+inflict,2,9,Sing / Sleep Powder / Hypnosis / Lovely Kiss / Spore / Grass Whistle
+inflict,3,7,Ice Punch / Ice Beam / Blizzard / Powder Snow / Ice Fang / Freeze-Dry
+inflict,4,25,Fire Punch / Ember / Flamethrower / Fire Blast / Flame Wheel / Sacred Fire
+inflict,5,20,Poison Sting / Twineedle / Poison Powder / Toxic / Smog / Sludge
+inflict,6,19,Supersonic / Psybeam / Confusion / Confuse Ray / Dizzy Punch / Sweet Kiss
+inflict,7,1,Attract
+inflict,8,10,Bind / Wrap / Fire Spin / Clamp / Whirlpool / Sand Tomb
+inflict,9,1,Nightmare
+inflict,12,1,Torment
+inflict,13,1,Disable
+inflict,14,1,Yawn
+inflict,15,2,Heal Block / Psychic Noise
+inflict,17,3,Foresight / Odor Sleuth / Miracle Eye
+inflict,18,1,Leech Seed
+inflict,19,1,Embargo
+inflict,20,1,Perish Song
+inflict,21,1,Ingrain
+inflict,24,1,Throat Chop
+inflict,65535,5,Tri Attack / Telekinesis / Smack Down / Thousand Arrows / Dire Claw
+effect_sequence,0,144,——— / Pound / Mega Punch / Scratch / Vice Grip / Cut
+effect_sequence,1,7,Sing / Sleep Powder / Hypnosis / Lovely Kiss / Spore / Grass Whistle
+effect_sequence,2,7,Poison Sting / Smog / Sludge / Sludge Bomb / Poison Jab / Gunk Shot
+effect_sequence,3,8,Absorb / Mega Drain / Leech Life / Giga Drain / Drain Punch / Horn Leech
+effect_sequence,4,16,Fire Punch / Ember / Flamethrower / Fire Blast / Heat Wave / Lava Plume
+effect_sequence,5,4,Ice Punch / Ice Beam / Powder Snow / Freezing Glare
+effect_sequence,6,14,Thunder Punch / Body Slam / Thunder Shock / Thunderbolt / Lick / Zap Cannon
+effect_sequence,7,3,Self-Destruct / Explosion / Misty Explosion
+effect_sequence,8,1,Dream Eater
+effect_sequence,9,1,Mirror Move
+effect_sequence,10,3,Meditate / Sharpen / Howl
+effect_sequence,11,2,Harden / Withdraw
+effect_sequence,16,1,Double Team
+effect_sequence,17,12,Swift / Feint Attack / Shadow Punch / Aerial Ace / Magical Leaf / Shock Wave
+effect_sequence,18,1,Growl
+effect_sequence,19,2,Tail Whip / Leer
+effect_sequence,20,4,Low Sweep / Electroweb / Pounce / Syrup Bomb
+effect_sequence,23,4,Sand Attack / Smokescreen / Kinesis / Flash
+effect_sequence,24,1,Sweet Scent
+effect_sequence,25,1,Haze
+effect_sequence,26,1,Bide
+effect_sequence,27,4,Thrash / Petal Dance / Outrage / Raging Fury
+effect_sequence,28,2,Whirlwind / Roar
+effect_sequence,29,14,Double Slap / Comet Punch / Fury Attack / Pin Missile / Spike Cannon / Barrage
+effect_sequence,30,1,Conversion
+effect_sequence,31,20,Rolling Kick / Headbutt / Bite / Bone Club / Waterfall / Rock Slide
+effect_sequence,32,5,Recover / Soft-Boiled / Milk Drink / Slack Off / Heal Order
+effect_sequence,33,1,Toxic
+effect_sequence,34,1,Pay Day
+effect_sequence,35,1,Light Screen
+effect_sequence,36,1,Tri Attack
+effect_sequence,37,1,Rest
+effect_sequence,38,4,Guillotine / Horn Drill / Fissure / Sheer Cold
+effect_sequence,39,1,Razor Wind
+effect_sequence,40,3,Super Fang / Nature’s Madness / Ruination
+effect_sequence,41,1,Dragon Rage
+effect_sequence,42,9,Bind / Wrap / Fire Spin / Clamp / Sand Tomb / Magma Storm
+effect_sequence,43,17,Karate Chop / Razor Leaf / Crabhammer / Slash / Aeroblast / Cross Chop
+effect_sequence,44,8,Double Kick / Bonemerang / Double Hit / Dual Chop / Gear Grind / Double Iron Bash
+effect_sequence,45,4,Jump Kick / High Jump Kick / Axe Kick / Supercell Slam
+effect_sequence,46,1,Mist
+effect_sequence,47,1,Focus Energy
+effect_sequence,48,4,Take Down / Submission / Wild Charge / Head Charge
+effect_sequence,49,4,Supersonic / Confuse Ray / Sweet Kiss / Alluring Voice
+effect_sequence,50,1,Swords Dance
+effect_sequence,51,4,Barrier / Acid Armor / Iron Defense / Shelter
+effect_sequence,52,2,Agility / Rock Polish
+effect_sequence,53,1,Nasty Plot
+effect_sequence,54,1,Amnesia
+effect_sequence,57,1,Transform
+effect_sequence,58,2,Charm / Feather Dance
+effect_sequence,59,1,Screech
+effect_sequence,60,3,String Shot / Cotton Spore / Scary Face
+effect_sequence,61,1,Eerie Impulse
+effect_sequence,62,2,Fake Tears / Metal Sound
+effect_sequence,65,1,Reflect
+effect_sequence,66,2,Poison Powder / Poison Gas
+effect_sequence,67,3,Stun Spore / Thunder Wave / Glare
+effect_sequence,68,4,Aurora Beam / Play Rough / Springtide Storm / Chilling Water
+effect_sequence,69,8,Iron Tail / Crunch / Rock Smash / Crush Claw / Razor Shell / Shadow Bone
+effect_sequence,70,9,Bubble Beam / Constrict / Bubble / Icy Wind / Rock Tomb / Mud Shot
+effect_sequence,71,7,Mist Ball / Struggle Bug / Snarl / Moonblast / Mystical Fire / Spirit Break
+effect_sequence,72,11,Acid / Psychic / Shadow Ball / Luster Purge / Bug Buzz / Focus Blast
+effect_sequence,73,7,Mud-Slap / Octazooka / Muddy Water / Mud Bomb / Mirror Shot / Leaf Tornado
+effect_sequence,75,1,Sky Attack
+effect_sequence,76,9,Psybeam / Confusion / Dizzy Punch / Dynamic Punch / Signal Beam / Water Pulse
+effect_sequence,77,1,Twineedle
+effect_sequence,78,1,Vital Throw
+effect_sequence,79,1,Substitute
+effect_sequence,80,10,Hyper Beam / Blast Burn / Hydro Cannon / Frenzy Plant / Giga Impact / Rock Wrecker
+effect_sequence,81,1,Rage
+effect_sequence,82,1,Mimic
+effect_sequence,83,1,Metronome
+effect_sequence,84,1,Leech Seed
+effect_sequence,85,1,Splash
+effect_sequence,86,1,Disable
+effect_sequence,87,2,Seismic Toss / Night Shade
+effect_sequence,88,1,Psywave
+effect_sequence,89,1,Counter
+effect_sequence,90,1,Encore
+effect_sequence,91,1,Pain Split
+effect_sequence,92,1,Snore
+effect_sequence,93,1,Conversion 2
+effect_sequence,94,2,Mind Reader / Lock-On
+effect_sequence,95,1,Sketch
+effect_sequence,97,1,Sleep Talk
+effect_sequence,98,1,Destiny Bond
+effect_sequence,99,2,Flail / Reversal
+effect_sequence,100,1,Spite
+effect_sequence,101,2,False Swipe / Hold Back
+effect_sequence,102,2,Heal Bell / Aromatherapy
+effect_sequence,103,11,Quick Attack / Mach Punch / Extreme Speed / Vacuum Wave / Bullet Punch / Ice Shard
+effect_sequence,104,2,Triple Kick / Triple Dive
+effect_sequence,105,2,Thief / Covet
+effect_sequence,106,3,Spider Web / Mean Look / Block
+effect_sequence,107,1,Nightmare
+effect_sequence,108,1,Minimize
+effect_sequence,109,1,Curse
+effect_sequence,111,2,Protect / Detect
+effect_sequence,112,1,Spikes
+effect_sequence,113,2,Foresight / Odor Sleuth
+effect_sequence,114,1,Perish Song
+effect_sequence,115,1,Sandstorm
+effect_sequence,116,1,Endure
+effect_sequence,117,2,Rollout / Ice Ball
+effect_sequence,118,1,Swagger
+effect_sequence,119,1,Fury Cutter
+effect_sequence,120,1,Attract
+effect_sequence,121,1,Return
+effect_sequence,122,1,Present
+effect_sequence,123,1,Frustration
+effect_sequence,124,1,Safeguard
+effect_sequence,125,2,Flame Wheel / Sacred Fire
+effect_sequence,126,1,Magnitude
+effect_sequence,127,1,Baton Pass
+effect_sequence,128,1,Pursuit
+effect_sequence,129,2,Rapid Spin / Ice Spinner
+effect_sequence,130,1,Sonic Boom
+effect_sequence,132,3,Morning Sun / Synthesis / Moonlight
+effect_sequence,135,1,Hidden Power
+effect_sequence,136,1,Rain Dance
+effect_sequence,137,1,Sunny Day
+effect_sequence,138,2,Steel Wing / Psyshield Bash
+effect_sequence,139,2,Metal Claw / Meteor Mash
+effect_sequence,140,3,Ancient Power / Silver Wind / Ominous Wind
+effect_sequence,142,1,Belly Drum
+effect_sequence,143,1,Psych Up
+effect_sequence,144,1,Mirror Coat
+effect_sequence,145,1,Skull Bash
+effect_sequence,146,1,Twister
+effect_sequence,147,1,Earthquake
+effect_sequence,148,2,Future Sight / Doom Desire
+effect_sequence,149,1,Gust
+effect_sequence,150,2,Stomp / Steamroller
+effect_sequence,151,4,Solar Beam / Solar Blade / Meteor Beam / Electro Shot
+effect_sequence,152,1,Thunder
+effect_sequence,153,1,Teleport
+effect_sequence,154,1,Beat Up
+effect_sequence,155,1,Fly
+effect_sequence,156,1,Defense Curl
+effect_sequence,158,1,Fake Out
+effect_sequence,159,1,Uproar
+effect_sequence,160,1,Stockpile
+effect_sequence,161,1,Spit Up
+effect_sequence,162,1,Swallow
+effect_sequence,164,2,Hail / Snowscape
+effect_sequence,165,1,Torment
+effect_sequence,166,1,Flatter
+effect_sequence,167,1,Will-O-Wisp
+effect_sequence,168,1,Memento
+effect_sequence,169,1,Facade
+effect_sequence,170,1,Focus Punch
+effect_sequence,171,1,Smelling Salts
+effect_sequence,172,2,Follow Me / Rage Powder
+effect_sequence,173,1,Nature Power
+effect_sequence,174,1,Charge
+effect_sequence,175,1,Taunt
+effect_sequence,176,3,Helping Hand / Decorate / Coaching
+effect_sequence,177,2,Trick / Switcheroo
+effect_sequence,178,1,Role Play
+effect_sequence,179,1,Wish
+effect_sequence,180,1,Assist
+effect_sequence,181,1,Ingrain
+effect_sequence,182,1,Superpower
+effect_sequence,183,1,Magic Coat
+effect_sequence,184,1,Recycle
+effect_sequence,185,2,Revenge / Avalanche
+effect_sequence,186,2,Brick Break / Psychic Fangs
+effect_sequence,187,1,Yawn
+effect_sequence,188,1,Knock Off
+effect_sequence,189,1,Endeavor
+effect_sequence,190,3,Eruption / Water Spout / Dragon Energy
+effect_sequence,191,1,Skill Swap
+effect_sequence,192,1,Imprison
+effect_sequence,193,1,Refresh
+effect_sequence,194,1,Grudge
+effect_sequence,195,1,Snatch
+effect_sequence,196,2,Low Kick / Grass Knot
+effect_sequence,197,1,Secret Power
+effect_sequence,198,4,Double-Edge / Brave Bird / Wood Hammer / Wave Crash
+effect_sequence,199,1,Teeter Dance
+effect_sequence,200,1,Blaze Kick
+effect_sequence,201,1,Mud Sport
+effect_sequence,202,3,Poison Fang / Noxious Torque / Malignant Chain
+effect_sequence,203,1,Weather Ball
+effect_sequence,204,6,Overheat / Psycho Boost / Draco Meteor / Leaf Storm / Fleur Cannon / Make It Rain
+effect_sequence,205,2,Tickle / Spicy Extract
+effect_sequence,206,2,Cosmic Power / Defend Order
+effect_sequence,207,1,Sky Uppercut
+effect_sequence,208,1,Bulk Up
+effect_sequence,209,2,Poison Tail / Cross Poison
+effect_sequence,210,1,Water Sport
+effect_sequence,211,2,Calm Mind / Take Heart
+effect_sequence,212,2,Dragon Dance / Victory Dance
+effect_sequence,213,1,Camouflage
+effect_sequence,214,1,Roost
+effect_sequence,215,1,Gravity
+effect_sequence,216,1,Miracle Eye
+effect_sequence,217,1,Wake-Up Slap
+effect_sequence,218,3,Hammer Arm / Ice Hammer / Spin Out
+effect_sequence,219,1,Gyro Ball
+effect_sequence,220,1,Healing Wish
+effect_sequence,221,1,Brine
+effect_sequence,222,1,Natural Gift
+effect_sequence,223,3,Feint / Hyper Drill / Mighty Cleave
+effect_sequence,224,2,Pluck / Bug Bite
+effect_sequence,225,1,Tailwind
+effect_sequence,226,1,Acupressure
+effect_sequence,227,2,Metal Burst / Comeuppance
+effect_sequence,228,3,U-turn / Volt Switch / Flip Turn
+effect_sequence,229,4,Close Combat / Dragon Ascent / Headlong Rush / Armor Cannon
+effect_sequence,230,1,Payback
+effect_sequence,231,1,Assurance
+effect_sequence,232,1,Embargo
+effect_sequence,233,1,Fling
+effect_sequence,234,1,Psycho Shift
+effect_sequence,235,1,Trump Card
+effect_sequence,236,1,Heal Block
+effect_sequence,237,3,Wring Out / Crush Grip / Hard Press
+effect_sequence,238,2,Power Trick / Power Shift
+effect_sequence,239,1,Gastro Acid
+effect_sequence,240,1,Lucky Chant
+effect_sequence,241,1,Me First
+effect_sequence,242,1,Copycat
+effect_sequence,243,1,Power Swap
+effect_sequence,244,1,Guard Swap
+effect_sequence,245,1,Punishment
+effect_sequence,246,1,Last Resort
+effect_sequence,247,1,Worry Seed
+effect_sequence,248,2,Sucker Punch / Thunderclap
+effect_sequence,249,1,Toxic Spikes
+effect_sequence,250,1,Heart Swap
+effect_sequence,251,1,Aqua Ring
+effect_sequence,252,1,Magnet Rise
+effect_sequence,253,1,Flare Blitz
+effect_sequence,254,1,Struggle
+effect_sequence,255,1,Dive
+effect_sequence,256,1,Dig
+effect_sequence,257,1,Surf
+effect_sequence,258,1,Defog
+effect_sequence,259,1,Trick Room
+effect_sequence,260,1,Blizzard
+effect_sequence,261,1,Whirlpool
+effect_sequence,262,1,Volt Tackle
+effect_sequence,263,1,Bounce
+effect_sequence,265,1,Captivate
+effect_sequence,266,1,Stealth Rock
+effect_sequence,267,1,Chatter
+effect_sequence,268,3,Judgment / Techno Blast / Multi-Attack
+effect_sequence,269,2,Head Smash / Light of Ruin
+effect_sequence,270,1,Lunar Dance
+effect_sequence,271,2,Seed Flare / Lumina Crash
+effect_sequence,272,2,Shadow Force / Phantom Force
+effect_sequence,273,1,Fire Fang
+effect_sequence,274,1,Ice Fang
+effect_sequence,275,1,Thunder Fang
+effect_sequence,276,4,Charge Beam / Fiery Dance / Mystical Power / Torch Song
+effect_sequence,277,1,Hone Claws
+effect_sequence,278,1,Wide Guard
+effect_sequence,279,1,Guard Split
+effect_sequence,280,1,Power Split
+effect_sequence,281,1,Wonder Room
+effect_sequence,282,3,Psyshock / Psystrike / Secret Sword
+effect_sequence,283,2,Venoshock / Barb Barrage
+effect_sequence,284,1,Autotomize
+effect_sequence,285,1,Telekinesis
+effect_sequence,286,1,Magic Room
+effect_sequence,287,1,Smack Down
+effect_sequence,288,5,Storm Throw / Frost Breath / Wicked Blow / Surging Strikes / Flower Trick
+effect_sequence,289,1,Flame Burst
+effect_sequence,290,1,Quiver Dance
+effect_sequence,291,2,Heavy Slam / Heat Crash
+effect_sequence,292,1,Synchronoise
+effect_sequence,293,1,Electro Ball
+effect_sequence,294,2,Soak / Magic Powder
+effect_sequence,295,4,Flame Charge / Esper Wing / Aqua Step / Trailblaze
+effect_sequence,296,1,Acid Spray
+effect_sequence,297,1,Foul Play
+effect_sequence,298,1,Simple Beam
+effect_sequence,299,1,Entrainment
+effect_sequence,300,1,After You
+effect_sequence,301,1,Round
+effect_sequence,302,1,Echoed Voice
+effect_sequence,303,3,Chip Away / Sacred Sword / Darkest Lariat
+effect_sequence,304,1,Clear Smog
+effect_sequence,305,2,Stored Power / Power Trip
+effect_sequence,306,1,Quick Guard
+effect_sequence,307,1,Ally Switch
+effect_sequence,308,1,Shell Smash
+effect_sequence,309,4,Heal Pulse / Life Dew / Jungle Healing / Lunar Blessing
+effect_sequence,310,2,Hex / Infernal Parade
+effect_sequence,311,1,Sky Drop
+effect_sequence,312,1,Shift Gear
+effect_sequence,313,2,Circle Throw / Dragon Tail
+effect_sequence,314,1,Incinerate
+effect_sequence,315,1,Quash
+effect_sequence,316,1,Growth
+effect_sequence,317,1,Acrobatics
+effect_sequence,318,1,Reflect Type
+effect_sequence,319,1,Retaliate
+effect_sequence,320,1,Final Gambit
+effect_sequence,321,1,Tail Glow
+effect_sequence,322,1,Coil
+effect_sequence,323,1,Bestow
+effect_sequence,324,1,Water Pledge
+effect_sequence,325,1,Fire Pledge
+effect_sequence,326,1,Grass Pledge
+effect_sequence,327,1,Work Up
+effect_sequence,328,1,Cotton Guard
+effect_sequence,329,2,Relic Song / Wicked Torque
+effect_sequence,330,1,Glaciate
+effect_sequence,331,1,Freeze Shock
+effect_sequence,332,1,Ice Burn
+effect_sequence,333,1,Hurricane
+effect_sequence,334,1,V-create
+effect_sequence,335,1,Fusion Flare
+effect_sequence,336,1,Fusion Bolt
+effect_sequence,337,1,Flying Press
+effect_sequence,338,1,Belch
+effect_sequence,339,1,Rototiller
+effect_sequence,340,1,Sticky Web
+effect_sequence,341,1,Fell Stinger
+effect_sequence,342,1,Trick-or-Treat
+effect_sequence,343,1,Noble Roar
+effect_sequence,344,1,Ion Deluge
+effect_sequence,345,1,Parabolic Charge
+effect_sequence,346,2,Parting Shot / Chilly Reception
+effect_sequence,347,1,Topsy-Turvy
+effect_sequence,348,2,Draining Kiss / Oblivion Wing
+effect_sequence,349,1,Crafty Shield
+effect_sequence,350,1,Flower Shield
+effect_sequence,351,1,Grassy Terrain
+effect_sequence,352,1,Misty Terrain
+effect_sequence,353,1,Electrify
+effect_sequence,354,1,Fairy Lock
+effect_sequence,355,1,King’s Shield
+effect_sequence,356,1,Play Nice
+effect_sequence,357,1,Confide
+effect_sequence,358,1,Diamond Storm
+effect_sequence,359,2,Hyperspace Hole / Hyperspace Fury
+effect_sequence,360,1,Water Shuriken
+effect_sequence,361,1,Spiky Shield
+effect_sequence,362,1,Aromatic Mist
+effect_sequence,363,1,Venom Drench
+effect_sequence,364,1,Baby-Doll Eyes
+effect_sequence,365,1,Geomancy
+effect_sequence,366,1,Magnetic Flux
+effect_sequence,367,1,Happy Hour
+effect_sequence,368,1,Electric Terrain
+effect_sequence,369,1,Celebrate
+effect_sequence,370,1,Hold Hands
+effect_sequence,371,1,Nuzzle
+effect_sequence,372,1,Thousand Arrows
+effect_sequence,373,1,Thousand Waves
+effect_sequence,374,1,Power-Up Punch
+effect_sequence,375,1,Forest’s Curse
+effect_sequence,376,1,Mat Block
+effect_sequence,377,1,Powder
+effect_sequence,378,2,Petal Blizzard / Boomburst
+effect_sequence,379,1,Freeze-Dry
+effect_sequence,380,1,Disarming Voice
+effect_sequence,381,1,Shore Up
+effect_sequence,382,1,First Impression
+effect_sequence,383,1,Baneful Bunker
+effect_sequence,384,2,Spirit Shackle / Anchor Shot
+effect_sequence,385,1,Sparkling Aria
+effect_sequence,386,1,Floral Healing
+effect_sequence,387,1,Strength Sap
+effect_sequence,388,1,Spotlight
+effect_sequence,389,1,Toxic Thread
+effect_sequence,390,1,Laser Focus
+effect_sequence,391,1,Gear Up
+effect_sequence,392,1,Throat Chop
+effect_sequence,393,1,Pollen Puff
+effect_sequence,394,1,Psychic Terrain
+effect_sequence,395,4,Lunge / Trop Kick / Breaking Swipe / Bitter Malice
+effect_sequence,396,3,Fire Lash / Grav Apple / Thunderous Kick
+effect_sequence,397,1,Burn Up
+effect_sequence,398,1,Speed Swap
+effect_sequence,399,1,Purify
+effect_sequence,400,1,Revelation Dance
+effect_sequence,401,1,Core Enforcer
+effect_sequence,402,1,Instruct
+effect_sequence,403,1,Beak Blast
+effect_sequence,404,1,Clanging Scales
+effect_sequence,405,1,Brutal Swing
+effect_sequence,406,1,Aurora Veil
+effect_sequence,407,1,Shell Trap
+effect_sequence,408,2,Stomping Tantrum / Temper Flare
+effect_sequence,409,1,Spectral Thief
+effect_sequence,410,4,Sunsteel Strike / Moongeist Beam / Searing Sunraze Smash / Menacing Moonraze Maelstrom
+effect_sequence,411,1,Tearful Look
+effect_sequence,412,1,Guardian of Alola
+effect_sequence,413,1,Extreme Evoboost
+effect_sequence,414,1,Genesis Supernova
+effect_sequence,415,1,Light That Burns the Sky
+effect_sequence,416,1,Let’s Snuggle Forever
+effect_sequence,417,1,Splintered Stormshards
+effect_sequence,418,1,Clangorous Soulblaze
+effect_sequence,419,3,Mind Blown / Steel Beam / Chloroblast
+effect_sequence,421,1,Snipe Shot
+effect_sequence,422,1,Jaw Lock
+effect_sequence,423,1,Stuff Cheeks
+effect_sequence,424,1,No Retreat
+effect_sequence,425,1,Tar Shot
+effect_sequence,427,1,Dragon Darts
+effect_sequence,428,1,Teatime
+effect_sequence,429,1,Octolock
+effect_sequence,431,1,Court Change
+effect_sequence,432,1,Clangorous Soul
+effect_sequence,433,1,Body Press
+effect_sequence,436,1,Aura Wheel
+effect_sequence,441,1,Obstruct
+effect_sequence,442,1,Dire Claw
+effect_sequence,451,2,Silk Trap / Burning Bulwark
+effect_sequence,452,1,Last Respects
+effect_sequence,453,1,Order Up
+effect_sequence,454,1,Population Bomb
+effect_sequence,456,1,Glaive Rush
+effect_sequence,457,1,Revival Blessing
+effect_sequence,458,1,Salt Cure
+effect_sequence,459,1,Mortal Spin
+effect_sequence,460,1,Doodle
+effect_sequence,461,2,Raging Bull / Ivy Cudgel
+effect_sequence,462,1,Shed Tail
+effect_sequence,464,1,Tidy Up
+effect_sequence,466,1,Rage Fist
+effect_sequence,467,1,Double Shock
+effect_sequence,472,1,Fillet Away
+effect_sequence,478,1,Dragon Cheer
+stat1,0,752,——— / Pound / Karate Chop / Double Slap / Comet Punch / Mega Punch
+stat1,1,40,Swords Dance / Growl / Aurora Beam / Growth / Meditate / Sharpen
+stat1,2,35,Tail Whip / Leer / Screech / Harden / Withdraw / Defense Curl
+stat1,3,27,Flatter / Tail Glow / Mist Ball / Overheat / Calm Mind / Psycho Boost
+stat1,4,18,Acid / Psychic / Amnesia / Shadow Ball / Charge / Luster Purge
+stat1,5,30,Bubble Beam / String Shot / Agility / Constrict / Bubble / Cotton Spore
+stat1,6,11,Sand Attack / Smokescreen / Kinesis / Flash / Mud-Slap / Octazooka
+stat1,7,3,Double Team / Minimize / Sweet Scent
+stat1,8,5,Ancient Power / Silver Wind / Ominous Wind / Extreme Evoboost / Clangorous Soulblaze
+inflict_count,0,788,——— / Pound / Karate Chop / Double Slap / Comet Punch / Mega Punch
+inflict_count,1,86,Fire Punch / Ice Punch / Thunder Punch / Body Slam / Poison Sting / Twineedle
+inflict_count,2,36,Sing / Supersonic / Disable / Psybeam / Sleep Powder / Confusion
+inflict_count,3,1,Attract
+inflict_count,4,10,Bind / Wrap / Fire Spin / Clamp / Whirlpool / Sand Tomb
+z_effect,0,662,——— / Pound / Karate Chop / Double Slap / Comet Punch / Mega Punch
+z_effect,1,18,Tail Whip / Leer / Meditate / Screech / Sharpen / Will-O-Wisp
+z_effect,2,1,Mirror Move
+z_effect,3,1,Splash
+z_effect,4,38,Growl / Roar / Poison Powder / Toxic / Harden / Withdraw
+z_effect,7,21,Growth / Confuse Ray / Mind Reader / Nightmare / Sweet Kiss / Teeter Dance
+z_effect,8,2,Psycho Shift / Heal Block
+z_effect,10,22,Whirlwind / Stun Spore / Thunder Wave / Light Screen / Glare / Mean Look
+z_effect,11,5,Magic Coat / Imprison / Captivate / Aromatic Mist / Powder
+z_effect,13,34,Sing / Supersonic / Sleep Powder / String Shot / Hypnosis / Lovely Kiss
+z_effect,14,8,Trick / Recycle / Snatch / Me First / Switcheroo / Ally Switch
+z_effect,16,8,Mimic / Defense Curl / Focus Energy / Sweet Scent / Copycat / Defog
+z_effect,19,8,Sand Attack / Smokescreen / Kinesis / Flash / Detect / Camouflage
+z_effect,22,9,Conversion / Sketch / Trick-or-Treat / Forest’s Curse / Geomancy / Happy Hour
+z_effect,25,5,Foresight / Sleep Talk / Tailwind / Acupressure / Heart Swap
+z_effect,26,61,Swords Dance / Disable / Leech Seed / Agility / Double Team / Recover
+z_effect,27,13,Mist / Teleport / Haze / Transform / Conversion 2 / Spite
+z_effect,28,2,Memento / Parting Shot
+z_effect,29,2,Destiny Bond / Grudge
+z_effect,30,1,Curse
+refresh,0,705,——— / Pound / Karate Chop / Mega Punch / Pay Day / Fire Punch
+refresh,1,87,Double Slap / Comet Punch / Razor Wind / Whirlwind / Fly / Bind
+refresh,2,27,Acid / Dig / Smokescreen / Smog / Sludge / Poison Gas
+refresh,3,39,Gust / Sand Attack / Poison Powder / Stun Spore / Sleep Powder / Rock Throw
+refresh,4,63,Ice Punch / Water Gun / Hydro Pump / Surf / Ice Beam / Blizzard

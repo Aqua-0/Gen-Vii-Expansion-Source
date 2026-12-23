@@ -1,0 +1,44 @@
+method,trigger,argument
+0,Empty slot,0
+1,Friendship,0
+2,Day friendship,0
+3,Night friendship,0
+4,Level up,0
+5,Trade,0
+6,Trade with held item,item
+7,Trade Shelmet and Karrablast,0
+8,Use item,item
+9,Attack exceeds Defense,0
+10,Attack equals Defense,0
+11,Attack below Defense,0
+12,Wurmple first branch,0
+13,Wurmple second branch,0
+14,Nincada primary result,0
+15,Nincada extra result,0
+16,Beauty,threshold
+17,Use item on male,item
+18,Use item on female,item
+19,Day with held item,item
+20,Night with held item,item
+21,Know move,move
+22,Party contains species,species
+23,Male level up,0
+24,Female level up,0
+25,Magnetic field,0
+26,Moss Rock,0
+27,Ice Rock,0
+28,Console upside down,0
+29,Affection and known move of type,type
+30,Dark type in party,0
+31,Rain,0
+32,Day level up,0
+33,Night level up,0
+34,Female form change,0
+35,Unused,raw
+36,Version specific,version
+37,Version specific day,version
+38,Version specific night,version
+39,Summit,0
+40,Dusk,0
+41,Ultra Space level up,0
+42,Ultra Space item,item

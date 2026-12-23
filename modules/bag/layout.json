@@ -1,0 +1,28 @@
+{
+  "format": "gen7-expansion-mechanics-cro-expansion-v1",
+  "profile_id": "ultra_sun_usa_1.0_decrypted_mechanics",
+  "target": "RomFS/Bag.cro",
+  "growth": "0x1000",
+  "fill_byte": "00",
+  "hash_mode": "preserve_retail_hash_block",
+  "expected": {
+    "module_name": "Bag",
+    "file_size": "0x21000",
+    "hash_block_sha256": "aadb23c2d4ef96b50933c72a8ae4d8818044ff06d576eea70cd21c1bebb91ec0",
+    "segment_table": "0x18004",
+    "segment_count": 5,
+    "code_segment": ["0x180", "0x15c7c", 0],
+    "rodata_segment": ["0x16000", "0x100c", 1],
+    "data_segment": ["0x20d34", "0x258", 2],
+    "bss_segment": [0, "0x20", 3],
+    "named_export_count": 1,
+    "import_module_count": 1,
+    "external_relocation_count": "0x1ef",
+    "named_import_count": "0x189",
+    "indexed_import_count": 0,
+    "anonymous_import_count": "0x1c",
+    "offset_export_count": 0,
+    "internal_relocation_count": "0x210",
+    "static_relocation_count": 0
+  }
+}

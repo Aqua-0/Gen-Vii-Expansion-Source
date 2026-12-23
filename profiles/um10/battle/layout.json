@@ -1,0 +1,29 @@
+{
+  "format": "gen7-expansion-mechanics-cro-expansion-v1",
+  "profile_id": "ultra_moon_usa_1.0_decrypted_mechanics",
+  "target": "RomFS/Battle.cro",
+  "growth": "0x20000",
+  "fill_byte": "00",
+  "hash_mode": "preserve_retail_hash_block",
+  "expected": {
+    "module_name": "Battle",
+    "file_size": "0x13c000",
+    "hash_block_sha256": "60954a5ef9bf30fe51fdb38bb771b92141a2d92e32e8a889139e27d9198aeaa5",
+    "segment_table": "0x10c008",
+    "segment_count": 5,
+    "code_segment": ["0x180", "0xfc7f4", 0],
+    "rodata_segment": ["0xfd000", "0xe694", 1],
+    "data_segment": ["0x13ad60", "0xe68", 2],
+    "bss_segment": [0, "0xbaa0", 3],
+    "named_export_count": 6,
+    "import_module_count": 4,
+    "external_relocation_count": "0xb37",
+    "named_import_count": "0x37c",
+    "indexed_import_count": 0,
+    "anonymous_import_count": "0xb1",
+    "offset_export_count": 0,
+    "internal_relocation_count": "0x2028",
+    "static_relocation_count": 0
+  }
+}
+

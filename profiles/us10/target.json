@@ -1,0 +1,17 @@
+{
+  "title": "00040000001B5000",
+  "bases": {
+    "executable/abilities/storage": "0x100000",
+    "executable/audio/cry_lookup": "0x100000",
+    "executable/icons/form_lookup": "0x100000",
+    "executable/icons/item_lookup": "0x100000",
+    "executable/evolution/item_effects": "0x100000",
+    "executable/forms/held_items": "0x100000",
+    "executable/forms/mega_lookup": "0x100000",
+    "executable/models/missing_motion_key": "0x100000"
+  },
+  "tables": {
+    "flip": "0x4bdb50",
+    "cries": "0x4b9cf8"
+  }
+}

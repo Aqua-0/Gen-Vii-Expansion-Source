@@ -1,0 +1,16 @@
+.syntax unified
+.arm
+.include "executable/icons/species_limit.S"
+.include "executable/icons/item_sites.S"
+.include "executable/species/bounds.S"
+.include "executable/forms/mega_sites.S"
+.include "executable/abilities/storage_sites.S"
+.include "executable/forms/held_item_site.S"
+.include "executable/evolution/item_site.S"
+.include "executable/moves/bounds.S"
+.include "executable/items/bounds.S"
+.include "executable/audio/cry_site.S"
+.include "executable/abilities/bounds.S"
+.include "executable/models/healing_limit.S"
+.include "executable/models/flag_capacity.S"
+.include "executable/models/motion_sites.S"

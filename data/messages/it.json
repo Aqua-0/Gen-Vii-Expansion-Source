@@ -1,0 +1,8431 @@
+{
+ "13": {
+  "align": true,
+  "changes": {
+   "2916": [
+    "",
+    0
+   ],
+   "2917": [
+    "",
+    0
+   ],
+   "2918": [
+    "",
+    0
+   ],
+   "2919": [
+    "",
+    0
+   ],
+   "2920": [
+    "",
+    0
+   ],
+   "2921": [
+    "",
+    0
+   ],
+   "2922": [
+    "",
+    0
+   ],
+   "2923": [
+    "",
+    0
+   ],
+   "2924": [
+    "",
+    0
+   ],
+   "2925": [
+    "",
+    0
+   ],
+   "2926": [
+    "",
+    0
+   ],
+   "2927": [
+    "",
+    0
+   ],
+   "2928": [
+    "",
+    0
+   ],
+   "2929": [
+    "",
+    0
+   ],
+   "2930": [
+    "",
+    0
+   ],
+   "2931": [
+    "",
+    0
+   ],
+   "2932": [
+    "",
+    0
+   ],
+   "2933": [
+    "",
+    0
+   ],
+   "2934": [
+    "",
+    0
+   ],
+   "2935": [
+    "",
+    0
+   ],
+   "2936": [
+    "",
+    0
+   ],
+   "2937": [
+    "",
+    0
+   ],
+   "2938": [
+    "",
+    0
+   ],
+   "2939": [
+    "",
+    0
+   ],
+   "2940": [
+    "",
+    0
+   ],
+   "2941": [
+    "",
+    0
+   ],
+   "2942": [
+    "",
+    0
+   ],
+   "2943": [
+    "",
+    0
+   ],
+   "2944": [
+    "",
+    0
+   ],
+   "2945": [
+    "",
+    0
+   ],
+   "2946": [
+    "",
+    0
+   ],
+   "2947": [
+    "",
+    0
+   ],
+   "2948": [
+    "",
+    0
+   ],
+   "2949": [
+    "",
+    0
+   ],
+   "2950": [
+    "",
+    0
+   ],
+   "2951": [
+    "",
+    0
+   ],
+   "2952": [
+    "",
+    0
+   ],
+   "2953": [
+    "",
+    0
+   ],
+   "2954": [
+    "",
+    0
+   ],
+   "2955": [
+    "",
+    0
+   ],
+   "2956": [
+    "",
+    0
+   ],
+   "2957": [
+    "",
+    0
+   ],
+   "2958": [
+    "",
+    0
+   ],
+   "2959": [
+    "",
+    0
+   ],
+   "2960": [
+    "",
+    0
+   ],
+   "2961": [
+    "",
+    0
+   ],
+   "2962": [
+    "",
+    0
+   ],
+   "2963": [
+    "",
+    0
+   ],
+   "2964": [
+    "",
+    0
+   ],
+   "2965": [
+    "",
+    0
+   ],
+   "2966": [
+    "",
+    0
+   ],
+   "2967": [
+    "",
+    0
+   ],
+   "2968": [
+    "\u0010\u0002ā\u0000 usa Pugni Corazzati!",
+    0
+   ],
+   "2969": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Pugni Corazzati!",
+    0
+   ],
+   "2970": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Pugni Corazzati!",
+    0
+   ],
+   "2971": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Pugni Corazzati!",
+    0
+   ],
+   "2972": [
+    "",
+    0
+   ],
+   "2973": [
+    "",
+    0
+   ],
+   "2974": [
+    "",
+    0
+   ],
+   "2975": [
+    "",
+    0
+   ],
+   "2976": [
+    "\u0010\u0002ā\u0000 usa Cannone Dynamax!",
+    0
+   ],
+   "2977": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Cannone Dynamax!",
+    0
+   ],
+   "2978": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Cannone Dynamax!",
+    0
+   ],
+   "2979": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Cannone Dynamax!",
+    0
+   ],
+   "2980": [
+    "\u0010\u0002ā\u0000 usa Tiromirato!",
+    0
+   ],
+   "2981": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Tiromirato!",
+    0
+   ],
+   "2982": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Tiromirato!",
+    0
+   ],
+   "2983": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Tiromirato!",
+    0
+   ],
+   "2984": [
+    "\u0010\u0002ā\u0000 usa Morsostretto!",
+    0
+   ],
+   "2985": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Morsostretto!",
+    0
+   ],
+   "2986": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Morsostretto!",
+    0
+   ],
+   "2987": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Morsostretto!",
+    0
+   ],
+   "2988": [
+    "\u0010\u0002ā\u0000 usa Riempiguance!",
+    0
+   ],
+   "2989": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Riempiguance!",
+    0
+   ],
+   "2990": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Riempiguance!",
+    0
+   ],
+   "2991": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Riempiguance!",
+    0
+   ],
+   "2992": [
+    "\u0010\u0002ā\u0000 usa Spalle al Muro!",
+    0
+   ],
+   "2993": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Spalle al Muro!",
+    0
+   ],
+   "2994": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Spalle al Muro!",
+    0
+   ],
+   "2995": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Spalle al Muro!",
+    0
+   ],
+   "2996": [
+    "\u0010\u0002ā\u0000 usa Colpocatrame!",
+    0
+   ],
+   "2997": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Colpocatrame!",
+    0
+   ],
+   "2998": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Colpocatrame!",
+    0
+   ],
+   "2999": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Colpocatrame!",
+    0
+   ],
+   "3000": [
+    "\u0010\u0002ā\u0000 usa Magipolvere!",
+    0
+   ],
+   "3001": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Magipolvere!",
+    0
+   ],
+   "3002": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Magipolvere!",
+    0
+   ],
+   "3003": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Magipolvere!",
+    0
+   ],
+   "3004": [
+    "\u0010\u0002ā\u0000 usa Dragofrecce!",
+    0
+   ],
+   "3005": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Dragofrecce!",
+    0
+   ],
+   "3006": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Dragofrecce!",
+    0
+   ],
+   "3007": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Dragofrecce!",
+    0
+   ],
+   "3008": [
+    "\u0010\u0002ā\u0000 usa Ora del Tè!",
+    0
+   ],
+   "3009": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Ora del Tè!",
+    0
+   ],
+   "3010": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Ora del Tè!",
+    0
+   ],
+   "3011": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Ora del Tè!",
+    0
+   ],
+   "3012": [
+    "\u0010\u0002ā\u0000 usa Tentacolock!",
+    0
+   ],
+   "3013": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Tentacolock!",
+    0
+   ],
+   "3014": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Tentacolock!",
+    0
+   ],
+   "3015": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Tentacolock!",
+    0
+   ],
+   "3016": [
+    "\u0010\u0002ā\u0000 usa Beccoshock!",
+    0
+   ],
+   "3017": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Beccoshock!",
+    0
+   ],
+   "3018": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Beccoshock!",
+    0
+   ],
+   "3019": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Beccoshock!",
+    0
+   ],
+   "3020": [
+    "\u0010\u0002ā\u0000 usa Branchiomorso!",
+    0
+   ],
+   "3021": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Branchiomorso!",
+    0
+   ],
+   "3022": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Branchiomorso!",
+    0
+   ],
+   "3023": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Branchiomorso!",
+    0
+   ],
+   "3024": [
+    "\u0010\u0002ā\u0000 usa Cambiocampo!",
+    0
+   ],
+   "3025": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Cambiocampo!",
+    0
+   ],
+   "3026": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Cambiocampo!",
+    0
+   ],
+   "3027": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Cambiocampo!",
+    0
+   ],
+   "3028": [
+    "",
+    0
+   ],
+   "3029": [
+    "",
+    0
+   ],
+   "3030": [
+    "",
+    0
+   ],
+   "3031": [
+    "",
+    0
+   ],
+   "3032": [
+    "",
+    0
+   ],
+   "3033": [
+    "",
+    0
+   ],
+   "3034": [
+    "",
+    0
+   ],
+   "3035": [
+    "",
+    0
+   ],
+   "3036": [
+    "",
+    0
+   ],
+   "3037": [
+    "",
+    0
+   ],
+   "3038": [
+    "",
+    0
+   ],
+   "3039": [
+    "",
+    0
+   ],
+   "3040": [
+    "",
+    0
+   ],
+   "3041": [
+    "",
+    0
+   ],
+   "3042": [
+    "",
+    0
+   ],
+   "3043": [
+    "",
+    0
+   ],
+   "3044": [
+    "",
+    0
+   ],
+   "3045": [
+    "",
+    0
+   ],
+   "3046": [
+    "",
+    0
+   ],
+   "3047": [
+    "",
+    0
+   ],
+   "3048": [
+    "",
+    0
+   ],
+   "3049": [
+    "",
+    0
+   ],
+   "3050": [
+    "",
+    0
+   ],
+   "3051": [
+    "",
+    0
+   ],
+   "3052": [
+    "",
+    0
+   ],
+   "3053": [
+    "",
+    0
+   ],
+   "3054": [
+    "",
+    0
+   ],
+   "3055": [
+    "",
+    0
+   ],
+   "3056": [
+    "",
+    0
+   ],
+   "3057": [
+    "",
+    0
+   ],
+   "3058": [
+    "",
+    0
+   ],
+   "3059": [
+    "",
+    0
+   ],
+   "3060": [
+    "",
+    0
+   ],
+   "3061": [
+    "",
+    0
+   ],
+   "3062": [
+    "",
+    0
+   ],
+   "3063": [
+    "",
+    0
+   ],
+   "3064": [
+    "",
+    0
+   ],
+   "3065": [
+    "",
+    0
+   ],
+   "3066": [
+    "",
+    0
+   ],
+   "3067": [
+    "",
+    0
+   ],
+   "3068": [
+    "",
+    0
+   ],
+   "3069": [
+    "",
+    0
+   ],
+   "3070": [
+    "",
+    0
+   ],
+   "3071": [
+    "",
+    0
+   ],
+   "3072": [
+    "",
+    0
+   ],
+   "3073": [
+    "",
+    0
+   ],
+   "3074": [
+    "",
+    0
+   ],
+   "3075": [
+    "",
+    0
+   ],
+   "3076": [
+    "",
+    0
+   ],
+   "3077": [
+    "",
+    0
+   ],
+   "3078": [
+    "",
+    0
+   ],
+   "3079": [
+    "",
+    0
+   ],
+   "3080": [
+    "",
+    0
+   ],
+   "3081": [
+    "",
+    0
+   ],
+   "3082": [
+    "",
+    0
+   ],
+   "3083": [
+    "",
+    0
+   ],
+   "3084": [
+    "",
+    0
+   ],
+   "3085": [
+    "",
+    0
+   ],
+   "3086": [
+    "",
+    0
+   ],
+   "3087": [
+    "",
+    0
+   ],
+   "3088": [
+    "",
+    0
+   ],
+   "3089": [
+    "",
+    0
+   ],
+   "3090": [
+    "",
+    0
+   ],
+   "3091": [
+    "",
+    0
+   ],
+   "3092": [
+    "",
+    0
+   ],
+   "3093": [
+    "",
+    0
+   ],
+   "3094": [
+    "",
+    0
+   ],
+   "3095": [
+    "",
+    0
+   ],
+   "3096": [
+    "",
+    0
+   ],
+   "3097": [
+    "",
+    0
+   ],
+   "3098": [
+    "",
+    0
+   ],
+   "3099": [
+    "",
+    0
+   ],
+   "3100": [
+    "\u0010\u0002ā\u0000 usa Dracofonia!",
+    0
+   ],
+   "3101": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Dracofonia!",
+    0
+   ],
+   "3102": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Dracofonia!",
+    0
+   ],
+   "3103": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Dracofonia!",
+    0
+   ],
+   "3104": [
+    "\u0010\u0002ā\u0000 usa Schiacciacorpo!",
+    0
+   ],
+   "3105": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Schiacciacorpo!",
+    0
+   ],
+   "3106": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Schiacciacorpo!",
+    0
+   ],
+   "3107": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Schiacciacorpo!",
+    0
+   ],
+   "3108": [
+    "\u0010\u0002ā\u0000 usa Decorazione!",
+    0
+   ],
+   "3109": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Decorazione!",
+    0
+   ],
+   "3110": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Decorazione!",
+    0
+   ],
+   "3111": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Decorazione!",
+    0
+   ],
+   "3112": [
+    "\u0010\u0002ā\u0000 usa Tamburattacco!",
+    0
+   ],
+   "3113": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Tamburattacco!",
+    0
+   ],
+   "3114": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Tamburattacco!",
+    0
+   ],
+   "3115": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Tamburattacco!",
+    0
+   ],
+   "3116": [
+    "\u0010\u0002ā\u0000 usa Tagliola!",
+    0
+   ],
+   "3117": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Tagliola!",
+    0
+   ],
+   "3118": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Tagliola!",
+    0
+   ],
+   "3119": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Tagliola!",
+    0
+   ],
+   "3120": [
+    "\u0010\u0002ā\u0000 usa Palla Infuocata!",
+    0
+   ],
+   "3121": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Palla Infuocata!",
+    0
+   ],
+   "3122": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Palla Infuocata!",
+    0
+   ],
+   "3123": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Palla Infuocata!",
+    0
+   ],
+   "3124": [
+    "\u0010\u0002ā\u0000 usa Taglio Maestoso!",
+    0
+   ],
+   "3125": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Taglio Maestoso!",
+    0
+   ],
+   "3126": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Taglio Maestoso!",
+    0
+   ],
+   "3127": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Taglio Maestoso!",
+    0
+   ],
+   "3128": [
+    "\u0010\u0002ā\u0000 usa Colpo Maestoso!",
+    0
+   ],
+   "3129": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Colpo Maestoso!",
+    0
+   ],
+   "3130": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Colpo Maestoso!",
+    0
+   ],
+   "3131": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Colpo Maestoso!",
+    0
+   ],
+   "3132": [
+    "\u0010\u0002ā\u0000 usa Ruota d’Aura!",
+    0
+   ],
+   "3133": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Ruota d’Aura!",
+    0
+   ],
+   "3134": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Ruota d’Aura!",
+    0
+   ],
+   "3135": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Ruota d’Aura!",
+    0
+   ],
+   "3136": [
+    "\u0010\u0002ā\u0000 usa Vastoimpatto!",
+    0
+   ],
+   "3137": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Vastoimpatto!",
+    0
+   ],
+   "3138": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Vastoimpatto!",
+    0
+   ],
+   "3139": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Vastoimpatto!",
+    0
+   ],
+   "3140": [
+    "\u0010\u0002ā\u0000 usa Ramostoccata!",
+    0
+   ],
+   "3141": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Ramostoccata!",
+    0
+   ],
+   "3142": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Ramostoccata!",
+    0
+   ],
+   "3143": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Ramostoccata!",
+    0
+   ],
+   "3144": [
+    "\u0010\u0002ā\u0000 usa Overdrive!",
+    0
+   ],
+   "3145": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Overdrive!",
+    0
+   ],
+   "3146": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Overdrive!",
+    0
+   ],
+   "3147": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Overdrive!",
+    0
+   ],
+   "3148": [
+    "\u0010\u0002ā\u0000 usa Acido Malico!",
+    0
+   ],
+   "3149": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Acido Malico!",
+    0
+   ],
+   "3150": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Acido Malico!",
+    0
+   ],
+   "3151": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Acido Malico!",
+    0
+   ],
+   "3152": [
+    "\u0010\u0002ā\u0000 usa Forza G!",
+    0
+   ],
+   "3153": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Forza G!",
+    0
+   ],
+   "3154": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Forza G!",
+    0
+   ],
+   "3155": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Forza G!",
+    0
+   ],
+   "3156": [
+    "\u0010\u0002ā\u0000 usa Frantumanima!",
+    0
+   ],
+   "3157": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Frantumanima!",
+    0
+   ],
+   "3158": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Frantumanima!",
+    0
+   ],
+   "3159": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Frantumanima!",
+    0
+   ],
+   "3160": [
+    "\u0010\u0002ā\u0000 usa Vapore Incantato!",
+    0
+   ],
+   "3161": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Vapore Incantato!",
+    0
+   ],
+   "3162": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Vapore Incantato!",
+    0
+   ],
+   "3163": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Vapore Incantato!",
+    0
+   ],
+   "3164": [
+    "\u0010\u0002ā\u0000 usa Goccia Vitale!",
+    0
+   ],
+   "3165": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Goccia Vitale!",
+    0
+   ],
+   "3166": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Goccia Vitale!",
+    0
+   ],
+   "3167": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Goccia Vitale!",
+    0
+   ],
+   "3168": [
+    "\u0010\u0002ā\u0000 usa Sbarramento!",
+    0
+   ],
+   "3169": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Sbarramento!",
+    0
+   ],
+   "3170": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Sbarramento!",
+    0
+   ],
+   "3171": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Sbarramento!",
+    0
+   ],
+   "3172": [
+    "\u0010\u0002ā\u0000 usa Supplicolpo!",
+    0
+   ],
+   "3173": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Supplicolpo!",
+    0
+   ],
+   "3174": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Supplicolpo!",
+    0
+   ],
+   "3175": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Supplicolpo!",
+    0
+   ],
+   "3176": [
+    "\u0010\u0002ā\u0000 usa Sfolgorassalto!",
+    0
+   ],
+   "3177": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Sfolgorassalto!",
+    0
+   ],
+   "3178": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Sfolgorassalto!",
+    0
+   ],
+   "3179": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Sfolgorassalto!",
+    0
+   ],
+   "3180": [
+    "\u0010\u0002ā\u0000 usa Raggio Infinito!",
+    0
+   ],
+   "3181": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Raggio Infinito!",
+    0
+   ],
+   "3182": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Raggio Infinito!",
+    0
+   ],
+   "3183": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Raggio Infinito!",
+    0
+   ],
+   "3184": [
+    "\u0010\u0002ā\u0000 usa Raggio d’Acciaio!",
+    0
+   ],
+   "3185": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Raggio d’Acciaio!",
+    0
+   ],
+   "3186": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Raggio d’Acciaio!",
+    0
+   ],
+   "3187": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Raggio d’Acciaio!",
+    0
+   ],
+   "3188": [
+    "\u0010\u0002ā\u0000 usa Vastenergia!",
+    0
+   ],
+   "3189": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Vastenergia!",
+    0
+   ],
+   "3190": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Vastenergia!",
+    0
+   ],
+   "3191": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Vastenergia!",
+    0
+   ],
+   "3192": [
+    "\u0010\u0002ā\u0000 usa Ferrorullo!",
+    0
+   ],
+   "3193": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Ferrorullo!",
+    0
+   ],
+   "3194": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Ferrorullo!",
+    0
+   ],
+   "3195": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Ferrorullo!",
+    0
+   ],
+   "3196": [
+    "\u0010\u0002ā\u0000 usa Squamacolpo!",
+    0
+   ],
+   "3197": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Squamacolpo!",
+    0
+   ],
+   "3198": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Squamacolpo!",
+    0
+   ],
+   "3199": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Squamacolpo!",
+    0
+   ],
+   "3200": [
+    "\u0010\u0002ā\u0000 usa Raggiometeora!",
+    0
+   ],
+   "3201": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Raggiometeora!",
+    0
+   ],
+   "3202": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Raggiometeora!",
+    0
+   ],
+   "3203": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Raggiometeora!",
+    0
+   ],
+   "3204": [
+    "\u0010\u0002ā\u0000 usa Armaguscio!",
+    0
+   ],
+   "3205": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Armaguscio!",
+    0
+   ],
+   "3206": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Armaguscio!",
+    0
+   ],
+   "3207": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Armaguscio!",
+    0
+   ],
+   "3208": [
+    "\u0010\u0002ā\u0000 usa Nebbioscoppio!",
+    0
+   ],
+   "3209": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Nebbioscoppio!",
+    0
+   ],
+   "3210": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Nebbioscoppio!",
+    0
+   ],
+   "3211": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Nebbioscoppio!",
+    0
+   ],
+   "3212": [
+    "\u0010\u0002ā\u0000 usa Erboscivolata!",
+    0
+   ],
+   "3213": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Erboscivolata!",
+    0
+   ],
+   "3214": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Erboscivolata!",
+    0
+   ],
+   "3215": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Erboscivolata!",
+    0
+   ],
+   "3216": [
+    "\u0010\u0002ā\u0000 usa Elettroimpennata!",
+    0
+   ],
+   "3217": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Elettroimpennata!",
+    0
+   ],
+   "3218": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Elettroimpennata!",
+    0
+   ],
+   "3219": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Elettroimpennata!",
+    0
+   ],
+   "3220": [
+    "\u0010\u0002ā\u0000 usa Campopulsar!",
+    0
+   ],
+   "3221": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Campopulsar!",
+    0
+   ],
+   "3222": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Campopulsar!",
+    0
+   ],
+   "3223": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Campopulsar!",
+    0
+   ],
+   "3224": [
+    "\u0010\u0002ā\u0000 usa Strisciacolpo!",
+    0
+   ],
+   "3225": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Strisciacolpo!",
+    0
+   ],
+   "3226": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Strisciacolpo!",
+    0
+   ],
+   "3227": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Strisciacolpo!",
+    0
+   ],
+   "3228": [
+    "\u0010\u0002ā\u0000 usa Fiamminvidia!",
+    0
+   ],
+   "3229": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Fiamminvidia!",
+    0
+   ],
+   "3230": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Fiamminvidia!",
+    0
+   ],
+   "3231": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Fiamminvidia!",
+    0
+   ],
+   "3232": [
+    "\u0010\u0002ā\u0000 usa Sfogarabbia!",
+    0
+   ],
+   "3233": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Sfogarabbia!",
+    0
+   ],
+   "3234": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Sfogarabbia!",
+    0
+   ],
+   "3235": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Sfogarabbia!",
+    0
+   ],
+   "3236": [
+    "\u0010\u0002ā\u0000 usa Poltergeist!",
+    0
+   ],
+   "3237": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Poltergeist!",
+    0
+   ],
+   "3238": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Poltergeist!",
+    0
+   ],
+   "3239": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Poltergeist!",
+    0
+   ],
+   "3240": [
+    "\u0010\u0002ā\u0000 usa Gas Corrosivo!",
+    0
+   ],
+   "3241": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Gas Corrosivo!",
+    0
+   ],
+   "3242": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Gas Corrosivo!",
+    0
+   ],
+   "3243": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Gas Corrosivo!",
+    0
+   ],
+   "3244": [
+    "\u0010\u0002ā\u0000 usa Coaching!",
+    0
+   ],
+   "3245": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Coaching!",
+    0
+   ],
+   "3246": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Coaching!",
+    0
+   ],
+   "3247": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Coaching!",
+    0
+   ],
+   "3248": [
+    "\u0010\u0002ā\u0000 usa Virata!",
+    0
+   ],
+   "3249": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Virata!",
+    0
+   ],
+   "3250": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Virata!",
+    0
+   ],
+   "3251": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Virata!",
+    0
+   ],
+   "3252": [
+    "\u0010\u0002ā\u0000 usa Triplo Axel!",
+    0
+   ],
+   "3253": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Triplo Axel!",
+    0
+   ],
+   "3254": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Triplo Axel!",
+    0
+   ],
+   "3255": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Triplo Axel!",
+    0
+   ],
+   "3256": [
+    "\u0010\u0002ā\u0000 usa Doppia Ala!",
+    0
+   ],
+   "3257": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Doppia Ala!",
+    0
+   ],
+   "3258": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Doppia Ala!",
+    0
+   ],
+   "3259": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Doppia Ala!",
+    0
+   ],
+   "3260": [
+    "\u0010\u0002ā\u0000 usa Sabbiardente!",
+    0
+   ],
+   "3261": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Sabbiardente!",
+    0
+   ],
+   "3262": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Sabbiardente!",
+    0
+   ],
+   "3263": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Sabbiardente!",
+    0
+   ],
+   "3264": [
+    "\u0010\u0002ā\u0000 usa Giunglacura!",
+    0
+   ],
+   "3265": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Giunglacura!",
+    0
+   ],
+   "3266": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Giunglacura!",
+    0
+   ],
+   "3267": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Giunglacura!",
+    0
+   ],
+   "3268": [
+    "\u0010\u0002ā\u0000 usa Pugnotenebra!",
+    0
+   ],
+   "3269": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Pugnotenebra!",
+    0
+   ],
+   "3270": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Pugnotenebra!",
+    0
+   ],
+   "3271": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Pugnotenebra!",
+    0
+   ],
+   "3272": [
+    "\u0010\u0002ā\u0000 usa Idroraffica!",
+    0
+   ],
+   "3273": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Idroraffica!",
+    0
+   ],
+   "3274": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Idroraffica!",
+    0
+   ],
+   "3275": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Idroraffica!",
+    0
+   ],
+   "3276": [
+    "\u0010\u0002ā\u0000 usa Elettrogabbia!",
+    0
+   ],
+   "3277": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Elettrogabbia!",
+    0
+   ],
+   "3278": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Elettrogabbia!",
+    0
+   ],
+   "3279": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Elettrogabbia!",
+    0
+   ],
+   "3280": [
+    "\u0010\u0002ā\u0000 usa Dragoenergia!",
+    0
+   ],
+   "3281": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Dragoenergia!",
+    0
+   ],
+   "3282": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Dragoenergia!",
+    0
+   ],
+   "3283": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Dragoenergia!",
+    0
+   ],
+   "3284": [
+    "\u0010\u0002ā\u0000 usa Sguardo Gelido!",
+    0
+   ],
+   "3285": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Sguardo Gelido!",
+    0
+   ],
+   "3286": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Sguardo Gelido!",
+    0
+   ],
+   "3287": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Sguardo Gelido!",
+    0
+   ],
+   "3288": [
+    "\u0010\u0002ā\u0000 usa Furia Ardente!",
+    0
+   ],
+   "3289": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Furia Ardente!",
+    0
+   ],
+   "3290": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Furia Ardente!",
+    0
+   ],
+   "3291": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Furia Ardente!",
+    0
+   ],
+   "3292": [
+    "\u0010\u0002ā\u0000 usa Calcio Tonante!",
+    0
+   ],
+   "3293": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Calcio Tonante!",
+    0
+   ],
+   "3294": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Calcio Tonante!",
+    0
+   ],
+   "3295": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Calcio Tonante!",
+    0
+   ],
+   "3296": [
+    "\u0010\u0002ā\u0000 usa Lancia Glaciale!",
+    0
+   ],
+   "3297": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Lancia Glaciale!",
+    0
+   ],
+   "3298": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Lancia Glaciale!",
+    0
+   ],
+   "3299": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Lancia Glaciale!",
+    0
+   ],
+   "3300": [
+    "\u0010\u0002ā\u0000 usa Schegge Astrali!",
+    0
+   ],
+   "3301": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Schegge Astrali!",
+    0
+   ],
+   "3302": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Schegge Astrali!",
+    0
+   ],
+   "3303": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Schegge Astrali!",
+    0
+   ],
+   "3304": [
+    "\u0010\u0002ā\u0000 usa Inquietantesimo!",
+    0
+   ],
+   "3305": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Inquietantesimo!",
+    0
+   ],
+   "3306": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Inquietantesimo!",
+    0
+   ],
+   "3307": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Inquietantesimo!",
+    0
+   ],
+   "3308": [
+    "\u0010\u0002ā\u0000 usa Artigli Fatali!",
+    0
+   ],
+   "3309": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Artigli Fatali!",
+    0
+   ],
+   "3310": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Artigli Fatali!",
+    0
+   ],
+   "3311": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Artigli Fatali!",
+    0
+   ],
+   "3312": [
+    "\u0010\u0002ā\u0000 usa Barrierassalto!",
+    0
+   ],
+   "3313": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Barrierassalto!",
+    0
+   ],
+   "3314": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Barrierassalto!",
+    0
+   ],
+   "3315": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Barrierassalto!",
+    0
+   ],
+   "3316": [
+    "\u0010\u0002ā\u0000 usa Scambioforza!",
+    0
+   ],
+   "3317": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Scambioforza!",
+    0
+   ],
+   "3318": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Scambioforza!",
+    0
+   ],
+   "3319": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Scambioforza!",
+    0
+   ],
+   "3320": [
+    "\u0010\u0002ā\u0000 usa Rocciascure!",
+    0
+   ],
+   "3321": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Rocciascure!",
+    0
+   ],
+   "3322": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Rocciascure!",
+    0
+   ],
+   "3323": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Rocciascure!",
+    0
+   ],
+   "3324": [
+    "\u0010\u0002ā\u0000 usa Tempesta Zefirea!",
+    0
+   ],
+   "3325": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Tempesta Zefirea!",
+    0
+   ],
+   "3326": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Tempesta Zefirea!",
+    0
+   ],
+   "3327": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Tempesta Zefirea!",
+    0
+   ],
+   "3328": [
+    "\u0010\u0002ā\u0000 usa Forza Mistica!",
+    0
+   ],
+   "3329": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Forza Mistica!",
+    0
+   ],
+   "3330": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Forza Mistica!",
+    0
+   ],
+   "3331": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Forza Mistica!",
+    0
+   ],
+   "3332": [
+    "\u0010\u0002ā\u0000 usa Ira Furente!",
+    0
+   ],
+   "3333": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Ira Furente!",
+    0
+   ],
+   "3334": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Ira Furente!",
+    0
+   ],
+   "3335": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Ira Furente!",
+    0
+   ],
+   "3336": [
+    "\u0010\u0002ā\u0000 usa Ondaschianto!",
+    0
+   ],
+   "3337": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Ondaschianto!",
+    0
+   ],
+   "3338": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Ondaschianto!",
+    0
+   ],
+   "3339": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Ondaschianto!",
+    0
+   ],
+   "3340": [
+    "\u0010\u0002ā\u0000 usa Clorofillaser!",
+    0
+   ],
+   "3341": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Clorofillaser!",
+    0
+   ],
+   "3342": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Clorofillaser!",
+    0
+   ],
+   "3343": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Clorofillaser!",
+    0
+   ],
+   "3344": [
+    "\u0010\u0002ā\u0000 usa Soffio d’Iceberg!",
+    0
+   ],
+   "3345": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Soffio d’Iceberg!",
+    0
+   ],
+   "3346": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Soffio d’Iceberg!",
+    0
+   ],
+   "3347": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Soffio d’Iceberg!",
+    0
+   ],
+   "3348": [
+    "\u0010\u0002ā\u0000 usa Danzavittoria!",
+    0
+   ],
+   "3349": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Danzavittoria!",
+    0
+   ],
+   "3350": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Danzavittoria!",
+    0
+   ],
+   "3351": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Danzavittoria!",
+    0
+   ],
+   "3352": [
+    "\u0010\u0002ā\u0000 usa Scontro Frontale!",
+    0
+   ],
+   "3353": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Scontro Frontale!",
+    0
+   ],
+   "3354": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Scontro Frontale!",
+    0
+   ],
+   "3355": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Scontro Frontale!",
+    0
+   ],
+   "3356": [
+    "\u0010\u0002ā\u0000 usa Mille Fielespine!",
+    0
+   ],
+   "3357": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Mille Fielespine!",
+    0
+   ],
+   "3358": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Mille Fielespine!",
+    0
+   ],
+   "3359": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Mille Fielespine!",
+    0
+   ],
+   "3360": [
+    "\u0010\u0002ā\u0000 usa Ali d’Aura!",
+    0
+   ],
+   "3361": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Ali d’Aura!",
+    0
+   ],
+   "3362": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Ali d’Aura!",
+    0
+   ],
+   "3363": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Ali d’Aura!",
+    0
+   ],
+   "3364": [
+    "\u0010\u0002ā\u0000 usa Livore!",
+    0
+   ],
+   "3365": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Livore!",
+    0
+   ],
+   "3366": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Livore!",
+    0
+   ],
+   "3367": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Livore!",
+    0
+   ],
+   "3368": [
+    "\u0010\u0002ā\u0000 usa Barricata!",
+    0
+   ],
+   "3369": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Barricata!",
+    0
+   ],
+   "3370": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Barricata!",
+    0
+   ],
+   "3371": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Barricata!",
+    0
+   ],
+   "3372": [
+    "\u0010\u0002ā\u0000 usa Triplodardo!",
+    0
+   ],
+   "3373": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Triplodardo!",
+    0
+   ],
+   "3374": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Triplodardo!",
+    0
+   ],
+   "3375": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Triplodardo!",
+    0
+   ],
+   "3376": [
+    "\u0010\u0002ā\u0000 usa Corteo Spettrale!",
+    0
+   ],
+   "3377": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Corteo Spettrale!",
+    0
+   ],
+   "3378": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Corteo Spettrale!",
+    0
+   ],
+   "3379": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Corteo Spettrale!",
+    0
+   ],
+   "3380": [
+    "\u0010\u0002ā\u0000 usa Lama Milleflutti!",
+    0
+   ],
+   "3381": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Lama Milleflutti!",
+    0
+   ],
+   "3382": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Lama Milleflutti!",
+    0
+   ],
+   "3383": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Lama Milleflutti!",
+    0
+   ],
+   "3384": [
+    "\u0010\u0002ā\u0000 usa Tempesta Boreale!",
+    0
+   ],
+   "3385": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Tempesta Boreale!",
+    0
+   ],
+   "3386": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Tempesta Boreale!",
+    0
+   ],
+   "3387": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Tempesta Boreale!",
+    0
+   ],
+   "3388": [
+    "\u0010\u0002ā\u0000 usa Tempesta Tonante!",
+    0
+   ],
+   "3389": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Tempesta Tonante!",
+    0
+   ],
+   "3390": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Tempesta Tonante!",
+    0
+   ],
+   "3391": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Tempesta Tonante!",
+    0
+   ],
+   "3392": [
+    "\u0010\u0002ā\u0000 usa Tempesta Ardente!",
+    0
+   ],
+   "3393": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Tempesta Ardente!",
+    0
+   ],
+   "3394": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Tempesta Ardente!",
+    0
+   ],
+   "3395": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Tempesta Ardente!",
+    0
+   ],
+   "3396": [
+    "\u0010\u0002ā\u0000 usa Invocaluna!",
+    0
+   ],
+   "3397": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Invocaluna!",
+    0
+   ],
+   "3398": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Invocaluna!",
+    0
+   ],
+   "3399": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Invocaluna!",
+    0
+   ],
+   "3400": [
+    "\u0010\u0002ā\u0000 usa Baldimpulso!",
+    0
+   ],
+   "3401": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Baldimpulso!",
+    0
+   ],
+   "3402": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Baldimpulso!",
+    0
+   ],
+   "3403": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Baldimpulso!",
+    0
+   ],
+   "3404": [
+    "\u0010\u0002ā\u0000 usa Terascoppio!",
+    0
+   ],
+   "3405": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Terascoppio!",
+    0
+   ],
+   "3406": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Terascoppio!",
+    0
+   ],
+   "3407": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Terascoppio!",
+    0
+   ],
+   "3408": [
+    "\u0010\u0002ā\u0000 usa Telatrappola!",
+    0
+   ],
+   "3409": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Telatrappola!",
+    0
+   ],
+   "3410": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Telatrappola!",
+    0
+   ],
+   "3411": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Telatrappola!",
+    0
+   ],
+   "3412": [
+    "\u0010\u0002ā\u0000 usa Calcio ad Ascia!",
+    0
+   ],
+   "3413": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Calcio ad Ascia!",
+    0
+   ],
+   "3414": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Calcio ad Ascia!",
+    0
+   ],
+   "3415": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Calcio ad Ascia!",
+    0
+   ],
+   "3416": [
+    "\u0010\u0002ā\u0000 usa Omaggio ai KO!",
+    0
+   ],
+   "3417": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Omaggio ai KO!",
+    0
+   ],
+   "3418": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Omaggio ai KO!",
+    0
+   ],
+   "3419": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Omaggio ai KO!",
+    0
+   ],
+   "3420": [
+    "\u0010\u0002ā\u0000 usa Fotocollisione!",
+    0
+   ],
+   "3421": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Fotocollisione!",
+    0
+   ],
+   "3422": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Fotocollisione!",
+    0
+   ],
+   "3423": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Fotocollisione!",
+    0
+   ],
+   "3424": [
+    "\u0010\u0002ā\u0000 usa Alta Cucina!",
+    0
+   ],
+   "3425": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Alta Cucina!",
+    0
+   ],
+   "3426": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Alta Cucina!",
+    0
+   ],
+   "3427": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Alta Cucina!",
+    0
+   ],
+   "3428": [
+    "\u0010\u0002ā\u0000 usa Pugnojet!",
+    0
+   ],
+   "3429": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Pugnojet!",
+    0
+   ],
+   "3430": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Pugnojet!",
+    0
+   ],
+   "3431": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Pugnojet!",
+    0
+   ],
+   "3432": [
+    "\u0010\u0002ā\u0000 usa Essenza Piccante!",
+    0
+   ],
+   "3433": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Essenza Piccante!",
+    0
+   ],
+   "3434": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Essenza Piccante!",
+    0
+   ],
+   "3435": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Essenza Piccante!",
+    0
+   ],
+   "3436": [
+    "\u0010\u0002ā\u0000 usa Slittaruote!",
+    0
+   ],
+   "3437": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Slittaruote!",
+    0
+   ],
+   "3438": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Slittaruote!",
+    0
+   ],
+   "3439": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Slittaruote!",
+    0
+   ],
+   "3440": [
+    "\u0010\u0002ā\u0000 usa Infestazione!",
+    0
+   ],
+   "3441": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Infestazione!",
+    0
+   ],
+   "3442": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Infestazione!",
+    0
+   ],
+   "3443": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Infestazione!",
+    0
+   ],
+   "3444": [
+    "\u0010\u0002ā\u0000 usa Vortighiaccio!",
+    0
+   ],
+   "3445": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Vortighiaccio!",
+    0
+   ],
+   "3446": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Vortighiaccio!",
+    0
+   ],
+   "3447": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Vortighiaccio!",
+    0
+   ],
+   "3448": [
+    "\u0010\u0002ā\u0000 usa Spadoncarica!",
+    0
+   ],
+   "3449": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Spadoncarica!",
+    0
+   ],
+   "3450": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Spadoncarica!",
+    0
+   ],
+   "3451": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Spadoncarica!",
+    0
+   ],
+   "3452": [
+    "\u0010\u0002ā\u0000 usa Preghiera Vitale!",
+    0
+   ],
+   "3453": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Preghiera Vitale!",
+    0
+   ],
+   "3454": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Preghiera Vitale!",
+    0
+   ],
+   "3455": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Preghiera Vitale!",
+    0
+   ],
+   "3456": [
+    "\u0010\u0002ā\u0000 usa Sotto Sale!",
+    0
+   ],
+   "3457": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Sotto Sale!",
+    0
+   ],
+   "3458": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Sotto Sale!",
+    0
+   ],
+   "3459": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Sotto Sale!",
+    0
+   ],
+   "3460": [
+    "\u0010\u0002ā\u0000 usa Triplo Tuffo!",
+    0
+   ],
+   "3461": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Triplo Tuffo!",
+    0
+   ],
+   "3462": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Triplo Tuffo!",
+    0
+   ],
+   "3463": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Triplo Tuffo!",
+    0
+   ],
+   "3464": [
+    "\u0010\u0002ā\u0000 usa Glitturbine!",
+    0
+   ],
+   "3465": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Glitturbine!",
+    0
+   ],
+   "3466": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Glitturbine!",
+    0
+   ],
+   "3467": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Glitturbine!",
+    0
+   ],
+   "3468": [
+    "\u0010\u0002ā\u0000 usa Ricalco!",
+    0
+   ],
+   "3469": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Ricalco!",
+    0
+   ],
+   "3470": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Ricalco!",
+    0
+   ],
+   "3471": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Ricalco!",
+    0
+   ],
+   "3472": [
+    "\u0010\u0002ā\u0000 usa Alleggerimento!",
+    0
+   ],
+   "3473": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Alleggerimento!",
+    0
+   ],
+   "3474": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Alleggerimento!",
+    0
+   ],
+   "3475": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Alleggerimento!",
+    0
+   ],
+   "3476": [
+    "\u0010\u0002ā\u0000 usa Genufendente!",
+    0
+   ],
+   "3477": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Genufendente!",
+    0
+   ],
+   "3478": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Genufendente!",
+    0
+   ],
+   "3479": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Genufendente!",
+    0
+   ],
+   "3480": [
+    "\u0010\u0002ā\u0000 usa Prestigiafiore!",
+    0
+   ],
+   "3481": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Prestigiafiore!",
+    0
+   ],
+   "3482": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Prestigiafiore!",
+    0
+   ],
+   "3483": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Prestigiafiore!",
+    0
+   ],
+   "3484": [
+    "\u0010\u0002ā\u0000 usa Canzone Ardente!",
+    0
+   ],
+   "3485": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Canzone Ardente!",
+    0
+   ],
+   "3486": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Canzone Ardente!",
+    0
+   ],
+   "3487": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Canzone Ardente!",
+    0
+   ],
+   "3488": [
+    "\u0010\u0002ā\u0000 usa Idroballetto!",
+    0
+   ],
+   "3489": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Idroballetto!",
+    0
+   ],
+   "3490": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Idroballetto!",
+    0
+   ],
+   "3491": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Idroballetto!",
+    0
+   ],
+   "3492": [
+    "\u0010\u0002ā\u0000 usa Scatenatoro!",
+    0
+   ],
+   "3493": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Scatenatoro!",
+    0
+   ],
+   "3494": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Scatenatoro!",
+    0
+   ],
+   "3495": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Scatenatoro!",
+    0
+   ],
+   "3496": [
+    "\u0010\u0002ā\u0000 usa Corsa all’Oro!",
+    0
+   ],
+   "3497": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Corsa all’Oro!",
+    0
+   ],
+   "3498": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Corsa all’Oro!",
+    0
+   ],
+   "3499": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Corsa all’Oro!",
+    0
+   ],
+   "3500": [
+    "\u0010\u0002ā\u0000 usa Psicolama!",
+    0
+   ],
+   "3501": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Psicolama!",
+    0
+   ],
+   "3502": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Psicolama!",
+    0
+   ],
+   "3503": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Psicolama!",
+    0
+   ],
+   "3504": [
+    "\u0010\u0002ā\u0000 usa Idrovapore!",
+    0
+   ],
+   "3505": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Idrovapore!",
+    0
+   ],
+   "3506": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Idrovapore!",
+    0
+   ],
+   "3507": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Idrovapore!",
+    0
+   ],
+   "3508": [
+    "\u0010\u0002ā\u0000 usa Catastrofe!",
+    0
+   ],
+   "3509": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Catastrofe!",
+    0
+   ],
+   "3510": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Catastrofe!",
+    0
+   ],
+   "3511": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Catastrofe!",
+    0
+   ],
+   "3512": [
+    "\u0010\u0002ā\u0000 usa Turboschianto!",
+    0
+   ],
+   "3513": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Turboschianto!",
+    0
+   ],
+   "3514": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Turboschianto!",
+    0
+   ],
+   "3515": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Turboschianto!",
+    0
+   ],
+   "3516": [
+    "\u0010\u0002ā\u0000 usa Fulmiscatto!",
+    0
+   ],
+   "3517": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Fulmiscatto!",
+    0
+   ],
+   "3518": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Fulmiscatto!",
+    0
+   ],
+   "3519": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Fulmiscatto!",
+    0
+   ],
+   "3520": [
+    "\u0010\u0002ā\u0000 usa Tagliacoda!",
+    0
+   ],
+   "3521": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Tagliacoda!",
+    0
+   ],
+   "3522": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Tagliacoda!",
+    0
+   ],
+   "3523": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Tagliacoda!",
+    0
+   ],
+   "3524": [
+    "\u0010\u0002ā\u0000 usa Freddura!",
+    0
+   ],
+   "3525": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Freddura!",
+    0
+   ],
+   "3526": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Freddura!",
+    0
+   ],
+   "3527": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Freddura!",
+    0
+   ],
+   "3528": [
+    "\u0010\u0002ā\u0000 usa Pulizie!",
+    0
+   ],
+   "3529": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Pulizie!",
+    0
+   ],
+   "3530": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Pulizie!",
+    0
+   ],
+   "3531": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Pulizie!",
+    0
+   ],
+   "3532": [
+    "\u0010\u0002ā\u0000 usa Vista Innevata!",
+    0
+   ],
+   "3533": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Vista Innevata!",
+    0
+   ],
+   "3534": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Vista Innevata!",
+    0
+   ],
+   "3535": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Vista Innevata!",
+    0
+   ],
+   "3536": [
+    "\u0010\u0002ā\u0000 usa Balzo!",
+    0
+   ],
+   "3537": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Balzo!",
+    0
+   ],
+   "3538": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Balzo!",
+    0
+   ],
+   "3539": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Balzo!",
+    0
+   ],
+   "3540": [
+    "\u0010\u0002ā\u0000 usa Apripista!",
+    0
+   ],
+   "3541": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Apripista!",
+    0
+   ],
+   "3542": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Apripista!",
+    0
+   ],
+   "3543": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Apripista!",
+    0
+   ],
+   "3544": [
+    "\u0010\u0002ā\u0000 usa Doccia Fredda!",
+    0
+   ],
+   "3545": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Doccia Fredda!",
+    0
+   ],
+   "3546": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Doccia Fredda!",
+    0
+   ],
+   "3547": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Doccia Fredda!",
+    0
+   ],
+   "3548": [
+    "\u0010\u0002ā\u0000 usa Ipertrapano!",
+    0
+   ],
+   "3549": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Ipertrapano!",
+    0
+   ],
+   "3550": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Ipertrapano!",
+    0
+   ],
+   "3551": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Ipertrapano!",
+    0
+   ],
+   "3552": [
+    "\u0010\u0002ā\u0000 usa Doppioraggio!",
+    0
+   ],
+   "3553": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Doppioraggio!",
+    0
+   ],
+   "3554": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Doppioraggio!",
+    0
+   ],
+   "3555": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Doppioraggio!",
+    0
+   ],
+   "3556": [
+    "\u0010\u0002ā\u0000 usa Pugno Furibondo!",
+    0
+   ],
+   "3557": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Pugno Furibondo!",
+    0
+   ],
+   "3558": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Pugno Furibondo!",
+    0
+   ],
+   "3559": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Pugno Furibondo!",
+    0
+   ],
+   "3560": [
+    "\u0010\u0002ā\u0000 usa Corazza Cannone!",
+    0
+   ],
+   "3561": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Corazza Cannone!",
+    0
+   ],
+   "3562": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Corazza Cannone!",
+    0
+   ],
+   "3563": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Corazza Cannone!",
+    0
+   ],
+   "3564": [
+    "\u0010\u0002ā\u0000 usa Lama del Rimorso!",
+    0
+   ],
+   "3565": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Lama del Rimorso!",
+    0
+   ],
+   "3566": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Lama del Rimorso!",
+    0
+   ],
+   "3567": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Lama del Rimorso!",
+    0
+   ],
+   "3568": [
+    "\u0010\u0002ā\u0000 usa Doppiolampo!",
+    0
+   ],
+   "3569": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Doppiolampo!",
+    0
+   ],
+   "3570": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Doppiolampo!",
+    0
+   ],
+   "3571": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Doppiolampo!",
+    0
+   ],
+   "3572": [
+    "\u0010\u0002ā\u0000 usa Granmartello!",
+    0
+   ],
+   "3573": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Granmartello!",
+    0
+   ],
+   "3574": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Granmartello!",
+    0
+   ],
+   "3575": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Granmartello!",
+    0
+   ],
+   "3576": [
+    "\u0010\u0002ā\u0000 usa Ritorsione!",
+    0
+   ],
+   "3577": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Ritorsione!",
+    0
+   ],
+   "3578": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Ritorsione!",
+    0
+   ],
+   "3579": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Ritorsione!",
+    0
+   ],
+   "3580": [
+    "\u0010\u0002ā\u0000 usa Idrotaglio!",
+    0
+   ],
+   "3581": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Idrotaglio!",
+    0
+   ],
+   "3582": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Idrotaglio!",
+    0
+   ],
+   "3583": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Idrotaglio!",
+    0
+   ],
+   "3584": [
+    "\u0010\u0002ā\u0000 usa Turboustione!",
+    0
+   ],
+   "3585": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Turboustione!",
+    0
+   ],
+   "3586": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Turboustione!",
+    0
+   ],
+   "3587": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Turboustione!",
+    0
+   ],
+   "3588": [
+    "\u0010\u0002ā\u0000 usa Turbotenebra!",
+    0
+   ],
+   "3589": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Turbotenebra!",
+    0
+   ],
+   "3590": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Turbotenebra!",
+    0
+   ],
+   "3591": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Turbotenebra!",
+    0
+   ],
+   "3592": [
+    "\u0010\u0002ā\u0000 usa Turbotossina!",
+    0
+   ],
+   "3593": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Turbotossina!",
+    0
+   ],
+   "3594": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Turbotossina!",
+    0
+   ],
+   "3595": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Turbotossina!",
+    0
+   ],
+   "3596": [
+    "\u0010\u0002ā\u0000 usa Turborissa!",
+    0
+   ],
+   "3597": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Turborissa!",
+    0
+   ],
+   "3598": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Turborissa!",
+    0
+   ],
+   "3599": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Turborissa!",
+    0
+   ],
+   "3600": [
+    "\u0010\u0002ā\u0000 usa Turboincanto!",
+    0
+   ],
+   "3601": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Turboincanto!",
+    0
+   ],
+   "3602": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Turboincanto!",
+    0
+   ],
+   "3603": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Turboincanto!",
+    0
+   ],
+   "3604": [
+    "\u0010\u0002ā\u0000 usa Luna Rossa!",
+    0
+   ],
+   "3605": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Luna Rossa!",
+    0
+   ],
+   "3606": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Luna Rossa!",
+    0
+   ],
+   "3607": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Luna Rossa!",
+    0
+   ],
+   "3608": [
+    "\u0010\u0002ā\u0000 usa Spruzzatè!",
+    0
+   ],
+   "3609": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Spruzzatè!",
+    0
+   ],
+   "3610": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Spruzzatè!",
+    0
+   ],
+   "3611": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Spruzzatè!",
+    0
+   ],
+   "3612": [
+    "\u0010\u0002ā\u0000 usa Bomba Sciroppata!",
+    0
+   ],
+   "3613": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Bomba Sciroppata!",
+    0
+   ],
+   "3614": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Bomba Sciroppata!",
+    0
+   ],
+   "3615": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Bomba Sciroppata!",
+    0
+   ],
+   "3616": [
+    "\u0010\u0002ā\u0000 usa Clava di Liane!",
+    0
+   ],
+   "3617": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Clava di Liane!",
+    0
+   ],
+   "3618": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Clava di Liane!",
+    0
+   ],
+   "3619": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Clava di Liane!",
+    0
+   ],
+   "3620": [
+    "\u0010\u0002ā\u0000 usa Elettroraggio!",
+    0
+   ],
+   "3621": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Elettroraggio!",
+    0
+   ],
+   "3622": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Elettroraggio!",
+    0
+   ],
+   "3623": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Elettroraggio!",
+    0
+   ],
+   "3624": [
+    "\u0010\u0002ā\u0000 usa Teracluster!",
+    0
+   ],
+   "3625": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Teracluster!",
+    0
+   ],
+   "3626": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Teracluster!",
+    0
+   ],
+   "3627": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Teracluster!",
+    0
+   ],
+   "3628": [
+    "\u0010\u0002ā\u0000 usa Irregolaser!",
+    0
+   ],
+   "3629": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Irregolaser!",
+    0
+   ],
+   "3630": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Irregolaser!",
+    0
+   ],
+   "3631": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Irregolaser!",
+    0
+   ],
+   "3632": [
+    "\u0010\u0002ā\u0000 usa Egida Ignea!",
+    0
+   ],
+   "3633": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Egida Ignea!",
+    0
+   ],
+   "3634": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Egida Ignea!",
+    0
+   ],
+   "3635": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Egida Ignea!",
+    0
+   ],
+   "3636": [
+    "\u0010\u0002ā\u0000 usa Saetta!",
+    0
+   ],
+   "3637": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Saetta!",
+    0
+   ],
+   "3638": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Saetta!",
+    0
+   ],
+   "3639": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Saetta!",
+    0
+   ],
+   "3640": [
+    "\u0010\u0002ā\u0000 usa Taglio Poderoso!",
+    0
+   ],
+   "3641": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Taglio Poderoso!",
+    0
+   ],
+   "3642": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Taglio Poderoso!",
+    0
+   ],
+   "3643": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Taglio Poderoso!",
+    0
+   ],
+   "3644": [
+    "\u0010\u0002ā\u0000 usa Tachiontaglio!",
+    0
+   ],
+   "3645": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Tachiontaglio!",
+    0
+   ],
+   "3646": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Tachiontaglio!",
+    0
+   ],
+   "3647": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Tachiontaglio!",
+    0
+   ],
+   "3648": [
+    "\u0010\u0002ā\u0000 usa Pressa d’Acciaio!",
+    0
+   ],
+   "3649": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Pressa d’Acciaio!",
+    0
+   ],
+   "3650": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Pressa d’Acciaio!",
+    0
+   ],
+   "3651": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Pressa d’Acciaio!",
+    0
+   ],
+   "3652": [
+    "\u0010\u0002ā\u0000 usa Grido del Drago!",
+    0
+   ],
+   "3653": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Grido del Drago!",
+    0
+   ],
+   "3654": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Grido del Drago!",
+    0
+   ],
+   "3655": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Grido del Drago!",
+    0
+   ],
+   "3656": [
+    "\u0010\u0002ā\u0000 usa Ammaliavoce!",
+    0
+   ],
+   "3657": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Ammaliavoce!",
+    0
+   ],
+   "3658": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Ammaliavoce!",
+    0
+   ],
+   "3659": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Ammaliavoce!",
+    0
+   ],
+   "3660": [
+    "\u0010\u0002ā\u0000 usa Rabbia Bruciante!",
+    0
+   ],
+   "3661": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Rabbia Bruciante!",
+    0
+   ],
+   "3662": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Rabbia Bruciante!",
+    0
+   ],
+   "3663": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Rabbia Bruciante!",
+    0
+   ],
+   "3664": [
+    "\u0010\u0002ā\u0000 usa Elettrotuffo!",
+    0
+   ],
+   "3665": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Elettrotuffo!",
+    0
+   ],
+   "3666": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Elettrotuffo!",
+    0
+   ],
+   "3667": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Elettrotuffo!",
+    0
+   ],
+   "3668": [
+    "\u0010\u0002ā\u0000 usa Psicorumore!",
+    0
+   ],
+   "3669": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Psicorumore!",
+    0
+   ],
+   "3670": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Psicorumore!",
+    0
+   ],
+   "3671": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Psicorumore!",
+    0
+   ],
+   "3672": [
+    "\u0010\u0002ā\u0000 usa Colpo di Mano!",
+    0
+   ],
+   "3673": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Colpo di Mano!",
+    0
+   ],
+   "3674": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Colpo di Mano!",
+    0
+   ],
+   "3675": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Colpo di Mano!",
+    0
+   ],
+   "3676": [
+    "\u0010\u0002ā\u0000 usa Intossicatena!",
+    0
+   ],
+   "3677": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Intossicatena!",
+    0
+   ],
+   "3678": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Intossicatena!",
+    0
+   ],
+   "3679": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Intossicatena!",
+    0
+   ],
+   "3680": [
+    "\u0010\u0002ā\u0000 usa Tabula Laser!",
+    0
+   ],
+   "3681": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 selvatico usa Tabula Laser!",
+    0
+   ],
+   "3682": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 nemico usa Tabula Laser!",
+    0
+   ],
+   "3683": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002ā\u0000 dominante usa Tabula Laser!",
+    0
+   ]
+  }
+ },
+ "15": {
+  "align": true,
+  "changes": {
+   "1950": [
+    "\u0010\u0002Ă\u0000 è sotto sale!",
+    0
+   ],
+   "1951": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 selvatico è sotto sale!",
+    0
+   ],
+   "1952": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 avversario è sotto sale!",
+    0
+   ],
+   "1953": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n è sotto sale!",
+    0
+   ],
+   "1954": [
+    "\u0010\u0002Ă\u0000 torna in forze e può lottare di nuovo!",
+    0
+   ],
+   "1955": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 selvatico torna in forze e può lottare di nuovo!",
+    0
+   ],
+   "1956": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 avversario torna in forze e può lottare di nuovo!",
+    0
+   ],
+   "1957": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n torna in forze e può lottare\ndi nuovo!",
+    0
+   ],
+   "1958": [
+    "\u0010\u0002Ă\u0000 copia l’abilità \u0010\u0002Ć\u0002 di \u0010\u0002Ă\u0001!",
+    0
+   ],
+   "1959": [
+    "\u0010\u0002Ă\u0000 copia l’abilità \u0010\u0002Ć\u0002\n\u0010\u0001ဂ\u0010\u0002ᔄ\u0001\u0010\u0002Ă\u0001 selvatico!",
+    0
+   ],
+   "1960": [
+    "\u0010\u0002Ă\u0000 copia l’abilità \u0010\u0002Ć\u0002\n\u0010\u0001ဂ\u0010\u0002ᔄ\u0001\u0010\u0002Ă\u0001 avversario!",
+    0
+   ],
+   "1961": [
+    "\u0010\u0002Ă\u0000 copia l’abilità \u0010\u0002Ć\u0002\n\u0010\u0001ဂ\u0010\u0002ᔄ\u0001\u0010\u0002Ă\u0001 di \u0010\u0002Ā\u000b!",
+    0
+   ],
+   "1962": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 selvatico copia l’abilità \u0010\u0002Ć\u0002\ndi \u0010\u0002Ă\u0001!",
+    0
+   ],
+   "1963": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 selvatico copia l’abilità \u0010\u0002Ć\u0002\n\u0010\u0001ဂ\u0010\u0002ᔄ\u0001\u0010\u0002Ă\u0001 selvatico!",
+    0
+   ],
+   "1964": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 avversario copia l’abilità \u0010\u0002Ć\u0002\ndi \u0010\u0002Ă\u0001!",
+    0
+   ],
+   "1965": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 avversario copia l’abilità \u0010\u0002Ć\u0002\n\u0010\u0001ဂ\u0010\u0002ᔄ\u0001\u0010\u0002Ă\u0001 bersaglio!",
+    0
+   ],
+   "1966": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n copia l’abilità\n\u0010\u0002Ć\u0002 di \u0010\u0002Ă\u0001!",
+    0
+   ],
+   "1967": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n copia l’abilità\n\u0010\u0002Ć\u0002 \u0010\u0001ဂ\u0010\u0002ᔄ\u0001\u0010\u0002Ă\u0001 di \u0010\u0002Ā\u000b!",
+    0
+   ],
+   "1968": [
+    "\u0010\u0002Ă\u0000 scioglie \u0010\u0002ᔀ\u0002\u0010\u0002ĉ\u0002\ndi \u0010\u0002Ă\u0001!",
+    0
+   ],
+   "1969": [
+    "\u0010\u0002Ă\u0000 scioglie \u0010\u0002ᔀ\u0002\u0010\u0002ĉ\u0002\n\u0010\u0001ဂ\u0010\u0002ᔄ\u0001\u0010\u0002Ă\u0001 selvatico!",
+    0
+   ],
+   "1970": [
+    "\u0010\u0002Ă\u0000 scioglie \u0010\u0002ᔀ\u0002\u0010\u0002ĉ\u0002\n\u0010\u0001ဂ\u0010\u0002ᔄ\u0001\u0010\u0002Ă\u0001 avversario!",
+    0
+   ],
+   "1971": [
+    "\u0010\u0002Ă\u0000 scioglie \u0010\u0002ᔀ\u0002\u0010\u0002ĉ\u0002\n\u0010\u0001ဂ\u0010\u0002ᔄ\u0001\u0010\u0002Ă\u0001 di \u0010\u0002Ā\u000b!",
+    0
+   ],
+   "1972": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 selvatico scioglie \u0010\u0002ᔀ\u0002\u0010\u0002ĉ\u0002\ndi \u0010\u0002Ă\u0001!",
+    0
+   ],
+   "1973": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 selvatico scioglie \u0010\u0002ᔀ\u0002\u0010\u0002ĉ\u0002\n\u0010\u0001ဂ\u0010\u0002ᔄ\u0001\u0010\u0002Ă\u0001 selvatico!",
+    0
+   ],
+   "1974": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 avversario scioglie \u0010\u0002ᔀ\u0002\u0010\u0002ĉ\u0002\ndi \u0010\u0002Ă\u0001!",
+    0
+   ],
+   "1975": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 avversario scioglie \u0010\u0002ᔀ\u0002\u0010\u0002ĉ\u0002\n\u0010\u0001ဂ\u0010\u0002ᔄ\u0001\u0010\u0002Ă\u0001 bersaglio!",
+    0
+   ],
+   "1976": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n scioglie\n\u0010\u0002ᔀ\u0002\u0010\u0002ĉ\u0002 di \u0010\u0002Ă\u0001!",
+    0
+   ],
+   "1977": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n scioglie \u0010\u0002ᔀ\u0002\u0010\u0002ĉ\u0002\n\u0010\u0001ဂ\u0010\u0002ᔄ\u0001\u0010\u0002Ă\u0001 di \u0010\u0002Ā\u000b!",
+    0
+   ],
+   "1978": [
+    "\u0010\u0002Ă\u0000 ha invertito gli effetti attivi nelle due metà del campo!",
+    0
+   ],
+   "1979": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 selvatico ha invertito gli effetti attivi nelle due metà\ndel campo!",
+    0
+   ],
+   "1980": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 avversario ha invertito gli effetti attivi nelle due metà\ndel campo!",
+    0
+   ],
+   "1981": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n ha invertito gli effetti attivi\nnelle due metà del campo!",
+    0
+   ],
+   "1982": [
+    "\u0010\u0002Ă\u0000 ha usato tutta la sua elettricità!",
+    0
+   ],
+   "1983": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 selvatico ha usato tutta la sua elettricità!",
+    0
+   ],
+   "1984": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 avversario ha usato tutta la sua elettricità!",
+    0
+   ],
+   "1985": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n ha usato tutta la sua elettricità!",
+    0
+   ],
+   "1986": [
+    "\u0010\u0002Ă\u0000 è diventato vulnerabile al tipo Fuoco!",
+    0
+   ],
+   "1987": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 selvatico è diventato vulnerabile al tipo Fuoco!",
+    0
+   ],
+   "1988": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 avversario è diventato vulnerabile al tipo Fuoco!",
+    0
+   ],
+   "1989": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n è diventato vulnerabile al tipo\nFuoco!",
+    0
+   ],
+   "1990": [
+    "Spalle al Muro impedisce a \u0010\u0002Ă\u0000 di fuggire!",
+    8
+   ],
+   "1991": [
+    "Spalle al Muro impedisce \u0010\u0001ဂ\u0010\u0002ᔈ\u0000\u0010\u0002Ă\u0000 selvatico di fuggire!",
+    8
+   ],
+   "1992": [
+    "Spalle al Muro impedisce \u0010\u0001ဂ\u0010\u0002ᔈ\u0000\u0010\u0002Ă\u0000 avversario di fuggire!",
+    8
+   ],
+   "1993": [
+    "Spalle al Muro impedisce \u0010\u0001ဂ\u0010\u0002ᔈ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n di fuggire!",
+    8
+   ],
+   "1994": [
+    "Tentacolock impedisce a \u0010\u0002Ă\u0000 di fuggire!",
+    0
+   ],
+   "1995": [
+    "Tentacolock impedisce \u0010\u0001ဂ\u0010\u0002ᔈ\u0000\u0010\u0002Ă\u0000 selvatico di fuggire!",
+    0
+   ],
+   "1996": [
+    "Tentacolock impedisce \u0010\u0001ဂ\u0010\u0002ᔈ\u0000\u0010\u0002Ă\u0000 avversario di fuggire!",
+    0
+   ],
+   "1997": [
+    "Tentacolock impedisce \u0010\u0001ဂ\u0010\u0002ᔈ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n di fuggire!",
+    0
+   ],
+   "1998": [
+    "\u0010\u0002ᔁ\u0001\u0010\u0002ĉ\u0001 attacca\u0010\u0003ᄁ\u0001Ȁno \u0010\u0002Ă\u0000!",
+    0
+   ],
+   "1999": [
+    "\u0010\u0002ᔁ\u0001\u0010\u0002ĉ\u0001 attacca\u0010\u0003ᄁ\u0001Ȁno \u0010\u0001ဂ\u0010\u0002ᔀ\u0000\u0010\u0002Ă\u0000 selvatico!",
+    0
+   ],
+   "2000": [
+    "\u0010\u0002ᔁ\u0001\u0010\u0002ĉ\u0001 attacca\u0010\u0003ᄁ\u0001Ȁno \u0010\u0001ဂ\u0010\u0002ᔀ\u0000\u0010\u0002Ă\u0000 avversario!",
+    0
+   ],
+   "2001": [
+    "\u0010\u0002ᔁ\u0001\u0010\u0002ĉ\u0001 attacca\u0010\u0003ᄁ\u0001Ȁno\n\u0010\u0001ဂ\u0010\u0002ᔀ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n!",
+    0
+   ],
+   "2002": [
+    "\u0010\u0002Ă\u0000 si prepara alla lotta!",
+    0
+   ],
+   "2003": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 selvatico si prepara alla lotta!",
+    0
+   ],
+   "2004": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 avversario si prepara alla lotta!",
+    0
+   ],
+   "2005": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n si prepara alla lotta!",
+    0
+   ],
+   "2006": [
+    "\u0010\u0002Ă\u0000 ha copiato le modifiche alle statistiche del suo alleato!",
+    0
+   ],
+   "2007": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 selvatico ha copiato le modifiche alle statistiche\ndel suo alleato!",
+    0
+   ],
+   "2008": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 avversario ha copiato le modifiche alle statistiche\ndel suo alleato!",
+    0
+   ],
+   "2009": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n ha copiato le modifiche\nalle statistiche del suo alleato!",
+    0
+   ],
+   "2010": [
+    "\u0010\u0002Ă\u0000 ha addosso un odore che non riesce a far andar via!",
+    0
+   ],
+   "2011": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 selvatico ha addosso un odore che non riesce\na far andar via!",
+    0
+   ],
+   "2012": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 avversario ha addosso un odore che non riesce\na far andar via!",
+    0
+   ],
+   "2013": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n ha addosso un odore che non\nriesce a far andar via!",
+    0
+   ],
+   "2014": [
+    "\u0010\u0002Ă\u0000 scambia la sua abilità con il bersaglio!",
+    0
+   ],
+   "2015": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 selvatico scambia la sua abilità con il bersaglio!",
+    0
+   ],
+   "2016": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 avversario scambia la sua abilità con il bersaglio!",
+    0
+   ],
+   "2017": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n scambia la sua abilità\ncon il bersaglio!",
+    0
+   ],
+   "2018": [
+    "\u0010\u0002Ă\u0000 trova \u0010\u0002ᔂ\u0001\u0010\u0002ĉ\u0001!",
+    0
+   ],
+   "2019": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 selvatico trova\n\u0010\u0002ᔂ\u0001\u0010\u0002ĉ\u0001!",
+    0
+   ],
+   "2020": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 avversario trova\n\u0010\u0002ᔂ\u0001\u0010\u0002ĉ\u0001!",
+    0
+   ],
+   "2021": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n trova\n\u0010\u0002ᔂ\u0001\u0010\u0002ĉ\u0001!",
+    0
+   ],
+   "2022": [
+    "\u0010\u0002Ă\u0000 ha messo in moto la Paleoattivazione grazie al sole intenso!",
+    0
+   ],
+   "2023": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 selvatico ha messo in moto la Paleoattivazione grazie\nal sole intenso!",
+    0
+   ],
+   "2024": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 avversario ha messo in moto la Paleoattivazione grazie\nal sole intenso!",
+    0
+   ],
+   "2025": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n ha messo in moto\nla Paleoattivazione grazie al sole intenso!",
+    0
+   ],
+   "2026": [
+    "\u0010\u0002Ă\u0000 ha messo in moto la Paleoattivazione grazie\nalla Capsula energetica!",
+    0
+   ],
+   "2027": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 selvatico ha messo in moto la Paleoattivazione\ngrazie alla Capsula energetica!",
+    0
+   ],
+   "2028": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 avversario ha messo in moto la Paleoattivazione\ngrazie alla Capsula energetica!",
+    0
+   ],
+   "2029": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n ha messo in moto\nla Paleoattivazione grazie alla Capsula energetica!",
+    0
+   ],
+   "2030": [
+    "\u0010\u0002Ă\u0000 ha attivato la Carica Quark grazie al Campo Elettrico!",
+    0
+   ],
+   "2031": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 selvatico ha attivato la Carica Quark grazie\nal Campo Elettrico!",
+    0
+   ],
+   "2032": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 avversario ha attivato la Carica Quark grazie\nal Campo Elettrico!",
+    0
+   ],
+   "2033": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n ha attivato la Carica Quark\ngrazie al Campo Elettrico!",
+    0
+   ],
+   "2034": [
+    "\u0010\u0002Ă\u0000 ha attivato la Carica Quark grazie\nalla Capsula energetica!",
+    0
+   ],
+   "2035": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 selvatico ha attivato la Carica Quark grazie\nalla Capsula energetica!",
+    0
+   ],
+   "2036": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 avversario ha attivato la Carica Quark\ngrazie alla Capsula energetica!",
+    0
+   ],
+   "2037": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n ha attivato la Carica Quark\ngrazie alla Capsula energetica!",
+    0
+   ],
+   "2038": [
+    "L’effetto della Paleoattivazione di \u0010\u0002Ă\u0000 è finito!",
+    0
+   ],
+   "2039": [
+    "L’effetto della Paleoattivazione \u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000 selvatico è finito!",
+    0
+   ],
+   "2040": [
+    "L’effetto della Paleoattivazione \u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000 avversario è finito!",
+    0
+   ],
+   "2041": [
+    "L’effetto della Paleoattivazione \u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n\nè finito!",
+    0
+   ],
+   "2042": [
+    "L’effetto della Carica Quark di \u0010\u0002Ă\u0000 è finito!",
+    0
+   ],
+   "2043": [
+    "L’effetto della Carica Quark \u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000 selvatico è finito!",
+    0
+   ],
+   "2044": [
+    "L’effetto della Carica Quark \u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000 avversario è finito!",
+    0
+   ],
+   "2045": [
+    "L’effetto della Carica Quark \u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n\nè finito!",
+    0
+   ],
+   "2046": [
+    "L’Attacco di \u0010\u0002Ă\u0000 cresce!",
+    0
+   ],
+   "2047": [
+    "L’Attacco \u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000 selvatico cresce!",
+    0
+   ],
+   "2048": [
+    "L’Attacco \u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000 avversario cresce!",
+    0
+   ],
+   "2049": [
+    "L’Attacco \u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n cresce!",
+    0
+   ],
+   "2050": [
+    "La Difesa di \u0010\u0002Ă\u0000 cresce!",
+    0
+   ],
+   "2051": [
+    "La Difesa \u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000 selvatico cresce!",
+    0
+   ],
+   "2052": [
+    "La Difesa \u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000 avversario cresce!",
+    0
+   ],
+   "2053": [
+    "La Difesa \u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n cresce!",
+    0
+   ],
+   "2054": [
+    "L’Attacco Speciale di \u0010\u0002Ă\u0000 cresce!",
+    0
+   ],
+   "2055": [
+    "L’Attacco Speciale \u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000 selvatico cresce!",
+    0
+   ],
+   "2056": [
+    "L’Attacco Speciale \u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000 avversario cresce!",
+    0
+   ],
+   "2057": [
+    "L’Attacco Speciale \u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n cresce!",
+    0
+   ],
+   "2058": [
+    "La Difesa Speciale di \u0010\u0002Ă\u0000 cresce!",
+    0
+   ],
+   "2059": [
+    "La Difesa Speciale \u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000 selvatico cresce!",
+    0
+   ],
+   "2060": [
+    "La Difesa Speciale \u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000 avversario cresce!",
+    0
+   ],
+   "2061": [
+    "La Difesa Speciale \u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n cresce!",
+    0
+   ],
+   "2062": [
+    "La Velocità di \u0010\u0002Ă\u0000 cresce!",
+    0
+   ],
+   "2063": [
+    "La Velocità \u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000 selvatico cresce!",
+    0
+   ],
+   "2064": [
+    "La Velocità \u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000 avversario cresce!",
+    0
+   ],
+   "2065": [
+    "La Velocità \u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n cresce!",
+    0
+   ],
+   "2066": [
+    "\u0010\u0002Ă\u0000 fa sul serio!",
+    0
+   ],
+   "2067": [
+    "\u0010\u0002Ă\u0000 si carica di elettricità\ngrazie alla mossa \u0010\u0002ć\u0001!",
+    0
+   ],
+   "2068": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 selvatico si carica di\nelettricità grazie alla mossa \u0010\u0002ć\u0001!",
+    0
+   ],
+   "2069": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 avversario si carica di\nelettricità grazie alla mossa \u0010\u0002ć\u0001!",
+    0
+   ],
+   "2070": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n si carica di\nelettricità grazie alla mossa \u0010\u0002ć\u0001!",
+    0
+   ],
+   "2071": [
+    "\u0010\u0002Ă\u0000 torna dopo essersi trasformato!",
+    0
+   ],
+   "2072": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 selvatico torna\ndopo essersi trasformato!",
+    0
+   ],
+   "2073": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 avversario torna\ndopo essersi trasformato!",
+    0
+   ],
+   "2074": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n\ntorna dopo essersi trasformato!",
+    0
+   ],
+   "2075": [
+    "\u0010\u0002Ă\u0000 è stato inghiottito da \u0010\u0002Ă\u0001\ncon la funzione di Torre di Comando!",
+    0
+   ],
+   "2076": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 selvatico è stato inghiottito\nda \u0010\u0002Ă\u0001 con la funzione\ndi Torre di Comando!",
+    0
+   ],
+   "2077": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 avversario è stato inghiottito\nda \u0010\u0002Ă\u0001 con la funzione\ndi Torre di Comando!",
+    0
+   ],
+   "2078": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n è stato\ninghiottito da \u0010\u0002Ă\u0001 con la\nfunzione di Torre di Comando!",
+    0
+   ],
+   "2079": [
+    "L’Attacco Speciale dei Pokémon intorno si\nindebolisce a causa dell’abilità\nVaso Nefasto di \u0010\u0002Ă\u0000!",
+    0
+   ],
+   "2080": [
+    "L’Attacco Speciale dei Pokémon intorno si\nindebolisce a causa dell’abilità Vaso\nNefasto \u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000 selvatico!",
+    0
+   ],
+   "2081": [
+    "L’Attacco Speciale dei Pokémon intorno si\nindebolisce a causa dell’abilità Vaso\nNefasto \u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000 avversario!",
+    0
+   ],
+   "2082": [
+    "L’Attacco Speciale dei Pokémon intorno si\nindebolisce a causa dell’abilità Vaso\nNefasto \u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n!",
+    0
+   ],
+   "2083": [
+    "La Difesa dei Pokémon intorno si indebolisce a\ncausa dell’abilità Spada\nNefasta di \u0010\u0002Ă\u0000!",
+    0
+   ],
+   "2084": [
+    "La Difesa dei Pokémon intorno si indebolisce a\ncausa dell’abilità Spada Nefasta\n\u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000 selvatico!",
+    0
+   ],
+   "2085": [
+    "La Difesa dei Pokémon intorno si indebolisce a\ncausa dell’abilità Spada Nefasta\n\u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000 avversario!",
+    0
+   ],
+   "2086": [
+    "La Difesa dei Pokémon intorno si indebolisce a\ncausa dell’abilità Spada Nefasta\n\u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n!",
+    0
+   ],
+   "2087": [
+    "L’Attacco dei Pokémon intorno si indebolisce a\ncausa dell’abilità Amuleto\nNefasto di \u0010\u0002Ă\u0000!",
+    0
+   ],
+   "2088": [
+    "L’Attacco dei Pokémon intorno si indebolisce a\ncausa dell’abilità Amuleto Nefasto\n\u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000 selvatico!",
+    0
+   ],
+   "2089": [
+    "L’Attacco dei Pokémon intorno si indebolisce a\ncausa dell’abilità Amuleto Nefasto\n\u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000 avversario!",
+    0
+   ],
+   "2090": [
+    "L’Attacco dei Pokémon intorno si indebolisce a\ncausa dell’abilità Amuleto Nefasto\n\u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n!",
+    0
+   ],
+   "2091": [
+    "La Difesa Speciale dei Pokémon intorno si\nindebolisce a causa dell’abilità\nMonile Nefasto di \u0010\u0002Ă\u0000!",
+    0
+   ],
+   "2092": [
+    "La Difesa Speciale dei Pokémon intorno si\nindebolisce a causa dell’abilità Monile\nNefasto \u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000 selvatico!",
+    0
+   ],
+   "2093": [
+    "La Difesa Speciale dei Pokémon intorno si\nindebolisce a causa dell’abilità Monile\nNefasto \u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000 avversario!",
+    0
+   ],
+   "2094": [
+    "La Difesa Speciale dei Pokémon intorno si\nindebolisce a causa dell’abilità Monile\nNefasto \u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n!",
+    0
+   ],
+   "2095": [
+    "\u0010\u0002Ă\u0000 ha ricevuto vigore\ndai suoi compagni sconfitti!",
+    0
+   ],
+   "2096": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 selvatico ha ricevuto\nvigore dai suoi compagni sconfitti!",
+    0
+   ],
+   "2097": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 avversario ha ricevuto\nvigore dai suoi compagni sconfitti!",
+    0
+   ],
+   "2098": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n ha ricevuto\nvigore dai suoi compagni sconfitti!",
+    0
+   ],
+   "2099": [
+    "\u0010\u0002Ă\u0000 intensifica i raggi solari\nfacendo scatenare il ritmo dell’antichità!",
+    0
+   ],
+   "2100": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 selvatico intensifica i raggi\nsolari facendo scatenare\nil ritmo dell’antichità!",
+    0
+   ],
+   "2101": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 avversario intensifica i raggi\nsolari facendo scatenare\nil ritmo dell’antichità!",
+    0
+   ],
+   "2102": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n intensifica i\nraggi solari facendo scatenare\nil ritmo dell’antichità!",
+    0
+   ],
+   "2103": [
+    "\u0010\u0002Ă\u0000 si gode i raggi solari facendo\nscatenare il ritmo dell’antichità!",
+    0
+   ],
+   "2104": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 selvatico si gode i raggi\nsolari facendo scatenare\nil ritmo dell’antichità!",
+    0
+   ],
+   "2105": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 avversario si gode i raggi\nsolari facendo scatenare\nil ritmo dell’antichità!",
+    0
+   ],
+   "2106": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n si gode i raggi\nsolari facendo scatenare\nil ritmo dell’antichità!",
+    0
+   ],
+   "2107": [
+    "\u0010\u0002Ă\u0000 genera un Campo Elettrico\ne dà impulso al motore del futuro!",
+    0
+   ],
+   "2108": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 selvatico genera un Campo\nElettrico e dà impulso al motore del futuro!",
+    0
+   ],
+   "2109": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 avversario genera un Campo\nElettrico e dà impulso al motore del futuro!",
+    0
+   ],
+   "2110": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n genera un Campo\nElettrico e dà impulso al motore del futuro!",
+    0
+   ],
+   "2111": [
+    "\u0010\u0002Ă\u0000 dà impulso al motore del\nfuturo grazie al Campo Elettrico!",
+    0
+   ],
+   "2112": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 selvatico dà impulso al motore\ndel futuro grazie al Campo Elettrico!",
+    0
+   ],
+   "2113": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 avversario dà impulso al\nmotore del futuro grazie al Campo Elettrico!",
+    0
+   ],
+   "2114": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n dà impulso al\nmotore del futuro grazie al Campo Elettrico!",
+    0
+   ],
+   "2115": [
+    "\u0010\u0002Ă\u0001 beve il tè che\n\u0010\u0002Ă\u0000 gli ha preparato!",
+    0
+   ],
+   "2116": [
+    "\u0010\u0002Ă\u0001 beve il tè che \u0010\u0001ဂ\u0010\u0002ᔀ\u0000\u0010\u0002Ă\u0000\nselvatico gli ha preparato!",
+    0
+   ],
+   "2117": [
+    "\u0010\u0002Ă\u0001 beve il tè che \u0010\u0001ဂ\u0010\u0002ᔀ\u0000\u0010\u0002Ă\u0000\navversario gli ha preparato!",
+    0
+   ],
+   "2118": [
+    "\u0010\u0002Ă\u0001 beve il tè che \u0010\u0001ဂ\u0010\u0002ᔀ\u0000\u0010\u0002Ă\u0000\ndi \u0010\u0002Ā\n gli ha preparato!",
+    0
+   ],
+   "2119": [
+    "\u0010\u0002Ă\u0000 è ricoperto di sciroppo!",
+    0
+   ],
+   "2120": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 selvatico\nè ricoperto di sciroppo!",
+    0
+   ],
+   "2121": [
+    "\u0010\u0002ᔁ\u0000\u0010\u0001ဂ\u0010\u0002Ă\u0000 avversario\nè ricoperto di sciroppo!",
+    0
+   ],
+   "2122": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n\nè ricoperto di sciroppo!",
+    0
+   ],
+   "2123": [
+    "Dallo sciroppo di \u0010\u0002Ă\u0000\nsi leva un dolce profumino!",
+    0
+   ],
+   "2124": [
+    "Dallo sciroppo \u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000\nselvatico si leva un dolce profumino!",
+    0
+   ],
+   "2125": [
+    "Dallo sciroppo \u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000\navversario si leva un dolce profumino!",
+    0
+   ],
+   "2126": [
+    "Dallo sciroppo \u0010\u0001ဂ\u0010\u0002ᔄ\u0000\u0010\u0002Ă\u0000 di\n\u0010\u0002Ā\n si leva un dolce profumino!",
+    0
+   ],
+   "2127": [
+    "\u0010\u0002Ă\u0000 fa risplendere la sua corazza\ne altera i rapporti tra i tipi!",
+    0
+   ],
+   "2128": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 selvatico fa risplendere la\nsua corazza e altera i rapporti tra i tipi!",
+    0
+   ],
+   "2129": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 avversario fa risplendere la\nsua corazza e altera i rapporti tra i tipi!",
+    0
+   ],
+   "2130": [
+    "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n fa risplendere la\nsua corazza e altera i rapporti tra i tipi!",
+    0
+   ]
+  }
+ },
+ "16": {
+  "align": true,
+  "changes": {
+   "158": [
+    "Sotto Sale",
+    0
+   ],
+   "159": [
+    "Perde PS a ogni turno, ancora di più\nse è di tipo Acqua o Acciaio.",
+    0
+   ],
+   "160": [
+    "Bomba Sciroppata",
+    0
+   ],
+   "161": [
+    "La sua Velocità cala alla fine\ndi ogni turno.",
+    0
+   ],
+   "162": [
+    "Colpocatrame",
+    0
+   ],
+   "163": [
+    "Subisce più danni dalle mosse\ndi tipo Fuoco.",
+    0
+   ],
+   "164": [
+    "Tentacolock",
+    0
+   ],
+   "165": [
+    "Non può fuggire. La Difesa e la\nDifesa Speciale calano a ogni turno.",
+    0
+   ],
+   "166": [
+    "Spalle al Muro",
+    0
+   ],
+   "167": [
+    "Le sue statistiche sono aumentate,\nma non può più fuggire.",
+    0
+   ],
+   "168": [
+    "Paleoattivazione",
+    0
+   ],
+   "169": [
+    "Attacco ↑",
+    0
+   ],
+   "170": [
+    "Paleoattivazione",
+    0
+   ],
+   "171": [
+    "Difesa ↑",
+    0
+   ],
+   "172": [
+    "Paleoattivazione",
+    0
+   ],
+   "173": [
+    "Att. Sp. ↑",
+    0
+   ],
+   "174": [
+    "Paleoattivazione",
+    0
+   ],
+   "175": [
+    "Dif. Sp. ↑",
+    0
+   ],
+   "176": [
+    "Paleoattivazione",
+    0
+   ],
+   "177": [
+    "Velocità ↑",
+    0
+   ],
+   "178": [
+    "Carica Quark",
+    0
+   ],
+   "179": [
+    "Attacco ↑",
+    0
+   ],
+   "180": [
+    "Carica Quark",
+    0
+   ],
+   "181": [
+    "Difesa ↑",
+    0
+   ],
+   "182": [
+    "Carica Quark",
+    0
+   ],
+   "183": [
+    "Att. Sp. ↑",
+    0
+   ],
+   "184": [
+    "Carica Quark",
+    0
+   ],
+   "185": [
+    "Dif. Sp. ↑",
+    0
+   ],
+   "186": [
+    "Carica Quark",
+    0
+   ],
+   "187": [
+    "Velocità ↑",
+    0
+   ],
+   "188": [
+    "Spadoncarica",
+    0
+   ],
+   "189": [
+    "Gli attacchi lo colpiscono sempre\ne infliggono il doppio dei danni.",
+    0
+   ],
+   "190": [
+    "Ruminante",
+    0
+   ],
+   "191": [
+    "Alla fine del turno mangerà\ndi nuovo la sua bacca.",
+    0
+   ],
+   "192": [
+    "Energia Eolica",
+    0
+   ],
+   "193": [
+    "La potenza della sua prossima mossa\ndi tipo Elettro è raddoppiata.",
+    0
+   ],
+   "194": [
+    "Convertivolt",
+    0
+   ],
+   "195": [
+    "La potenza della sua prossima mossa\ndi tipo Elettro è raddoppiata.",
+    0
+   ],
+   "196": [
+    "Granmartello",
+    0
+   ],
+   "197": [
+    "Non può usare questa mossa\nper due volte di fila.",
+    0
+   ],
+   "198": [
+    "Luna Rossa",
+    0
+   ],
+   "199": [
+    "Non può usare questa mossa\nper due volte di fila.",
+    0
+   ]
+  }
+ },
+ "17": {
+  "align": true,
+  "changes": {
+   "34": [
+    "Colpi inflitti: \u0010\u0002ȁ\u0000!",
+    0
+   ],
+   "375": [
+    "È l’ora del tè e tutti mangiano la loro bacca!",
+    4
+   ],
+   "376": [
+    "Le pulizie sono terminate!",
+    0
+   ],
+   "377": [
+    "Ai piedi della tua squadra c’è una trappola di punte velenose!",
+    4
+   ],
+   "378": [
+    "Ai piedi della squadra avversaria c’è una trappola di punte velenose!",
+    4
+   ],
+   "379": [
+    "Nessuno dei due Pokémon può più fuggire!",
+    0
+   ]
+  }
+ },
+ "39": {
+  "align": true,
+  "changes": {
+   "505": [
+    "Una delle misteriose Megapietre. Data a Golurk,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "506": [
+    "Una delle misteriose Megapietre. Data a Crabominable,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "507": [
+    "Una delle misteriose Megapietre. Data a Golisopod,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "508": [
+    "Una delle misteriose Megapietre. Data a Zeraora,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "509": [
+    "Una delle misteriose Megapietre. Data a Scovillain,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "510": [
+    "Una delle misteriose Megapietre. Data a Baxcalibur,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "511": [
+    "Una delle misteriose Megapietre. Data a Glimmora,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "512": [
+    "Una delle misteriose Megapietre. Data ad Absol,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "513": [
+    "Una delle misteriose Megapietre. Data a Garchomp,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "514": [
+    "Una delle misteriose Megapietre. Data a Lucario,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "515": [
+    "Una delle misteriose Megapietre. Data a Greninja,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "516": [
+    "Una delle misteriose Megapietre. Data a Floette,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "517": [
+    "Una delle misteriose Megapietre. Data a Zygarde,\ngli permette di megaevolversi durante la lotta\nse ha assunto la Forma Perfetta.",
+    4
+   ],
+   "518": [
+    "Una delle misteriose Megapietre. Data a Meowstic,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "519": [
+    "Una delle misteriose Megapietre. Data a Magearna,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "520": [
+    "Una delle misteriose Megapietre. Data a Tatsugiri,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "960": [
+    "Strumento da dare a un Pokémon. Capsula ricolma\ndi energia che aumenta la potenza dei Pokémon dotati\ndi certe abilità.",
+    8
+   ],
+   "961": [
+    "Cristallo locale da dare a Eternatus.\nGli permette di trasformarsi in Eternamax\nuna volta per lotta.",
+    0
+   ],
+   "962": [
+    "Cristallo locale da dare a Terapagos.\nGli permette di teracristallizzarsi e\nassumere la Forma Astrale.",
+    0
+   ],
+   "963": [
+    "Si racconta che in passato un eroe riuscì a respingere\nla calamità servendosi di questa spada. Ora è tutta\narrugginita e rovinata.",
+    0
+   ],
+   "964": [
+    "Si racconta che in passato un eroe riuscì a respingere\nla calamità servendosi di questo scudo. Ora è tutto\narrugginito e rovinato.",
+    0
+   ],
+   "965": [
+    "Nastri che risplendono se illuminati. Un tempo venivano\nofferti dagli esseri umani al Re dell’abbondanza in\nsegno di gratitudine.",
+    0
+   ],
+   "966": [
+    "Grande cristallo scintillante che, se dato a Dialga,\nlo riempie di energia e gli permette di cambiare forma.",
+    0
+   ],
+   "967": [
+    "Grande cristallo scintillante che, se dato a Palkia,\nlo riempie di energia e gli permette di cambiare forma.",
+    0
+   ],
+   "968": [
+    "Una maschera di legno intagliato ornata di cristalli.\nSe data a Ogerpon, gli consente di lottare assumendo\nil tipo Acqua.",
+    4
+   ],
+   "969": [
+    "Una maschera di legno intagliato ornata di cristalli.\nSe data a Ogerpon, gli consente di lottare assumendo\nil tipo Fuoco.",
+    4
+   ],
+   "970": [
+    "Una maschera di legno intagliato ornata di cristalli.\nSe data a Ogerpon, gli consente di lottare assumendo\nil tipo Roccia.",
+    4
+   ],
+   "971": [
+    "Un bracciale ottenuto intrecciando Rami Galarnoce.\nGli Slowpoke di Galar amano indossarlo.",
+    4
+   ],
+   "972": [
+    "Una corona ottenuta intrecciando Rami Galarnoce.\nGli Slowpoke di Galar amano indossarla.",
+    4
+   ],
+   "973": [
+    "Mela particolare dal sapore molto aspro che\nfa evolvere determinate specie di Pokémon.",
+    0
+   ],
+   "974": [
+    "Mela particolare e dal sapore molto dolce che\nfa evolvere determinate specie di Pokémon.",
+    0
+   ],
+   "975": [
+    "Teiera particolare che fa evolvere determinate\nspecie di Pokémon. È rotta, ma il tè che contiene\nè davvero ottimo.",
+    0
+   ],
+   "976": [
+    "Teiera particolare che fa evolvere determinate\nspecie di Pokémon. È crepata, ma il tè che contiene\nè davvero ottimo.",
+    0
+   ],
+   "977": [
+    "Bonbon a forma di fragola. Se dato a Milcery,\nil Pokémon farà le piroette per la felicità.",
+    0
+   ],
+   "978": [
+    "Bonbon a forma di frutto di bosco. Se dato a Milcery,\nil Pokémon farà le piroette per la felicità.",
+    0
+   ],
+   "979": [
+    "Bonbon a forma di cuore. Se dato a Milcery,\nil Pokémon farà le piroette per la felicità.",
+    0
+   ],
+   "980": [
+    "Bonbon a forma di stella. Se dato a Milcery,\nil Pokémon farà le piroette per la felicità.",
+    0
+   ],
+   "981": [
+    "Bonbon a forma di quadrifoglio. Se dato a Milcery,\nil Pokémon farà le piroette per la felicità.",
+    0
+   ],
+   "982": [
+    "Bonbon a forma di fiore. Se dato a Milcery,\nil Pokémon farà le piroette per la felicità.",
+    0
+   ],
+   "983": [
+    "Bonbon a forma di fiocco. Se dato a Milcery,\nil Pokémon farà le piroette per la felicità.",
+    0
+   ],
+   "984": [
+    "Rotolo particolare che fa evolvere determinate specie\ndi Pokémon. Vi sono scritti i segreti più nascosti della\ndottrina del Buio.",
+    0
+   ],
+   "985": [
+    "Rotolo particolare che fa evolvere determinate specie\ndi Pokémon. Vi sono scritti i segreti più nascosti della\ndottrina dell’Acqua.",
+    0
+   ],
+   "986": [
+    "Pietra nera dalle caratteristiche simili al vetro che\npuò essere molto tagliente se frantumata.\nPiace a un Pokémon in particolare.",
+    0
+   ],
+   "987": [
+    "Agglomerato di una sostanza fangosa a base di carbone.\nSe essiccato, può anche essere impiegato come\ncarburante. Piace a un Pokémon in particolare.",
+    4
+   ],
+   "988": [
+    "Armatura particolare che fa evolvere determinate specie\ndi Pokémon. Alberga dentro di sé sentimenti fausti.",
+    4
+   ],
+   "989": [
+    "Armatura particolare che fa evolvere determinate specie\ndi Pokémon. Alberga dentro di sé sentimenti infausti.",
+    4
+   ],
+   "990": [
+    "Frammento di quella che si direbbe una lama vecchia\ne rovinata. Solo ai Bisharp che guidano i gruppi di\nPawniard è concesso l’onore di averne uno.",
+    0
+   ],
+   "991": [
+    "Mela particolare, ricca di una sostanza simile a sciroppo,\nche fa evolvere determinate specie di Pokémon.",
+    0
+   ],
+   "992": [
+    "Tazza da tè particolare che fa evolvere determinate\nspecie di Pokémon. È rotta, ma il tè che contiene\nè davvero ottimo.",
+    0
+   ],
+   "993": [
+    "Tazza da tè particolare che fa evolvere determinate\nspecie di Pokémon. È crepata, ma il tè che contiene\nè davvero ottimo.",
+    0
+   ],
+   "994": [
+    "Oggetto lasciato accidentalmente cadere da un\nPokémon che i Gimmighoul accumulano avidamente.",
+    4
+   ],
+   "995": [
+    "Una delle misteriose Megapietre. Data a Raichu,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "996": [
+    "Una delle misteriose Megapietre. Data a Raichu,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "997": [
+    "Una delle misteriose Megapietre. Data a Clefable,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "998": [
+    "Una delle misteriose Megapietre. Data a Victreebel,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "999": [
+    "Una delle misteriose Megapietre. Data a Starmie,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "1000": [
+    "Una delle misteriose Megapietre. Data a Dragonite,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "1001": [
+    "Una delle misteriose Megapietre. Data a Meganium,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "1002": [
+    "Una delle misteriose Megapietre. Data a Feraligatr,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "1003": [
+    "Una delle misteriose Megapietre. Data a Skarmory,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "1004": [
+    "Una delle misteriose Megapietre. Data a Froslass,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "1005": [
+    "Una delle misteriose Megapietre. Data a Emboar,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "1006": [
+    "Una delle misteriose Megapietre. Data a Excadrill,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "1007": [
+    "Una delle misteriose Megapietre. Data a Scolipede,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "1008": [
+    "Una delle misteriose Megapietre. Data a Scrafty,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "1009": [
+    "Una delle misteriose Megapietre. Data a Eelektross,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "1010": [
+    "Una delle misteriose Megapietre. Data a Chandelure,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "1011": [
+    "Una delle misteriose Megapietre. Data a Chesnaught,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "1012": [
+    "Una delle misteriose Megapietre. Data a Delphox,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "1013": [
+    "Una delle misteriose Megapietre. Data a Pyroar,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "1014": [
+    "Una delle misteriose Megapietre. Data a Malamar,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "1015": [
+    "Una delle misteriose Megapietre. Data a Barbaracle,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "1016": [
+    "Una delle misteriose Megapietre. Data a Dragalge,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "1017": [
+    "Una delle misteriose Megapietre. Data ad Hawlucha,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "1018": [
+    "Una delle misteriose Megapietre. Data a Drampa,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "1019": [
+    "Una delle misteriose Megapietre. Data a Falinks,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "1020": [
+    "Una delle misteriose Megapietre. Data a Chimecho,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "1021": [
+    "Una delle misteriose Megapietre. Data a Staraptor,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "1022": [
+    "Una delle misteriose Megapietre. Data a Heatran,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ],
+   "1023": [
+    "Una delle misteriose Megapietre. Data a Darkrai,\ngli permette di megaevolversi durante la lotta.",
+    4
+   ]
+  }
+ },
+ "40": {
+  "align": true,
+  "changes": {
+   "505": [
+    "Golurkite",
+    1
+   ],
+   "506": [
+    "Crabominablite",
+    1
+   ],
+   "507": [
+    "Golisopodite",
+    1
+   ],
+   "508": [
+    "Zeraorite",
+    9
+   ],
+   "509": [
+    "Scovillainite",
+    9
+   ],
+   "510": [
+    "Baxcaliburite",
+    1
+   ],
+   "511": [
+    "Glimmorite",
+    1
+   ],
+   "512": [
+    "Absolite Z",
+    5
+   ],
+   "513": [
+    "Garchompite Z",
+    1
+   ],
+   "514": [
+    "Lucarite Z",
+    1
+   ],
+   "515": [
+    "Greninjite",
+    1
+   ],
+   "516": [
+    "Floettite",
+    1
+   ],
+   "517": [
+    "Zygardite",
+    9
+   ],
+   "518": [
+    "Meowsticite",
+    1
+   ],
+   "519": [
+    "Magearnite",
+    1
+   ],
+   "520": [
+    "Tatsugirite",
+    1
+   ],
+   "960": [
+    "Capsula energetica",
+    1
+   ],
+   "961": [
+    "Eternatusite",
+    0
+   ],
+   "962": [
+    "Cristallo Tera",
+    0
+   ],
+   "963": [
+    "Spada rovinata",
+    9
+   ],
+   "964": [
+    "Scudo rovinato",
+    8
+   ],
+   "965": [
+    "Briglie legame",
+    65
+   ],
+   "966": [
+    "Adamasferoide",
+    4
+   ],
+   "967": [
+    "Splendisferoide",
+    8
+   ],
+   "968": [
+    "Maschera Pozzo",
+    1
+   ],
+   "969": [
+    "Maschera Focolare",
+    1
+   ],
+   "970": [
+    "Maschera Fondamenta",
+    1
+   ],
+   "971": [
+    "Fascia Galarnoce",
+    1
+   ],
+   "972": [
+    "Corona Galarnoce",
+    1
+   ],
+   "973": [
+    "Aspropomo",
+    4
+   ],
+   "974": [
+    "Dolcepomo",
+    0
+   ],
+   "975": [
+    "Teiera rotta",
+    1
+   ],
+   "976": [
+    "Teiera crepata",
+    1
+   ],
+   "977": [
+    "Bonbonfragola",
+    0
+   ],
+   "978": [
+    "Bonbonbosco",
+    0
+   ],
+   "979": [
+    "Bonboncuore",
+    0
+   ],
+   "980": [
+    "Bonbonstella",
+    0
+   ],
+   "981": [
+    "Bonbonfoglio",
+    0
+   ],
+   "982": [
+    "Bonbonfiore",
+    0
+   ],
+   "983": [
+    "Bonbonfiocco",
+    0
+   ],
+   "984": [
+    "Rotolo del Buio",
+    0
+   ],
+   "985": [
+    "Rotolo dell’Acqua",
+    0
+   ],
+   "986": [
+    "Augite nera",
+    5
+   ],
+   "987": [
+    "Blocco di torba",
+    0
+   ],
+   "988": [
+    "Armatura fausta",
+    5
+   ],
+   "989": [
+    "Armatura infausta",
+    5
+   ],
+   "990": [
+    "Simbolo del capo",
+    0
+   ],
+   "991": [
+    "Sciroppomo",
+    8
+   ],
+   "992": [
+    "Tazza dozzinale",
+    1
+   ],
+   "993": [
+    "Tazza eccezionale",
+    1
+   ],
+   "994": [
+    "Moneta di Gimmighoul",
+    1
+   ],
+   "995": [
+    "Raichuite X",
+    1
+   ],
+   "996": [
+    "Raichuite Y",
+    1
+   ],
+   "997": [
+    "Clefablite",
+    1
+   ],
+   "998": [
+    "Victreebelite",
+    1
+   ],
+   "999": [
+    "Starmite",
+    9
+   ],
+   "1000": [
+    "Dragonitite",
+    1
+   ],
+   "1001": [
+    "Meganiumite",
+    1
+   ],
+   "1002": [
+    "Feraligatrite",
+    1
+   ],
+   "1003": [
+    "Skarmorite",
+    9
+   ],
+   "1004": [
+    "Froslassite",
+    1
+   ],
+   "1005": [
+    "Emboarite",
+    5
+   ],
+   "1006": [
+    "Excadrillite",
+    5
+   ],
+   "1007": [
+    "Scolipedite",
+    9
+   ],
+   "1008": [
+    "Scraftite",
+    9
+   ],
+   "1009": [
+    "Eelektrossite",
+    5
+   ],
+   "1010": [
+    "Chandelurite",
+    9
+   ],
+   "1011": [
+    "Chesnaughtite",
+    1
+   ],
+   "1012": [
+    "Delphoxite",
+    1
+   ],
+   "1013": [
+    "Pyroarite",
+    1
+   ],
+   "1014": [
+    "Malamarite",
+    1
+   ],
+   "1015": [
+    "Barbaraclite",
+    1
+   ],
+   "1016": [
+    "Dragalgite",
+    1
+   ],
+   "1017": [
+    "Hawluchite",
+    5
+   ],
+   "1018": [
+    "Drampite",
+    1
+   ],
+   "1019": [
+    "Falinksite",
+    1
+   ],
+   "1020": [
+    "Chimechite",
+    1
+   ],
+   "1021": [
+    "Staraptorite",
+    9
+   ],
+   "1022": [
+    "Heatranite",
+    5
+   ],
+   "1023": [
+    "Darkraite",
+    1
+   ]
+  }
+ },
+ "41": {
+  "align": true,
+  "changes": {
+   "505": [
+    "Golurkiti",
+    1
+   ],
+   "506": [
+    "Crabominabliti",
+    1
+   ],
+   "507": [
+    "Golisopoditi",
+    1
+   ],
+   "508": [
+    "Zeraoriti",
+    9
+   ],
+   "509": [
+    "Scovillainiti",
+    9
+   ],
+   "510": [
+    "Baxcaliburiti",
+    1
+   ],
+   "511": [
+    "Glimmoriti",
+    1
+   ],
+   "512": [
+    "Absoliti Z",
+    5
+   ],
+   "513": [
+    "Garchompiti Z",
+    1
+   ],
+   "514": [
+    "Lucariti Z",
+    1
+   ],
+   "515": [
+    "Greninjiti",
+    1
+   ],
+   "516": [
+    "Floettiti",
+    1
+   ],
+   "517": [
+    "Zygarditi",
+    9
+   ],
+   "518": [
+    "Meowsticiti",
+    1
+   ],
+   "519": [
+    "Magearniti",
+    1
+   ],
+   "520": [
+    "Tatsugiriti",
+    1
+   ],
+   "960": [
+    "Capsule energetiche",
+    1
+   ],
+   "961": [
+    "Eternatusiti",
+    0
+   ],
+   "962": [
+    "Cristalli Tera",
+    0
+   ],
+   "963": [
+    "Spade rovinate",
+    9
+   ],
+   "964": [
+    "Scudi rovinati",
+    8
+   ],
+   "965": [
+    "Briglie legame",
+    65
+   ],
+   "966": [
+    "Adamasferoidi",
+    4
+   ],
+   "967": [
+    "Splendisferoidi",
+    8
+   ],
+   "968": [
+    "Maschere Pozzo",
+    1
+   ],
+   "969": [
+    "Maschere Focolare",
+    1
+   ],
+   "970": [
+    "Maschere Fondamenta",
+    1
+   ],
+   "971": [
+    "Fasce Galarnoce",
+    1
+   ],
+   "972": [
+    "Corone Galarnoce",
+    1
+   ],
+   "973": [
+    "Aspropomi",
+    4
+   ],
+   "974": [
+    "Dolcepomi",
+    0
+   ],
+   "975": [
+    "Teiere rotte",
+    1
+   ],
+   "976": [
+    "Teiere crepate",
+    1
+   ],
+   "977": [
+    "Bonbonfragola",
+    0
+   ],
+   "978": [
+    "Bonbonbosco",
+    0
+   ],
+   "979": [
+    "Bonboncuore",
+    0
+   ],
+   "980": [
+    "Bonbonstella",
+    0
+   ],
+   "981": [
+    "Bonbonfoglio",
+    0
+   ],
+   "982": [
+    "Bonbonfiore",
+    0
+   ],
+   "983": [
+    "Bonbonfiocco",
+    0
+   ],
+   "984": [
+    "Rotoli del Buio",
+    0
+   ],
+   "985": [
+    "Rotoli dell’Acqua",
+    0
+   ],
+   "986": [
+    "Augiti nere",
+    5
+   ],
+   "987": [
+    "Blocchi di torba",
+    0
+   ],
+   "988": [
+    "Armature fauste",
+    5
+   ],
+   "989": [
+    "Armature infauste",
+    5
+   ],
+   "990": [
+    "Simboli del capo",
+    0
+   ],
+   "991": [
+    "Sciroppomi",
+    8
+   ],
+   "992": [
+    "Tazze dozzinali",
+    1
+   ],
+   "993": [
+    "Tazze eccezionali",
+    1
+   ],
+   "994": [
+    "Monete di Gimmighoul",
+    1
+   ],
+   "995": [
+    "Raichuiti X",
+    1
+   ],
+   "996": [
+    "Raichuiti Y",
+    1
+   ],
+   "997": [
+    "Clefabliti",
+    1
+   ],
+   "998": [
+    "Victreebeliti",
+    1
+   ],
+   "999": [
+    "Starmiti",
+    9
+   ],
+   "1000": [
+    "Dragonititi",
+    1
+   ],
+   "1001": [
+    "Meganiumiti",
+    1
+   ],
+   "1002": [
+    "Feraligatriti",
+    1
+   ],
+   "1003": [
+    "Skarmoriti",
+    9
+   ],
+   "1004": [
+    "Froslassiti",
+    1
+   ],
+   "1005": [
+    "Emboariti",
+    5
+   ],
+   "1006": [
+    "Excadrilliti",
+    5
+   ],
+   "1007": [
+    "Scolipediti",
+    9
+   ],
+   "1008": [
+    "Scraftiti",
+    9
+   ],
+   "1009": [
+    "Eelektrossiti",
+    5
+   ],
+   "1010": [
+    "Chandeluriti",
+    9
+   ],
+   "1011": [
+    "Chesnaughtiti",
+    1
+   ],
+   "1012": [
+    "Delphoxiti",
+    1
+   ],
+   "1013": [
+    "Pyroariti",
+    1
+   ],
+   "1014": [
+    "Malamariti",
+    1
+   ],
+   "1015": [
+    "Barbaracliti",
+    1
+   ],
+   "1016": [
+    "Dragalgiti",
+    1
+   ],
+   "1017": [
+    "Hawluchiti",
+    5
+   ],
+   "1018": [
+    "Drampiti",
+    1
+   ],
+   "1019": [
+    "Falinksiti",
+    1
+   ],
+   "1020": [
+    "Chimechiti",
+    1
+   ],
+   "1021": [
+    "Staraptoriti",
+    9
+   ],
+   "1022": [
+    "Heatraniti",
+    5
+   ],
+   "1023": [
+    "Darkraiti",
+    1
+   ]
+  }
+ },
+ "42": {
+  "align": true,
+  "changes": {
+   "505": [
+    "Golurkit\u0010\u0003ᄁþāei",
+    1
+   ],
+   "506": [
+    "Crabominablit\u0010\u0003ᄁþāei",
+    1
+   ],
+   "507": [
+    "Golisopodit\u0010\u0003ᄁþāei",
+    1
+   ],
+   "508": [
+    "Zeraorit\u0010\u0003ᄁþāei",
+    9
+   ],
+   "509": [
+    "Scovillainit\u0010\u0003ᄁþāei",
+    9
+   ],
+   "510": [
+    "Baxcaliburit\u0010\u0003ᄁþāei",
+    1
+   ],
+   "511": [
+    "Glimmorit\u0010\u0003ᄁþāei",
+    1
+   ],
+   "512": [
+    "Absolit\u0010\u0003ᄁþāei Z",
+    5
+   ],
+   "513": [
+    "Garchompit\u0010\u0003ᄁþāei Z",
+    1
+   ],
+   "514": [
+    "Lucarit\u0010\u0003ᄁþāei Z",
+    1
+   ],
+   "515": [
+    "Greninjit\u0010\u0003ᄁþāei",
+    1
+   ],
+   "516": [
+    "Floettit\u0010\u0003ᄁþāei",
+    1
+   ],
+   "517": [
+    "Zygardit\u0010\u0003ᄁþāei",
+    9
+   ],
+   "518": [
+    "Meowsticit\u0010\u0003ᄁþāei",
+    1
+   ],
+   "519": [
+    "Magearnit\u0010\u0003ᄁþāei",
+    1
+   ],
+   "520": [
+    "Tatsugirit\u0010\u0003ᄁþāei",
+    1
+   ],
+   "960": [
+    "Capsul\u0010\u0003ᄁþഌa energeticae energetiche",
+    1
+   ],
+   "961": [
+    "Eternatusit\u0010\u0003ᄁþāei",
+    0
+   ],
+   "962": [
+    "Cristall\u0010\u0003ᄁþāoi Tera",
+    0
+   ],
+   "963": [
+    "Spad\u0010\u0003ᄁþਊa rovinatae rovinate",
+    9
+   ],
+   "964": [
+    "Scud\u0010\u0003ᄁþਊo rovinatoi rovinati",
+    8
+   ],
+   "965": [
+    "Briglie legame\u0010\u0003ᄁþ\u0000",
+    65
+   ],
+   "966": [
+    "Adamasferoid\u0010\u0003ᄁþāei",
+    4
+   ],
+   "967": [
+    "Splendisferoid\u0010\u0003ᄁþāei",
+    8
+   ],
+   "968": [
+    "Mascher\u0010\u0003ᄁþāae Pozzo",
+    1
+   ],
+   "969": [
+    "Mascher\u0010\u0003ᄁþāae Focolare",
+    1
+   ],
+   "970": [
+    "Mascher\u0010\u0003ᄁþāae Fondamenta",
+    1
+   ],
+   "971": [
+    "Fasc\u0010\u0003ᄁþĂiae Galarnoce",
+    1
+   ],
+   "972": [
+    "Coron\u0010\u0003ᄁþāae Galarnoce",
+    1
+   ],
+   "973": [
+    "Aspropom\u0010\u0003ᄁþāoi",
+    4
+   ],
+   "974": [
+    "Dolcepom\u0010\u0003ᄁþāoi",
+    0
+   ],
+   "975": [
+    "Teier\u0010\u0003ᄁþ܇a rottae rotte",
+    1
+   ],
+   "976": [
+    "Teier\u0010\u0003ᄁþउa crepatae crepate",
+    1
+   ],
+   "977": [
+    "Bonbonfragola\u0010\u0003ᄁþ\u0000",
+    0
+   ],
+   "978": [
+    "Bonbonbosco\u0010\u0003ᄁþ\u0000",
+    0
+   ],
+   "979": [
+    "Bonboncuore\u0010\u0003ᄁþ\u0000",
+    0
+   ],
+   "980": [
+    "Bonbonstella\u0010\u0003ᄁþ\u0000",
+    0
+   ],
+   "981": [
+    "Bonbonfoglio\u0010\u0003ᄁþ\u0000",
+    0
+   ],
+   "982": [
+    "Bonbonfiore\u0010\u0003ᄁþ\u0000",
+    0
+   ],
+   "983": [
+    "Bonbonfiocco\u0010\u0003ᄁþ\u0000",
+    0
+   ],
+   "984": [
+    "Rotol\u0010\u0003ᄁþāoi del Buio",
+    0
+   ],
+   "985": [
+    "Rotol\u0010\u0003ᄁþāoi dell’Acqua",
+    0
+   ],
+   "986": [
+    "Augit\u0010\u0003ᄁþ؆e nerai nere",
+    5
+   ],
+   "987": [
+    "Blocc\u0010\u0003ᄁþȁohi di torba",
+    0
+   ],
+   "988": [
+    "Armatur\u0010\u0003ᄁþࠈa faustae fauste",
+    5
+   ],
+   "989": [
+    "Armatur\u0010\u0003ᄁþਊa infaustae infauste",
+    5
+   ],
+   "990": [
+    "Simbol\u0010\u0003ᄁþāoi del capo",
+    0
+   ],
+   "991": [
+    "Sciroppom\u0010\u0003ᄁþāoi",
+    8
+   ],
+   "992": [
+    "Tazz\u0010\u0003ᄁþଋa dozzinalee dozzinali",
+    1
+   ],
+   "993": [
+    "Tazz\u0010\u0003ᄁþ഍a eccezionalee eccezionali",
+    1
+   ],
+   "994": [
+    "Monet\u0010\u0003ᄁþāae di Gimmighoul",
+    1
+   ],
+   "995": [
+    "Raichuit\u0010\u0003ᄁþāei X",
+    1
+   ],
+   "996": [
+    "Raichuit\u0010\u0003ᄁþāei Y",
+    1
+   ],
+   "997": [
+    "Clefablit\u0010\u0003ᄁþāei",
+    1
+   ],
+   "998": [
+    "Victreebelit\u0010\u0003ᄁþāei",
+    1
+   ],
+   "999": [
+    "Starmit\u0010\u0003ᄁþāei",
+    9
+   ],
+   "1000": [
+    "Dragonitit\u0010\u0003ᄁþāei",
+    1
+   ],
+   "1001": [
+    "Meganiumit\u0010\u0003ᄁþāei",
+    1
+   ],
+   "1002": [
+    "Feraligatrit\u0010\u0003ᄁþāei",
+    1
+   ],
+   "1003": [
+    "Skarmorit\u0010\u0003ᄁþāei",
+    9
+   ],
+   "1004": [
+    "Froslassit\u0010\u0003ᄁþāei",
+    1
+   ],
+   "1005": [
+    "Emboarit\u0010\u0003ᄁþāei",
+    5
+   ],
+   "1006": [
+    "Excadrillit\u0010\u0003ᄁþāei",
+    5
+   ],
+   "1007": [
+    "Scolipedit\u0010\u0003ᄁþāei",
+    9
+   ],
+   "1008": [
+    "Scraftit\u0010\u0003ᄁþāei",
+    9
+   ],
+   "1009": [
+    "Eelektrossit\u0010\u0003ᄁþāei",
+    5
+   ],
+   "1010": [
+    "Chandelurit\u0010\u0003ᄁþāei",
+    9
+   ],
+   "1011": [
+    "Chesnaughtit\u0010\u0003ᄁþāei",
+    1
+   ],
+   "1012": [
+    "Delphoxit\u0010\u0003ᄁþāei",
+    1
+   ],
+   "1013": [
+    "Pyroarit\u0010\u0003ᄁþāei",
+    1
+   ],
+   "1014": [
+    "Malamarit\u0010\u0003ᄁþāei",
+    1
+   ],
+   "1015": [
+    "Barbaraclit\u0010\u0003ᄁþāei",
+    1
+   ],
+   "1016": [
+    "Dragalgit\u0010\u0003ᄁþāei",
+    1
+   ],
+   "1017": [
+    "Hawluchit\u0010\u0003ᄁþāei",
+    5
+   ],
+   "1018": [
+    "Drampit\u0010\u0003ᄁþāei",
+    1
+   ],
+   "1019": [
+    "Falinksit\u0010\u0003ᄁþāei",
+    1
+   ],
+   "1020": [
+    "Chimechit\u0010\u0003ᄁþāei",
+    1
+   ],
+   "1021": [
+    "Staraptorit\u0010\u0003ᄁþāei",
+    9
+   ],
+   "1022": [
+    "Heatranit\u0010\u0003ᄁþāei",
+    5
+   ],
+   "1023": [
+    "Darkrait\u0010\u0003ᄁþāei",
+    1
+   ]
+  }
+ },
+ "60": {
+  "align": true,
+  "changes": {
+   "808": [
+    "Meltan",
+    0
+   ],
+   "809": [
+    "Melmetal",
+    0
+   ],
+   "810": [
+    "Grookey",
+    0
+   ],
+   "811": [
+    "Thwackey",
+    0
+   ],
+   "812": [
+    "Rillaboom",
+    0
+   ],
+   "813": [
+    "Scorbunny",
+    0
+   ],
+   "814": [
+    "Raboot",
+    0
+   ],
+   "815": [
+    "Cinderace",
+    0
+   ],
+   "816": [
+    "Sobble",
+    0
+   ],
+   "817": [
+    "Drizzile",
+    0
+   ],
+   "818": [
+    "Inteleon",
+    0
+   ],
+   "819": [
+    "Skwovet",
+    0
+   ],
+   "820": [
+    "Greedent",
+    0
+   ],
+   "821": [
+    "Rookidee",
+    0
+   ],
+   "822": [
+    "Corvisquire",
+    0
+   ],
+   "823": [
+    "Corviknight",
+    0
+   ],
+   "824": [
+    "Blipbug",
+    0
+   ],
+   "825": [
+    "Dottler",
+    0
+   ],
+   "826": [
+    "Orbeetle",
+    0
+   ],
+   "827": [
+    "Nickit",
+    0
+   ],
+   "828": [
+    "Thievul",
+    0
+   ],
+   "829": [
+    "Gossifleur",
+    0
+   ],
+   "830": [
+    "Eldegoss",
+    0
+   ],
+   "831": [
+    "Wooloo",
+    0
+   ],
+   "832": [
+    "Dubwool",
+    0
+   ],
+   "833": [
+    "Chewtle",
+    0
+   ],
+   "834": [
+    "Drednaw",
+    0
+   ],
+   "835": [
+    "Yamper",
+    0
+   ],
+   "836": [
+    "Boltund",
+    0
+   ],
+   "837": [
+    "Rolycoly",
+    0
+   ],
+   "838": [
+    "Carkol",
+    0
+   ],
+   "839": [
+    "Coalossal",
+    0
+   ],
+   "840": [
+    "Applin",
+    0
+   ],
+   "841": [
+    "Flapple",
+    0
+   ],
+   "842": [
+    "Appletun",
+    0
+   ],
+   "843": [
+    "Silicobra",
+    0
+   ],
+   "844": [
+    "Sandaconda",
+    0
+   ],
+   "845": [
+    "Cramorant",
+    0
+   ],
+   "846": [
+    "Arrokuda",
+    0
+   ],
+   "847": [
+    "Barraskewda",
+    0
+   ],
+   "848": [
+    "Toxel",
+    0
+   ],
+   "849": [
+    "Toxtricity",
+    0
+   ],
+   "850": [
+    "Sizzlipede",
+    0
+   ],
+   "851": [
+    "Centiskorch",
+    0
+   ],
+   "852": [
+    "Clobbopus",
+    0
+   ],
+   "853": [
+    "Grapploct",
+    0
+   ],
+   "854": [
+    "Sinistea",
+    0
+   ],
+   "855": [
+    "Polteageist",
+    0
+   ],
+   "856": [
+    "Hatenna",
+    0
+   ],
+   "857": [
+    "Hattrem",
+    0
+   ],
+   "858": [
+    "Hatterene",
+    0
+   ],
+   "859": [
+    "Impidimp",
+    0
+   ],
+   "860": [
+    "Morgrem",
+    0
+   ],
+   "861": [
+    "Grimmsnarl",
+    0
+   ],
+   "862": [
+    "Obstagoon",
+    0
+   ],
+   "863": [
+    "Perrserker",
+    0
+   ],
+   "864": [
+    "Cursola",
+    0
+   ],
+   "865": [
+    "Sirfetch’d",
+    0
+   ],
+   "866": [
+    "Mr. Rime",
+    0
+   ],
+   "867": [
+    "Runerigus",
+    0
+   ],
+   "868": [
+    "Milcery",
+    0
+   ],
+   "869": [
+    "Alcremie",
+    0
+   ],
+   "870": [
+    "Falinks",
+    0
+   ],
+   "871": [
+    "Pincurchin",
+    0
+   ],
+   "872": [
+    "Snom",
+    0
+   ],
+   "873": [
+    "Frosmoth",
+    0
+   ],
+   "874": [
+    "Stonjourner",
+    0
+   ],
+   "875": [
+    "Eiscue",
+    0
+   ],
+   "876": [
+    "Indeedee",
+    0
+   ],
+   "877": [
+    "Morpeko",
+    0
+   ],
+   "878": [
+    "Cufant",
+    0
+   ],
+   "879": [
+    "Copperajah",
+    0
+   ],
+   "880": [
+    "Dracozolt",
+    0
+   ],
+   "881": [
+    "Arctozolt",
+    0
+   ],
+   "882": [
+    "Dracovish",
+    0
+   ],
+   "883": [
+    "Arctovish",
+    0
+   ],
+   "884": [
+    "Duraludon",
+    0
+   ],
+   "885": [
+    "Dreepy",
+    0
+   ],
+   "886": [
+    "Drakloak",
+    0
+   ],
+   "887": [
+    "Dragapult",
+    0
+   ],
+   "888": [
+    "Zacian",
+    0
+   ],
+   "889": [
+    "Zamazenta",
+    0
+   ],
+   "890": [
+    "Eternatus",
+    0
+   ],
+   "891": [
+    "Kubfu",
+    0
+   ],
+   "892": [
+    "Urshifu",
+    0
+   ],
+   "893": [
+    "Zarude",
+    0
+   ],
+   "894": [
+    "Regieleki",
+    0
+   ],
+   "895": [
+    "Regidrago",
+    0
+   ],
+   "896": [
+    "Glastrier",
+    0
+   ],
+   "897": [
+    "Spectrier",
+    0
+   ],
+   "898": [
+    "Calyrex",
+    0
+   ],
+   "899": [
+    "Wyrdeer",
+    0
+   ],
+   "900": [
+    "Kleavor",
+    0
+   ],
+   "901": [
+    "Ursaluna",
+    0
+   ],
+   "902": [
+    "Basculegion",
+    0
+   ],
+   "903": [
+    "Sneasler",
+    0
+   ],
+   "904": [
+    "Overqwil",
+    0
+   ],
+   "905": [
+    "Enamorus",
+    0
+   ],
+   "906": [
+    "Sprigatito",
+    0
+   ],
+   "907": [
+    "Floragato",
+    0
+   ],
+   "908": [
+    "Meowscarada",
+    0
+   ],
+   "909": [
+    "Fuecoco",
+    0
+   ],
+   "910": [
+    "Crocalor",
+    0
+   ],
+   "911": [
+    "Skeledirge",
+    0
+   ],
+   "912": [
+    "Quaxly",
+    0
+   ],
+   "913": [
+    "Quaxwell",
+    0
+   ],
+   "914": [
+    "Quaquaval",
+    0
+   ],
+   "915": [
+    "Lechonk",
+    0
+   ],
+   "916": [
+    "Oinkologne",
+    0
+   ],
+   "917": [
+    "Tarountula",
+    0
+   ],
+   "918": [
+    "Spidops",
+    0
+   ],
+   "919": [
+    "Nymble",
+    0
+   ],
+   "920": [
+    "Lokix",
+    0
+   ],
+   "921": [
+    "Pawmi",
+    0
+   ],
+   "922": [
+    "Pawmo",
+    0
+   ],
+   "923": [
+    "Pawmot",
+    0
+   ],
+   "924": [
+    "Tandemaus",
+    0
+   ],
+   "925": [
+    "Maushold",
+    0
+   ],
+   "926": [
+    "Fidough",
+    0
+   ],
+   "927": [
+    "Dachsbun",
+    0
+   ],
+   "928": [
+    "Smoliv",
+    0
+   ],
+   "929": [
+    "Dolliv",
+    0
+   ],
+   "930": [
+    "Arboliva",
+    0
+   ],
+   "931": [
+    "Squawkabilly",
+    0
+   ],
+   "932": [
+    "Nacli",
+    0
+   ],
+   "933": [
+    "Naclstack",
+    0
+   ],
+   "934": [
+    "Garganacl",
+    0
+   ],
+   "935": [
+    "Charcadet",
+    0
+   ],
+   "936": [
+    "Armarouge",
+    0
+   ],
+   "937": [
+    "Ceruledge",
+    0
+   ],
+   "938": [
+    "Tadbulb",
+    0
+   ],
+   "939": [
+    "Bellibolt",
+    0
+   ],
+   "940": [
+    "Wattrel",
+    0
+   ],
+   "941": [
+    "Kilowattrel",
+    0
+   ],
+   "942": [
+    "Maschiff",
+    0
+   ],
+   "943": [
+    "Mabosstiff",
+    0
+   ],
+   "944": [
+    "Shroodle",
+    0
+   ],
+   "945": [
+    "Grafaiai",
+    0
+   ],
+   "946": [
+    "Bramblin",
+    0
+   ],
+   "947": [
+    "Brambleghast",
+    0
+   ],
+   "948": [
+    "Toedscool",
+    0
+   ],
+   "949": [
+    "Toedscruel",
+    0
+   ],
+   "950": [
+    "Klawf",
+    0
+   ],
+   "951": [
+    "Capsakid",
+    0
+   ],
+   "952": [
+    "Scovillain",
+    0
+   ],
+   "953": [
+    "Rellor",
+    0
+   ],
+   "954": [
+    "Rabsca",
+    0
+   ],
+   "955": [
+    "Flittle",
+    0
+   ],
+   "956": [
+    "Espathra",
+    0
+   ],
+   "957": [
+    "Tinkatink",
+    0
+   ],
+   "958": [
+    "Tinkatuff",
+    0
+   ],
+   "959": [
+    "Tinkaton",
+    0
+   ],
+   "960": [
+    "Wiglett",
+    0
+   ],
+   "961": [
+    "Wugtrio",
+    0
+   ],
+   "962": [
+    "Bombirdier",
+    0
+   ],
+   "963": [
+    "Finizen",
+    0
+   ],
+   "964": [
+    "Palafin",
+    0
+   ],
+   "965": [
+    "Varoom",
+    0
+   ],
+   "966": [
+    "Revavroom",
+    0
+   ],
+   "967": [
+    "Cyclizar",
+    0
+   ],
+   "968": [
+    "Orthworm",
+    0
+   ],
+   "969": [
+    "Glimmet",
+    0
+   ],
+   "970": [
+    "Glimmora",
+    0
+   ],
+   "971": [
+    "Greavard",
+    0
+   ],
+   "972": [
+    "Houndstone",
+    0
+   ],
+   "973": [
+    "Flamigo",
+    0
+   ],
+   "974": [
+    "Cetoddle",
+    0
+   ],
+   "975": [
+    "Cetitan",
+    0
+   ],
+   "976": [
+    "Veluza",
+    0
+   ],
+   "977": [
+    "Dondozo",
+    0
+   ],
+   "978": [
+    "Tatsugiri",
+    0
+   ],
+   "979": [
+    "Annihilape",
+    0
+   ],
+   "980": [
+    "Clodsire",
+    0
+   ],
+   "981": [
+    "Farigiraf",
+    0
+   ],
+   "982": [
+    "Dudunsparce",
+    0
+   ],
+   "983": [
+    "Kingambit",
+    0
+   ],
+   "984": [
+    "Grandizanne",
+    0
+   ],
+   "985": [
+    "Codaurlante",
+    0
+   ],
+   "986": [
+    "Fungofurioso",
+    0
+   ],
+   "987": [
+    "Crinealato",
+    0
+   ],
+   "988": [
+    "Alirasenti",
+    0
+   ],
+   "989": [
+    "Peldisabbia",
+    0
+   ],
+   "990": [
+    "Solcoferreo",
+    0
+   ],
+   "991": [
+    "Saccoferreo",
+    0
+   ],
+   "992": [
+    "Manoferrea",
+    0
+   ],
+   "993": [
+    "Colloferreo",
+    0
+   ],
+   "994": [
+    "Falenaferrea",
+    0
+   ],
+   "995": [
+    "Spineferree",
+    0
+   ],
+   "996": [
+    "Frigibax",
+    0
+   ],
+   "997": [
+    "Arctibax",
+    0
+   ],
+   "998": [
+    "Baxcalibur",
+    0
+   ],
+   "999": [
+    "Gimmighoul",
+    0
+   ],
+   "1000": [
+    "Gholdengo",
+    0
+   ],
+   "1001": [
+    "Wo-Chien",
+    0
+   ],
+   "1002": [
+    "Chien-Pao",
+    0
+   ],
+   "1003": [
+    "Ting-Lu",
+    0
+   ],
+   "1004": [
+    "Chi-Yu",
+    0
+   ],
+   "1005": [
+    "Lunaruggente",
+    0
+   ],
+   "1006": [
+    "Eroeferreo",
+    0
+   ],
+   "1007": [
+    "Koraidon",
+    0
+   ],
+   "1008": [
+    "Miraidon",
+    0
+   ],
+   "1009": [
+    "Acquecrespe",
+    0
+   ],
+   "1010": [
+    "Fogliaferrea",
+    0
+   ],
+   "1011": [
+    "Dipplin",
+    0
+   ],
+   "1012": [
+    "Poltchageist",
+    0
+   ],
+   "1013": [
+    "Sinistcha",
+    0
+   ],
+   "1014": [
+    "Okidogi",
+    0
+   ],
+   "1015": [
+    "Munkidori",
+    0
+   ],
+   "1016": [
+    "Fezandipiti",
+    0
+   ],
+   "1017": [
+    "Ogerpon",
+    0
+   ],
+   "1018": [
+    "Archaludon",
+    0
+   ],
+   "1019": [
+    "Hydrapple",
+    0
+   ],
+   "1020": [
+    "Vampeaguzze",
+    0
+   ],
+   "1021": [
+    "Furiatonante",
+    0
+   ],
+   "1022": [
+    "Massoferreo",
+    0
+   ],
+   "1023": [
+    "Capoferreo",
+    0
+   ],
+   "1024": [
+    "Terapagos",
+    0
+   ],
+   "1025": [
+    "Pecharunt",
+    0
+   ]
+  }
+ },
+ "101": {
+  "align": true,
+  "changes": {
+   "234": [
+    "Spada Indomita",
+    8
+   ],
+   "235": [
+    "Scudo Saldo",
+    8
+   ],
+   "236": [
+    "Libero",
+    0
+   ],
+   "237": [
+    "Raccattapalle",
+    0
+   ],
+   "238": [
+    "Lanugine",
+    0
+   ],
+   "239": [
+    "Elicopinna",
+    4
+   ],
+   "240": [
+    "Blindospecchio",
+    0
+   ],
+   "241": [
+    "Inghiottimissile",
+    4
+   ],
+   "242": [
+    "Volontà di Ferro",
+    0
+   ],
+   "243": [
+    "Vapormacchina",
+    0
+   ],
+   "244": [
+    "Punk Rock",
+    0
+   ],
+   "245": [
+    "Sputasabbia",
+    8
+   ],
+   "246": [
+    "Geloscaglie",
+    0
+   ],
+   "247": [
+    "Maturazione",
+    0
+   ],
+   "248": [
+    "Gelofaccia",
+    0
+   ],
+   "249": [
+    "Fonte Energetica",
+    0
+   ],
+   "250": [
+    "Mimetismo",
+    0
+   ],
+   "251": [
+    "Annullabarriere",
+    4
+   ],
+   "252": [
+    "Spiritoferreo",
+    8
+   ],
+   "253": [
+    "Ultimotocco",
+    4
+   ],
+   "254": [
+    "Anima Errante",
+    4
+   ],
+   "255": [
+    "Vigorilla",
+    0
+   ],
+   "256": [
+    "Gas Reagente",
+    0
+   ],
+   "257": [
+    "Pastelvelo",
+    0
+   ],
+   "258": [
+    "Pancialterna",
+    0
+   ],
+   "259": [
+    "Colpolesto",
+    0
+   ],
+   "260": [
+    "Pugni Invisibili",
+    0
+   ],
+   "261": [
+    "Stranofarmaco",
+    8
+   ],
+   "262": [
+    "Transistor",
+    0
+   ],
+   "263": [
+    "Dragomascelle",
+    0
+   ],
+   "264": [
+    "Nitrito Bianco",
+    0
+   ],
+   "265": [
+    "Nitrito Nero",
+    0
+   ],
+   "266": [
+    "Sintonia Equina",
+    0
+   ],
+   "267": [
+    "Sintonia Equina",
+    0
+   ],
+   "268": [
+    "Odore Tenace",
+    4
+   ],
+   "269": [
+    "Spargisemi",
+    8
+   ],
+   "270": [
+    "Termoscambio",
+    0
+   ],
+   "271": [
+    "Iraguscio",
+    4
+   ],
+   "272": [
+    "Sale Purificante",
+    0
+   ],
+   "273": [
+    "Bentostato",
+    0
+   ],
+   "274": [
+    "Vento Propizio",
+    0
+   ],
+   "275": [
+    "Cane da Guardia",
+    0
+   ],
+   "276": [
+    "Portamassi",
+    0
+   ],
+   "277": [
+    "Energia Eolica",
+    4
+   ],
+   "278": [
+    "Supercambio",
+    0
+   ],
+   "279": [
+    "Torre di Comando",
+    0
+   ],
+   "280": [
+    "Convertivolt",
+    0
+   ],
+   "281": [
+    "Paleoattivazione",
+    0
+   ],
+   "282": [
+    "Carica Quark",
+    0
+   ],
+   "283": [
+    "Corpo Aureo",
+    0
+   ],
+   "284": [
+    "Vaso Nefasto",
+    0
+   ],
+   "285": [
+    "Spada Nefasta",
+    8
+   ],
+   "286": [
+    "Amuleto Nefasto",
+    4
+   ],
+   "287": [
+    "Monile Nefasto",
+    0
+   ],
+   "288": [
+    "Ritmo d’Oricalco",
+    0
+   ],
+   "289": [
+    "Motore Adronico",
+    0
+   ],
+   "290": [
+    "Scrocco",
+    8
+   ],
+   "291": [
+    "Ruminante",
+    0
+   ],
+   "292": [
+    "Affilama",
+    4
+   ],
+   "293": [
+    "Generale Supremo",
+    0
+   ],
+   "294": [
+    "Coprotagonismo",
+    0
+   ],
+   "295": [
+    "Mantossina",
+    0
+   ],
+   "296": [
+    "Codarmatura",
+    0
+   ],
+   "297": [
+    "Mangiaterra",
+    0
+   ],
+   "298": [
+    "Micoforza",
+    0
+   ],
+   "299": [
+    "Ospitalità",
+    4
+   ],
+   "300": [
+    "Occhio Interiore",
+    4
+   ],
+   "301": [
+    "-",
+    0
+   ],
+   "302": [
+    "-",
+    0
+   ],
+   "303": [
+    "-",
+    0
+   ],
+   "304": [
+    "-",
+    0
+   ],
+   "305": [
+    "Catena Tossica",
+    0
+   ],
+   "306": [
+    "Sciroppo Sublime",
+    8
+   ],
+   "307": [
+    "Teramorfosi",
+    0
+   ],
+   "308": [
+    "Teraguscio",
+    0
+   ],
+   "309": [
+    "Zeroformazione",
+    8
+   ],
+   "310": [
+    "Malia Tossica",
+    0
+   ],
+   "311": [
+    "Punta Perforante\u0000",
+    0
+   ],
+   "312": [
+    "Pelledrago\u0000",
+    0
+   ],
+   "313": [
+    "Megasolar\u0000",
+    0
+   ],
+   "314": [
+    "Spargipiccante\u0000",
+    0
+   ],
+   "315": [
+    "Rapidascesa\u0000",
+    0
+   ],
+   "316": [
+    "Pirocriniera\u0000",
+    0
+   ],
+   "317": [
+    "Primascelta",
+    0
+   ],
+   "318": [
+    "-",
+    0
+   ],
+   "319": [
+    "Ondascudo\u0000",
+    0
+   ]
+  }
+ },
+ "102": {
+  "align": true,
+  "changes": {
+   "234": [
+    "La prima volta che il Pokémon entra in campo,\nil suo Attacco aumenta.",
+    0
+   ],
+   "235": [
+    "La prima volta che il Pokémon entra in campo,\nla sua Difesa aumenta.",
+    0
+   ],
+   "236": [
+    "Ogni volta che il Pokémon entra in campo, cambia\nil suo tipo in quello della prima mossa che usa.",
+    4
+   ],
+   "237": [
+    "Se il Pokémon non ha uno strumento con sé, raccoglie\nla Poké Ball del primo tentativo di cattura fallito.",
+    0
+   ],
+   "238": [
+    "Se il Pokémon subisce un attacco, sparge della lanugine\nche diminuisce la Velocità di tutti i Pokémon in campo\ntranne la sua.",
+    0
+   ],
+   "239": [
+    "Permette di ignorare gli effetti di mosse e abilità\navversarie che attirano le mosse.",
+    0
+   ],
+   "240": [
+    "Rimanda al mittente le diminuzioni alle statistiche subite.",
+    0
+   ],
+   "241": [
+    "Quando usa Surf o Sub, il Pokémon cattura una preda.\nSe subisce dei danni, la sputa fuori per attaccare.",
+    0
+   ],
+   "242": [
+    "Permette di ignorare gli effetti di mosse e abilità\navversarie che attirano le mosse.",
+    0
+   ],
+   "243": [
+    "Se il Pokémon viene colpito da una mossa di tipo Acqua\no Fuoco, la sua Velocità aumenta moltissimo.",
+    0
+   ],
+   "244": [
+    "Aumenta la potenza delle mosse basate sul suono.\nInoltre, dimezza i danni subiti dal Pokémon se viene\ncolpito da tali mosse.",
+    4
+   ],
+   "245": [
+    "Quando il Pokémon viene colpito da un attacco,\nscatena una tempesta di sabbia.",
+    0
+   ],
+   "246": [
+    "Scaglie di ghiaccio proteggono il Pokémon dalle mosse\nspeciali, dimezzandone i danni subiti.",
+    8
+   ],
+   "247": [
+    "Fa maturare le bacche raddoppiandone gli effetti.",
+    0
+   ],
+   "248": [
+    "Grazie al ghiaccio sulla testa, il Pokémon può incassare\ni danni causati dagli attacchi fisici, ma cambia forma.\nTorna al suo stato originale quando nevica.",
+    0
+   ],
+   "249": [
+    "Potenzia le mosse di chi si trova nelle immediate\nvicinanze.",
+    0
+   ],
+   "250": [
+    "Il tipo del Pokémon cambia a seconda dello stato\ndel campo.",
+    4
+   ],
+   "251": [
+    "Quando il Pokémon entra in campo, annulla l’effetto\ndi Schermoluce, Riflesso e Velaurora sia per gli\navversari che per gli alleati.",
+    0
+   ],
+   "252": [
+    "Potenzia gli attacchi di tipo Acciaio del Pokémon\ne dei suoi alleati.",
+    0
+   ],
+   "253": [
+    "Se il Pokémon viene colpito da una mossa da contatto,\ndopo tre turni va KO assieme a chi lo ha attaccato.\nSe uno dei due viene sostituito, non va KO.",
+    0
+   ],
+   "254": [
+    "Se il Pokémon subisce una mossa da contatto, scambia\nla sua abilità con quella di chi lo ha colpito.",
+    0
+   ],
+   "255": [
+    "Aumenta l’Attacco ma costringe il Pokémon a usare\nsolo la prima mossa selezionata.",
+    4
+   ],
+   "256": [
+    "Se in campo c’è un Pokémon con Gas Reagente,\ngli effetti delle abilità di tutti gli altri Pokémon\nvengono annullati o non si attivano.",
+    0
+   ],
+   "257": [
+    "Protegge il Pokémon e gli alleati dai problemi di stato\ncausati dal veleno.",
+    0
+   ],
+   "258": [
+    "Alla fine di ogni turno cambia forma, alternando\ntra Motivo Panciapiena e Motivo Panciavuota.",
+    4
+   ],
+   "259": [
+    "Il Pokémon può agire prima degli altri.",
+    4
+   ],
+   "260": [
+    "Quando il Pokémon utilizza una mossa da contatto,\ngli effetti delle mosse protettive vengono ignorati.",
+    0
+   ],
+   "261": [
+    "Quando il Pokémon entra in campo, sparge un farmaco\ndalla conchiglia che annulla le modifiche alle statistiche\ndegli alleati.",
+    0
+   ],
+   "262": [
+    "Potenzia le mosse di tipo Elettro.",
+    0
+   ],
+   "263": [
+    "Potenzia le mosse di tipo Drago.",
+    0
+   ],
+   "264": [
+    "Quando il Pokémon causa un KO, emette un nitrito\nagghiacciante, aumentando il proprio Attacco.",
+    0
+   ],
+   "265": [
+    "Quando il Pokémon causa un KO, emette un nitrito\nterrificante, aumentando il proprio Attacco Speciale.",
+    0
+   ],
+   "266": [
+    "Il Pokémon ha una doppia abilità: Agitazione di Calyrex\ne Nitrito Bianco di Glastrier.",
+    4
+   ],
+   "267": [
+    "Il Pokémon ha una doppia abilità: Agitazione di Calyrex\ne Nitrito Nero di Spectrier.",
+    4
+   ],
+   "268": [
+    "L’abilità di chi entra in contatto con il Pokémon diventa\nOdore Tenace.",
+    0
+   ],
+   "269": [
+    "Se il Pokémon subisce un attacco, il terreno entra\nnello stato di Campo Erboso.",
+    0
+   ],
+   "270": [
+    "Impedisce al Pokémon di venire scottato e aumenta\nil suo Attacco se subisce una mossa di tipo Fuoco.",
+    4
+   ],
+   "271": [
+    "Se un attacco subìto porta i PS a metà o meno, la rabbia\ndel Pokémon ne riduce la Difesa e la Difesa Speciale ma\nne aumenta l’Attacco, l’Attacco Speciale e la Velocità.",
+    0
+   ],
+   "272": [
+    "Protegge il Pokémon dai problemi di stato e dimezza\nil danno causato dalle mosse di tipo Spettro.",
+    0
+   ],
+   "273": [
+    "Se il Pokémon viene colpito da una mossa di tipo Fuoco,\nla neutralizza e aumenta di molto la propria Difesa.",
+    0
+   ],
+   "274": [
+    "L’Attacco aumenta se vengono usate mosse come\nVentoincoda o se il Pokémon è colpito da una mossa\nbasata sul vento, che viene inoltre neutralizzata.",
+    0
+   ],
+   "275": [
+    "Il Pokémon resiste a strumenti e mosse che causano\nla sostituzione. Se subisce l’effetto di Prepotenza,\nil suo Attacco aumenta.",
+    4
+   ],
+   "276": [
+    "Aumenta la potenza delle mosse di tipo Roccia.",
+    4
+   ],
+   "277": [
+    "Se il Pokémon è esposto a una mossa basata sul vento,\nsi carica di elettricità.",
+    0
+   ],
+   "278": [
+    "Se il Pokémon lascia il campo, assume la Forma\nPossente.",
+    0
+   ],
+   "279": [
+    "Quando il Pokémon entra in campo ed è presente\nun Dondozo alleato, si ficca nella bocca di quest’ultimo\ne da lì impartisce ordini.",
+    0
+   ],
+   "280": [
+    "Se il Pokémon subisce danni, si carica di elettricità.",
+    0
+   ],
+   "281": [
+    "Quando il Pokémon ha con sé una Capsula energetica o\nla luce solare è intensa, la sua statistica più alta aumenta.",
+    0
+   ],
+   "282": [
+    "Quando il Pokémon ha con sé una Capsula energetica\no è in presenza di un Campo Elettrico, la sua statistica\npiù alta aumenta.",
+    0
+   ],
+   "283": [
+    "Grazie al robusto e inossidabile corpo d’oro, il Pokémon\nè immune alle mosse di stato sferrate da altri.",
+    0
+   ],
+   "284": [
+    "L’Attacco Speciale degli altri Pokémon viene indebolito\ndal potere del vaso che richiama le disgrazie.",
+    0
+   ],
+   "285": [
+    "La Difesa degli altri Pokémon viene indebolita\ndal potere della spada che richiama le disgrazie.",
+    0
+   ],
+   "286": [
+    "L’Attacco degli altri Pokémon viene indebolito\ndal potere delle tavolette che richiamano le disgrazie.",
+    0
+   ],
+   "287": [
+    "La Difesa Speciale degli altri Pokémon viene indebolita\ndal potere dei gioielli che richiamano le disgrazie.",
+    0
+   ],
+   "288": [
+    "Quando il Pokémon entra in campo, la luce solare\ndiventa intensa. Con la luce solare intensa l’Attacco\ndel Pokémon aumenta grazie al battito dell’antichità.",
+    0
+   ],
+   "289": [
+    "Quando il Pokémon entra in campo il terreno entra nello\nstato di Campo Elettrico. In presenza di Campo Elettrico\nl’Attacco Speciale aumenta grazie al motore del futuro.",
+    0
+   ],
+   "290": [
+    "Quando la statistica di un avversario viene aumentata,\nil Pokémon se ne approfitta e aumenta anche la propria.",
+    0
+   ],
+   "291": [
+    "Se il Pokémon mangia una bacca, alla fine del turno\nsuccessivo questa risale dal suo stomaco per essere\nmangiata una seconda volta.",
+    0
+   ],
+   "292": [
+    "Aumenta la potenza delle mosse che tagliano\nil bersaglio.",
+    4
+   ],
+   "293": [
+    "Quando il Pokémon entra in campo, il suo Attacco e\nil suo Attacco Speciale aumentano un po’ per ciascuno\ndei suoi compagni di squadra andati KO.",
+    0
+   ],
+   "294": [
+    "Quando il Pokémon entra in campo, copia le modifiche\nalle statistiche dell’alleato.",
+    0
+   ],
+   "295": [
+    "Se il Pokémon subisce danni da mosse fisiche, piazza\nai piedi degli avversari una trappola di punte velenose.",
+    0
+   ],
+   "296": [
+    "La misteriosa coda che avvolge la testa del Pokémon\nimpedisce agli avversari di usare mosse che hanno\npriorità alta contro di lui o i suoi alleati.",
+    0
+   ],
+   "297": [
+    "Se il Pokémon viene colpito da una mossa di tipo Terra,\nrecupera PS anziché subire danni.",
+    0
+   ],
+   "298": [
+    "Quando usa mosse di stato, il Pokémon agisce\npiù lentamente, ma ignora l’abilità del bersaglio\nse questa ha effetto su tali mosse.",
+    0
+   ],
+   "299": [
+    "Quando il Pokémon entra in campo ricopre di attenzioni\nl’alleato, restituendogli un po’ dei suoi PS.",
+    0
+   ],
+   "300": [
+    "Permette di colpire bersagli di tipo Spettro con mosse\ndi tipo Normale e Lotta, di ignorare modifiche alla loro\nelusione e di non veder ridotta la propria precisione.",
+    0
+   ],
+   "301": [
+    "",
+    0
+   ],
+   "302": [
+    "",
+    0
+   ],
+   "303": [
+    "",
+    0
+   ],
+   "304": [
+    "",
+    0
+   ],
+   "305": [
+    "Quando il Pokémon colpisce il bersaglio con una mossa,\npuò iperavvelenarlo grazie al potere della catena intrisa\ndi tossine.",
+    0
+   ],
+   "306": [
+    "La prima volta che il Pokémon entra in campo, spande\nun odore dolciastro che diminuisce l’elusione\ndegli avversari.",
+    0
+   ],
+   "307": [
+    "Quando il Pokémon entra in campo, assorbe l’energia\ncircostante e assume la Forma Teracristal.",
+    0
+   ],
+   "308": [
+    "Grazie al suo guscio che racchiude il potere di tutti i tipi,\nse il Pokémon ha tutti i PS, le mosse che subisce non\nsaranno molto efficaci.",
+    0
+   ],
+   "309": [
+    "Quando assume la Forma Astrale, Terapagos azzera\ntutti gli effetti delle condizioni atmosferiche e lo stato\ndel terreno di lotta grazie al suo potere occulto.",
+    0
+   ],
+   "310": [
+    "I Pokémon avvelenati dalle mosse di Pecharunt\nentreranno anche in stato di confusione.",
+    4
+   ],
+   "311": [
+    "Ignora gli effetti protettivi del bersaglio quando il\nPokémon\nutilizza una mossa da contatto e infligge 1/4 dei danni\noriginari.\nPermette comunque di attivare eventuali altri effetti\napplicabili\nal bersaglio.\u0000",
+    0
+   ],
+   "312": [
+    "Cambia le mosse di tipo Normale in tipo Drago e aumenta\nla loro potenza del 20%.\u0000",
+    0
+   ],
+   "313": [
+    "Permette di usare le mosse come se lo stato Sole intenso\nfosse attivo.\u0000",
+    0
+   ],
+   "314": [
+    "Causa lo stato Scottatura a chi sferra una mossa che\ninfligge\ndanni contro il Pokémon.\u0000",
+    0
+   ],
+   "315": [
+    "Fa sì che il Pokémon non sia più a contatto con il\nterreno,\nrendendolo così immune alle mosse di tipo Terra e agli\nstati\nPunte, Punte velenose e Rete vischiosa. Aumenta di 1 grado\nla sua statistica più alta quando causa un KO con un\nattacco.\u0000",
+    0
+   ],
+   "316": [
+    "Aumenta del 50% la potenza delle mosse di tipo Fuoco.\u0000",
+    0
+   ],
+   "317": [
+    "Aumenta di un livello l’Attacco Speciale\nogni volta che entra in campo.",
+    0
+   ],
+   "318": [
+    "",
+    0
+   ],
+   "319": [
+    "Dimezza i danni subiti dalle mosse da contatto.\u0000",
+    0
+   ]
+  }
+ },
+ "117": {
+  "align": true,
+  "changes": {
+   "729": [
+    "",
+    0
+   ],
+   "730": [
+    "",
+    0
+   ],
+   "731": [
+    "",
+    0
+   ],
+   "732": [
+    "",
+    0
+   ],
+   "733": [
+    "",
+    0
+   ],
+   "734": [
+    "",
+    0
+   ],
+   "735": [
+    "",
+    0
+   ],
+   "736": [
+    "",
+    0
+   ],
+   "737": [
+    "",
+    0
+   ],
+   "738": [
+    "",
+    0
+   ],
+   "739": [
+    "",
+    0
+   ],
+   "740": [
+    "",
+    0
+   ],
+   "741": [
+    "",
+    0
+   ],
+   "742": [
+    "Il Pokémon colpisce il bersaglio due volte con le braccia\nruotando su se stesso. Può anche farlo tentennare.",
+    4
+   ],
+   "743": [
+    "",
+    0
+   ],
+   "744": [
+    "Il Pokémon attacca emettendo dal suo nucleo l’energia\nconcentrata nel corpo.",
+    4
+   ],
+   "745": [
+    "Il Pokémon può attaccare un bersaglio ignorando\ngli effetti di mosse e abilità che attirano altre mosse.",
+    4
+   ],
+   "746": [
+    "Il Pokémon e il bersaglio non possono essere sostituiti\nfinché non vanno KO. L’effetto svanisce se uno dei due\nlascia il campo.",
+    4
+   ],
+   "747": [
+    "Se il Pokémon ha con sé una bacca, la mangia\ne la sua Difesa aumenta di molto.",
+    0
+   ],
+   "748": [
+    "Il Pokémon aumenta tutte le sue statistiche ma non\npuò più fuggire o essere sostituito.",
+    4
+   ],
+   "749": [
+    "Il Pokémon getta catrame appiccicoso sul bersaglio\nabbassandone la Velocità e rendendolo vulnerabile\nal tipo Fuoco.",
+    4
+   ],
+   "750": [
+    "Il Pokémon getta addosso al bersaglio una polvere\nmagica che lo rende di tipo Psico.",
+    4
+   ],
+   "751": [
+    "Il Pokémon attacca due volte sparando Dreepy.\nQuando sono presenti due bersagli, vengono attaccati\nentrambi una sola volta.",
+    4
+   ],
+   "752": [
+    "Chi la usa invita tutti i Pokémon in campo a prendere\nil tè. Quelli che hanno con sé una bacca la mangiano.",
+    0
+   ],
+   "753": [
+    "Il Pokémon immobilizza il bersaglio impedendogli di\nlasciare il campo e ne diminuisce la Difesa e la Difesa\nSpeciale a ogni turno.",
+    4
+   ],
+   "754": [
+    "Il Pokémon attacca il bersaglio con il becco appuntito\ncarico d’elettricità. Se attacca per primo, la potenza\ndella mossa raddoppia.",
+    4
+   ],
+   "755": [
+    "Il Pokémon morde il bersaglio con le dure branchie.\nSe attacca per primo, la potenza della mossa\nraddoppia.",
+    4
+   ],
+   "756": [
+    "Il Pokémon inverte gli effetti attivi sul campo alleato\ne sul campo avversario grazie a una forza misteriosa.",
+    4
+   ],
+   "757": [
+    "",
+    0
+   ],
+   "758": [
+    "",
+    0
+   ],
+   "759": [
+    "",
+    0
+   ],
+   "760": [
+    "",
+    0
+   ],
+   "761": [
+    "",
+    0
+   ],
+   "762": [
+    "",
+    0
+   ],
+   "763": [
+    "",
+    0
+   ],
+   "764": [
+    "",
+    0
+   ],
+   "765": [
+    "",
+    0
+   ],
+   "766": [
+    "",
+    0
+   ],
+   "767": [
+    "",
+    0
+   ],
+   "768": [
+    "",
+    0
+   ],
+   "769": [
+    "",
+    0
+   ],
+   "770": [
+    "",
+    0
+   ],
+   "771": [
+    "",
+    0
+   ],
+   "772": [
+    "",
+    0
+   ],
+   "773": [
+    "",
+    0
+   ],
+   "774": [
+    "",
+    0
+   ],
+   "775": [
+    "Il Pokémon sacrifica un po’ dei suoi PS per aumentare\ntutte le sue statistiche.",
+    4
+   ],
+   "776": [
+    "Il Pokémon attacca schiacciando il bersaglio con il suo\ncorpo. Più la Difesa è alta, maggiori sono i danni inflitti.",
+    4
+   ],
+   "777": [
+    "Il Pokémon agghinda il bersaglio con delle decorazioni\naumentandone di molto l’Attacco e l’Attacco Speciale.",
+    4
+   ],
+   "778": [
+    "Il Pokémon percuote il proprio tamburo per\ncontrollarne le radici e attaccare il bersaglio,\nriducendone la Velocità.",
+    4
+   ],
+   "779": [
+    "Il Pokémon intrappola il bersaglio in una tagliola\ne lo attacca per quattro o cinque turni.",
+    4
+   ],
+   "780": [
+    "Il Pokémon attacca con una palla creata incendiando\nuna piccola pietra. Può anche scottare il bersaglio.",
+    4
+   ],
+   "781": [
+    "Il Pokémon brandisce un’enorme spada e attacca\nvibrando un poderoso fendente.",
+    4
+   ],
+   "782": [
+    "Il Pokémon trasforma il suo corpo in un robusto scudo\ne attacca caricando con forza.",
+    4
+   ],
+   "783": [
+    "Il Pokémon emette l’energia accumulata nelle guance\nper attaccare e aumentare la Velocità. Il tipo della\nmossa cambia in base alla forma assunta da Morpeko.",
+    4
+   ],
+   "784": [
+    "Il Pokémon attacca il bersaglio con la sua robusta coda\nriducendone l’Attacco.",
+    4
+   ],
+   "785": [
+    "Il Pokémon attacca il bersaglio con un ramo\nincredibilmente appuntito.",
+    4
+   ],
+   "786": [
+    "Il Pokémon suona la chitarra o il basso creando un’onda\nsonora potentissima con cui attacca il bersaglio.",
+    4
+   ],
+   "787": [
+    "Il Pokémon attacca il bersaglio con un liquido acido\nricavato da mele aspre riducendone la Difesa Speciale.",
+    4
+   ],
+   "788": [
+    "Il Pokémon fa cadere una mela sul bersaglio da una\ngrande altezza, infliggendogli danni e riducendone\nla Difesa.",
+    4
+   ],
+   "789": [
+    "Il Pokémon attacca il bersaglio con un tale impeto\nda fargli perdere la voglia di lottare e ne riduce\nl’Attacco Speciale.",
+    4
+   ],
+   "790": [
+    "Il Pokémon attacca il bersaglio con getti di vapore\nche possono anche confonderlo.",
+    4
+   ],
+   "791": [
+    "Il Pokémon sparge tutt’intorno dell’acqua misteriosa\nche fa recuperare PS a sé e agli alleati in campo.",
+    4
+   ],
+   "792": [
+    "Il Pokémon elude tutti gli attacchi. Se la mossa è usata\nin successione può fallire. Chi entra in contatto con\nil Pokémon vede diminuire la propria Difesa di molto.",
+    4
+   ],
+   "793": [
+    "Il Pokémon finge di abbassare la testa a mo’ di supplica\ne attacca il bersaglio con i suoi capelli scarmigliati.\nQuesto attacco va sempre a segno.",
+    4
+   ],
+   "794": [
+    "Il Pokémon attacca il bersaglio brandendo un grosso\ngambo, ma perde l’equilibrio e nel turno successivo\nnon può agire.",
+    4
+   ],
+   "795": [
+    "Questa mossa non può essere usata.\nÈ consigliabile farla dimenticare al Pokémon. Tuttavia,\nuna volta dimenticata, non potrà più essere ricordata.",
+    0
+   ],
+   "796": [
+    "Il Pokémon utilizza l’acciaio del proprio corpo per\nsparare un violento raggio, ma subisce danni.",
+    4
+   ],
+   "797": [
+    "Il Pokémon attacca il bersaglio con energia psichica.\nSe usata quando è attivo un Campo Psichico, la mossa\naumenta di potenza e danneggia tutti gli avversari.",
+    4
+   ],
+   "798": [
+    "Il Pokémon attacca eliminando lo stato del terreno\ndi lotta. La mossa fallisce se nel terreno non è attivo\nalcuno stato.",
+    4
+   ],
+   "799": [
+    "Il Pokémon attacca lanciando delle squame da due\na cinque volte di fila. La sua Velocità aumenta, ma\nla Difesa diminuisce.",
+    4
+   ],
+   "800": [
+    "Il Pokémon accumula l’energia dello spazio nel primo\nturno per aumentare l’Attacco Speciale, quindi\nattacca nel turno successivo.",
+    4
+   ],
+   "801": [
+    "Il Pokémon esegue un attacco fisico o speciale, in base\na quale causa danni maggiori. Può anche avvelenare\nil bersaglio.",
+    4
+   ],
+   "802": [
+    "Chi la usa attacca tutti i Pokémon che ha intorno,\nma poi va KO. La potenza della mossa aumenta\nquando è attivo un Campo Nebbioso.",
+    0
+   ],
+   "803": [
+    "Il Pokémon attacca il bersaglio scivolando sul terreno.\nSe usato quando è attivo un Campo Erboso, questo\nattacco ha priorità alta.",
+    4
+   ],
+   "804": [
+    "Il Pokémon attacca con dell’elettricità che si alza\ndal suolo. La potenza della mossa raddoppia quando\nl’avversario si trova in un Campo Elettrico.",
+    4
+   ],
+   "805": [
+    "Il Pokémon attacca sfruttando l’energia del terreno\ndi lotta. Il tipo e la potenza della mossa variano\na seconda dello stato del terreno stesso.",
+    4
+   ],
+   "806": [
+    "Il Pokémon attacca il bersaglio strisciandogli alle spalle\ne riducendo il suo Attacco Speciale.",
+    4
+   ],
+   "807": [
+    "Il Pokémon attacca con la forza dell’invidia, causando\nuna scottatura a tutti i Pokémon le cui statistiche sono\naumentate durante quel turno.",
+    4
+   ],
+   "808": [
+    "Il Pokémon attacca il bersaglio con tutta la propria ira.\nSe ha subito riduzioni delle statistiche durante quel\nturno, la potenza della mossa raddoppia.",
+    4
+   ],
+   "809": [
+    "Il Pokémon attacca utilizzando lo strumento\ndel bersaglio. La mossa fallisce se quest’ultimo\nnon ha uno strumento.",
+    4
+   ],
+   "810": [
+    "Chi la usa avvolge gli altri Pokémon attorno in un gas\naltamente acido, dissolvendo i loro strumenti.",
+    0
+   ],
+   "811": [
+    "Il Pokémon aumenta l’Attacco e la Difesa di tutti\ngli alleati dando loro indicazioni precise.",
+    4
+   ],
+   "812": [
+    "Il Pokémon fa marcia indietro per farsi sostituire\nsubito dopo aver sferrato l’attacco.",
+    4
+   ],
+   "813": [
+    "Il Pokémon attacca sferrando fino a tre calci consecutivi.\nOgni volta che la mossa va a segno, la sua potenza\naumenta.",
+    4
+   ],
+   "814": [
+    "Il Pokémon attacca il bersaglio urtandolo con le ali\ne infliggendogli danni due volte di fila.",
+    4
+   ],
+   "815": [
+    "Il Pokémon attacca il bersaglio scagliandogli addosso\ndella sabbia incandescente. Può anche scottarlo.",
+    4
+   ],
+   "816": [
+    "Il Pokémon diventa tutt’uno con la giungla,\nripristinando i PS e curando i problemi di stato\nper sé e per gli alleati in campo.",
+    4
+   ],
+   "817": [
+    "Il Pokémon sferra un singolo colpo potentissimo,\nmassima espressione dello stile di tipo Buio.\nBrutto colpo assicurato.",
+    4
+   ],
+   "818": [
+    "Il Pokémon sferra una fluida serie di tre attacchi,\nmassima espressione dello stile di tipo Acqua.\nBrutto colpo assicurato.",
+    4
+   ],
+   "819": [
+    "Il Pokémon attacca il bersaglio imprigionandolo\nin una gabbia di elettricità, che sprigiona corrente\nper quattro o cinque turni.",
+    4
+   ],
+   "820": [
+    "Il Pokémon attacca il bersaglio convertendo la propria\nforza vitale in energia. Più i suoi PS sono bassi, più la\npotenza della mossa diminuisce.",
+    4
+   ],
+   "821": [
+    "Il Pokémon attacca rilasciando energia psichica\ndagli occhi. Può congelare il bersaglio.",
+    4
+   ],
+   "822": [
+    "Il Pokémon attacca trasformando la sua rabbia\nin un’aura simile a fiamme. Può anche far tentennare\nil bersaglio.",
+    4
+   ],
+   "823": [
+    "Il Pokémon sferra calci al bersaglio dopo averlo\ndistratto con movimenti fulminei, riducendone\nla Difesa.",
+    4
+   ],
+   "824": [
+    "Il Pokémon attacca il bersaglio scagliando una lancia\ndi ghiaccio accompagnata da una tormenta di neve.",
+    4
+   ],
+   "825": [
+    "Il Pokémon attacca il bersaglio scatenandogli contro\nuna miriade di piccoli spettri.",
+    4
+   ],
+   "826": [
+    "Il Pokémon attacca con i suoi potenti poteri psichici.\nSottrae 3 PP all’ultima mossa usata dall’avversario.",
+    4
+   ],
+   "827": [
+    "Il Pokémon attacca il bersaglio con artigli distruttori.\nPuò anche causargli avvelenamento, paralisi o sonno.",
+    4
+   ],
+   "828": [
+    "Il Pokémon si carica di energia psichica per poi\nschiantarsi sul bersaglio. Inoltre, aumenta\nla propria Difesa.",
+    4
+   ],
+   "829": [
+    "Il Pokémon scambia il suo Attacco con la Difesa.",
+    4
+   ],
+   "830": [
+    "Il Pokémon attacca il bersaglio con delle scuri di roccia.\nI frammenti rocciosi dispersi dall’attacco restano sospesi\nintorno al bersaglio.",
+    4
+   ],
+   "831": [
+    "Il Pokémon attacca il bersaglio avvolgendolo con un\nvento fortissimo di odio e amore. Può anche ridurne\nl’Attacco.",
+    4
+   ],
+   "832": [
+    "Il Pokémon attacca emettendo un misterioso potere.\nInoltre, aumenta il proprio Attacco Speciale.",
+    4
+   ],
+   "833": [
+    "Il Pokémon s’infuria e sputa fiammate per due o tre\nturni, ma rimane confuso.",
+    4
+   ],
+   "834": [
+    "Il Pokémon si avvolge in uno strato d’acqua e si lancia\nsul bersaglio, ma subisce seri danni.",
+    4
+   ],
+   "835": [
+    "Il Pokémon attacca concentrando la clorofilla nel proprio\ncorpo per poi lanciarla, ma subisce danni.",
+    4
+   ],
+   "836": [
+    "Il Pokémon attacca colpendo il bersaglio con un blocco\ndi ghiaccio grande come un iceberg. Può anche far\ntentennare il bersaglio.",
+    4
+   ],
+   "837": [
+    "Il Pokémon si lancia in una danza sfrenata per invocare\nla vittoria e aumenta l’Attacco, la Difesa e la Velocità.",
+    4
+   ],
+   "838": [
+    "Il Pokémon si schianta sul bersaglio con tutte le forze.\nLa sua Difesa e la sua Difesa Speciale diminuiscono.",
+    4
+   ],
+   "839": [
+    "Il bersaglio viene colpito da una miriade di spine\ntossiche che possono anche avvelenarlo. Se il bersaglio\nè già avvelenato, la potenza della mossa raddoppia.",
+    4
+   ],
+   "840": [
+    "Il Pokémon falcia il bersaglio con ali rafforzate da\nun’aura. Probabile brutto colpo. Inoltre, la Velocità\naumenta.",
+    4
+   ],
+   "841": [
+    "Il Pokémon attacca con una furia che fa raggelare\nil sangue nelle vene del bersaglio, riducendone\nl’Attacco.",
+    4
+   ],
+   "842": [
+    "Il Pokémon indurisce la propria pelle come uno scudo\ndi ferro, aumentando di molto la Difesa.",
+    4
+   ],
+   "843": [
+    "Il Pokémon sferra un calcio per poi scoccare tre dardi\ninsieme. Può ridurre la Difesa del bersaglio o farlo\ntentennare. Probabile brutto colpo.",
+    4
+   ],
+   "844": [
+    "Il Pokémon attacca con innumerevoli sfere di fuoco che\npossono anche scottare il bersaglio. Se questo è affetto\nda problemi di stato, la potenza della mossa raddoppia.",
+    4
+   ],
+   "845": [
+    "Il Pokémon attacca il bersaglio con la spada conchiglia.\nI frammenti di conchiglie formano una trappola di punte\nai piedi del bersaglio.",
+    4
+   ],
+   "846": [
+    "Il Pokémon attacca il bersaglio con venti gelidi e\nsferzanti che lo fanno tremare anima e corpo.\nPuò anche ridurne la Velocità.",
+    4
+   ],
+   "847": [
+    "Il Pokémon chiama a sé una tempesta di fulmini\ne raffiche di vento con cui attacca violentemente\nil bersaglio. Può anche paralizzarlo.",
+    4
+   ],
+   "848": [
+    "Il Pokémon attacca il bersaglio avvolgendolo con sabbia\nardente e un vento fortissimo che possono scottarlo.",
+    4
+   ],
+   "849": [
+    "Il Pokémon rivolge una preghiera alla luna crescente,\nripristinando i PS e curando i problemi di stato per sé\ne per gli alleati in campo.",
+    4
+   ],
+   "850": [
+    "Il Pokémon prende coraggio e guarisce dai problemi\ndi stato. Inoltre, aumenta l’Attacco Speciale e la Difesa\nSpeciale.",
+    4
+   ],
+   "851": [
+    "Se il Pokémon è teracristallizzato, attacca con l’energia\ndel suo teratipo. Infligge danni in base all’Attacco o\nall’Attacco Speciale scegliendo il più alto tra i due.",
+    0
+   ],
+   "852": [
+    "Il Pokémon tesse una trappola di tela che lo protegge\ndagli attacchi e riduce la Velocità di chi entra in contatto\ncon lui.",
+    4
+   ],
+   "853": [
+    "Il Pokémon attacca sferrando un calcio dall’alto verso\nil basso che può confondere il bersaglio. Se la mossa\nfallisce, il Pokémon subisce dei danni.",
+    4
+   ],
+   "854": [
+    "Il Pokémon attacca per placare il risentimento dei suoi\ncompagni di squadra. Più sono quelli andati KO, più\nla potenza della mossa aumenta.",
+    4
+   ],
+   "855": [
+    "Il Pokémon attacca sparando una luce bizzarra che\nagisce anche sulla psiche. Riduce di molto la Difesa\nSpeciale del bersaglio.",
+    4
+   ],
+   "856": [
+    "Il Pokémon attacca con deliziose movenze.\nSe ha in bocca un Tatsugiri, una sua statistica aumenta\nin base alla forma di quest’ultimo.",
+    4
+   ],
+   "857": [
+    "Il Pokémon avvolge il pugno in una corrente impetuosa\ne sferra un colpo a una tale velocità da rendersi quasi\ninvisibile. Questo attacco ha priorità alta.",
+    4
+   ],
+   "858": [
+    "Il Pokémon secerne un’essenza straordinariamente\npiccante. Aumenta di molto l’Attacco del bersaglio\nma ne diminuisce di molto la Difesa.",
+    4
+   ],
+   "859": [
+    "Il Pokémon infligge danni caricando le estremità e\nruotandole vorticosamente. La sua Velocità diminuisce\ndi molto.",
+    4
+   ],
+   "860": [
+    "Il Pokémon si riunisce con i suoi simili in un gruppo\nbrulicante che collabora per attaccare e colpisce da\nuna a dieci volte di fila.",
+    4
+   ],
+   "861": [
+    "Il Pokémon avvolge gli arti inferiori in un sottile strato\ndi ghiaccio e si scontra con il bersaglio piroettando.\nIl movimento rotatorio distrugge il terreno di lotta.",
+    4
+   ],
+   "862": [
+    "Il Pokémon si lancia in una carica avventata. Fino al suo\nprossimo turno, il Pokémon riceverà il doppio dei danni\ndagli attacchi altrui, che andranno sempre a segno.",
+    4
+   ],
+   "863": [
+    "Il Pokémon intona una preghiera compassionevole,\nrianimando un Pokémon della squadra esausto\ne restituendogli metà dei suoi PS.",
+    4
+   ],
+   "864": [
+    "Il Pokémon mette sotto sale il bersaglio, infliggendogli\ndanni a ogni turno. I Pokémon di tipo Acciaio e di tipo\nAcqua sono particolarmente vulnerabili a questa mossa.",
+    4
+   ],
+   "865": [
+    "Il Pokémon si lancia in un triplo tuffo perfettamente\ncoordinato, colpendo il bersaglio con degli schizzi\nd’acqua e infliggendogli danni tre volte di fila.",
+    4
+   ],
+   "866": [
+    "Attacco rotante che elimina gli effetti di mosse come\nLegatutto, Avvolgibotta e Parassiseme. Inoltre, avvelena\ngli avversari.",
+    4
+   ],
+   "867": [
+    "Il Pokémon cattura l’essenza del bersaglio con un ricalco,\ncopiandone l’abilità e applicandola a se stesso e ai suoi\nalleati.",
+    4
+   ],
+   "868": [
+    "Il Pokémon sacrifica dei PS per far aumentare di molto\nl’Attacco, l’Attacco Speciale e la Velocità.",
+    4
+   ],
+   "869": [
+    "Il Pokémon si genuflette per far abbassare la guardia\nal bersaglio e poi fenderlo. Questo attacco va sempre\na segno.",
+    4
+   ],
+   "870": [
+    "Il Pokémon attacca il bersaglio lanciandogli addosso\nun mazzo di fiori truccato. Questo attacco va sempre\na segno, infliggendo anche un brutto colpo.",
+    4
+   ],
+   "871": [
+    "Il Pokémon abbrustolisce il bersaglio soffiandogli\naddosso fiamme ardenti come se intonasse una\ncanzone. Inoltre, il suo Attacco Speciale aumenta.",
+    4
+   ],
+   "872": [
+    "Il Pokémon si prende gioco del bersaglio con passi\ndi danza leggiadri e fluidi come l’acqua, infliggendogli\ndanni. Inoltre, la sua Velocità aumenta.",
+    4
+   ],
+   "873": [
+    "Il Pokémon carica il bersaglio con furia cieca, rompendo\nbarriere come Schermoluce e Riflesso. Il tipo di questa\nmossa dipende dalla forma di chi la usa.",
+    4
+   ],
+   "874": [
+    "Il Pokémon attacca lanciando una gran quantità di\nmonete recuperabili dopo la lotta, ma riduce il proprio\nAttacco Speciale.",
+    4
+   ],
+   "875": [
+    "Il Pokémon falcia il bersaglio con una lama eterea.\nLa potenza della mossa aumenta del 50% quando\nè attivo un Campo Elettrico.",
+    4
+   ],
+   "876": [
+    "Il Pokémon ricopre con forza il bersaglio di acqua\nbollente. Con la luce solare intensa, la potenza\ndi questa mossa aumenta del 50% anziché diminuire.",
+    4
+   ],
+   "877": [
+    "Il Pokémon invoca una terribile disgrazia, dimezzando\ni PS del bersaglio.",
+    4
+   ],
+   "878": [
+    "Il Pokémon si schianta al suolo mentre si trasforma,\ncausando un’esplosione primordiale. La potenza della\nmossa aumenta se questa è superefficace sul bersaglio.",
+    4
+   ],
+   "879": [
+    "Il Pokémon saetta mentre si trasforma, trafiggendo\nil bersaglio con una scossa futuristica. La potenza della\nmossa aumenta se questa è superefficace sul bersaglio.",
+    4
+   ],
+   "880": [
+    "Chi la usa crea una copia di se stesso usando parte\ndei suoi PS e si fa sostituire da un altro Pokémon\ndella squadra.",
+    0
+   ],
+   "881": [
+    "Chi la usa dice una freddura che fa raggelare i presenti\nper poi farsi sostituire da un altro Pokémon della\nsquadra. Causa una nevicata che dura per cinque turni.",
+    0
+   ],
+   "882": [
+    "Il Pokémon fa le pulizie, annullando gli effetti di Punte,\nLevitoroccia, Rete Vischiosa, Fielepunte e Sostituto.\nInoltre, aumenta il suo Attacco e la sua Velocità.",
+    4
+   ],
+   "883": [
+    "Il Pokémon causa una nevicata che dura per cinque turni\ne aumenta la Difesa dei Pokémon di tipo Ghiaccio.",
+    4
+   ],
+   "884": [
+    "Il Pokémon fa un balzo e attacca il bersaglio,\nriducendone inoltre la Velocità.",
+    4
+   ],
+   "885": [
+    "Il Pokémon attacca come se saltasse fuori dall’erba alta\ne si muove con passo leggiadro, aumentando la propria\nVelocità.",
+    4
+   ],
+   "886": [
+    "Il Pokémon attacca il bersaglio con una doccia d’acqua\ntalmente fredda da farlo demoralizzare, riducendone\nl’Attacco.",
+    4
+   ],
+   "887": [
+    "Il Pokémon fa roteare rapidamente la parte appuntita\ndel suo corpo, perforando il bersaglio ed eludendo\nmosse come Protezione e Individua.",
+    4
+   ],
+   "888": [
+    "Il Pokémon attacca il bersaglio con misteriosi raggi\ndi luce emessi dagli occhi che infliggono danni due\nvolte di fila.",
+    4
+   ],
+   "889": [
+    "Il Pokémon trasforma la sua furia in energia e la utilizza\nper attaccare. Più attacchi ha subito il Pokémon, più\nla potenza della mossa aumenta.",
+    4
+   ],
+   "890": [
+    "Il Pokémon si libera della sua corazza, scagliandola sul\nbersaglio come una raffica di proiettili incandescenti.\nLa sua Difesa e la sua Difesa Speciale diminuiscono.",
+    4
+   ],
+   "891": [
+    "Il Pokémon concentra nelle lame tutti i rimorsi accumulati\nnel mondo dei vivi e assale il bersaglio, recuperando\nuna quantità di PS pari a metà del danno inflitto.",
+    4
+   ],
+   "892": [
+    "Il Pokémon libera tutta la sua potenza elettrica\nper infliggere gravi danni al bersaglio, ma come\nconseguenza perde il tipo Elettro.",
+    4
+   ],
+   "893": [
+    "Il Pokémon attacca con un grosso martello mettendoci\ntutta la forza che ha in corpo. Questa mossa non può\nessere usata due volte di fila.",
+    4
+   ],
+   "894": [
+    "Il Pokémon restituisce con gli interessi i danni subiti\nall’ultimo avversario che l’ha colpito.",
+    4
+   ],
+   "895": [
+    "Il Pokémon espelle acqua ad alta pressione e falcia\nil bersaglio con un fendente tagliente quanto una lama.\nProbabile brutto colpo.",
+    4
+   ],
+   "896": [
+    "―\n―\n―",
+    0
+   ],
+   "897": [
+    "―\n―\n―",
+    0
+   ],
+   "898": [
+    "―\n―\n―",
+    0
+   ],
+   "899": [
+    "―\n―\n―",
+    0
+   ],
+   "900": [
+    "―\n―\n―",
+    0
+   ],
+   "901": [
+    "Il Pokémon attacca rilasciando tutta la sua energia,\nconfluita in una luna piena rossa come il sangue.\nQuesta mossa non può essere usata due volte di fila.",
+    4
+   ],
+   "902": [
+    "Il Pokémon attacca mescolando del tè e spruzzandolo,\nrecuperando una quantità di PS pari alla metà del danno\ninflitto. Può anche scottare il bersaglio.",
+    4
+   ],
+   "903": [
+    "Il Pokémon fa esplodere dello sciroppo viscoso\nsul bersaglio, ricoprendolo e facendogli diminuire\nla Velocità per tre turni.",
+    4
+   ],
+   "904": [
+    "Il Pokémon colpisce con una clava avvolta da liane.\nIl tipo della mossa varia in base alla maschera\nindossata. Probabile brutto colpo.",
+    4
+   ],
+   "905": [
+    "Il Pokémon accumula elettricità e aumenta l’Attacco\nSpeciale al primo turno, per poi rilasciare una potente\nscarica al turno successivo o, se piove, immediatamente.",
+    4
+   ],
+   "906": [
+    "Il Pokémon elimina il bersaglio irradiando il potere\ndei cristalli. Se Terapagos assume la Forma Astrale,\nla mossa infligge danni a tutti gli avversari.",
+    4
+   ],
+   "907": [
+    "Il Pokémon attacca rilasciando raggi di luce. Talvolta\ni laser vengono emessi da tutte le teste, contribuendo\na raddoppiare la potenza della mossa.",
+    4
+   ],
+   "908": [
+    "Il Pokémon blocca gli attacchi avversari con la pelliccia\nincandescente che scotta chi entra in contatto con lui.",
+    4
+   ],
+   "909": [
+    "Il Pokémon abbatte una scarica elettrica sul bersaglio\nprima che questi possa attaccare. La mossa fallisce\nse il bersaglio sferra una mossa che non è di attacco.",
+    4
+   ],
+   "910": [
+    "Il Pokémon fende il bersaglio con la luce immagazzinata\nnella testa, ignorando gli effetti delle mosse protettive.",
+    4
+   ],
+   "911": [
+    "Il Pokémon emette delle lame particellari in successione,\ninfliggendo danni due volte di fila. Questo attacco va\nsempre a segno.",
+    4
+   ],
+   "912": [
+    "Il Pokémon schiaccia il bersaglio usando i propri arti.\nPiù PS rimangono al bersaglio, maggiore è la potenza\ndella mossa.",
+    4
+   ],
+   "913": [
+    "Il Pokémon incita gli alleati con un inno ai draghi,\naumentando la probabilità che sferrino brutti colpi.\nParticolarmente efficace con alleati di tipo Drago.",
+    4
+   ],
+   "914": [
+    "Il Pokémon attacca sfruttando il suo canto angelico,\nconfondendo il bersaglio se le sue statistiche sono\naumentate nello stesso turno.",
+    4
+   ],
+   "915": [
+    "Il Pokémon attacca con l’impeto di chi è pronto a tutto.\nSe la mossa usata al turno precedente non è andata\na segno, la potenza raddoppia.",
+    4
+   ],
+   "916": [
+    "Il Pokémon si schianta sul bersaglio dopo essersi\nelettrificato. Se la mossa fallisce, il Pokémon subisce\ndei danni.",
+    4
+   ],
+   "917": [
+    "Il Pokémon investe il bersaglio con insopportabili onde\nsonore che gli impediscono di recuperare PS con mosse,\nabilità o strumenti che ha con sé per due turni.",
+    4
+   ],
+   "918": [
+    "Il Pokémon reagisce al movimento del bersaglio e,\ncolpendo con il palmo, lo fa tentennare. Se il bersaglio\nnon sferra un attacco ad alta priorità, la mossa fallisce.",
+    4
+   ],
+   "919": [
+    "Il Pokémon logora il bersaglio avvolgendolo\ncon le sue catene fatte di veleno e iniettandogli\ndelle tossine che possono anche iperavvelenarlo.",
+    4
+   ],
+   "920": [
+    "Chi la usa attacca il bersaglio con una luce che riduce ogni cosa al nulla.",
+    0
+   ]
+  }
+ },
+ "118": {
+  "align": true,
+  "changes": {
+   "729": [
+    "-----",
+    0
+   ],
+   "730": [
+    "-----",
+    0
+   ],
+   "731": [
+    "-----",
+    0
+   ],
+   "732": [
+    "-----",
+    0
+   ],
+   "733": [
+    "-----",
+    0
+   ],
+   "734": [
+    "-----",
+    0
+   ],
+   "735": [
+    "-----",
+    0
+   ],
+   "736": [
+    "-----",
+    0
+   ],
+   "737": [
+    "-----",
+    0
+   ],
+   "738": [
+    "-----",
+    0
+   ],
+   "739": [
+    "-----",
+    0
+   ],
+   "740": [
+    "-----",
+    0
+   ],
+   "741": [
+    "-----",
+    0
+   ],
+   "742": [
+    "Pugni Corazzati",
+    0
+   ],
+   "743": [
+    "-----",
+    0
+   ],
+   "744": [
+    "Cannone Dynamax",
+    0
+   ],
+   "745": [
+    "Tiromirato",
+    0
+   ],
+   "746": [
+    "Morsostretto",
+    0
+   ],
+   "747": [
+    "Riempiguance",
+    0
+   ],
+   "748": [
+    "Spalle al Muro",
+    8
+   ],
+   "749": [
+    "Colpocatrame",
+    0
+   ],
+   "750": [
+    "Magipolvere",
+    0
+   ],
+   "751": [
+    "Dragofrecce",
+    0
+   ],
+   "752": [
+    "Ora del Tè",
+    4
+   ],
+   "753": [
+    "Tentacolock",
+    0
+   ],
+   "754": [
+    "Beccoshock",
+    0
+   ],
+   "755": [
+    "Branchiomorso",
+    0
+   ],
+   "756": [
+    "Cambiocampo",
+    0
+   ],
+   "757": [
+    "-----",
+    0
+   ],
+   "758": [
+    "-----",
+    0
+   ],
+   "759": [
+    "-----",
+    0
+   ],
+   "760": [
+    "-----",
+    0
+   ],
+   "761": [
+    "-----",
+    0
+   ],
+   "762": [
+    "-----",
+    0
+   ],
+   "763": [
+    "-----",
+    0
+   ],
+   "764": [
+    "-----",
+    0
+   ],
+   "765": [
+    "-----",
+    0
+   ],
+   "766": [
+    "-----",
+    0
+   ],
+   "767": [
+    "-----",
+    0
+   ],
+   "768": [
+    "-----",
+    0
+   ],
+   "769": [
+    "-----",
+    0
+   ],
+   "770": [
+    "-----",
+    0
+   ],
+   "771": [
+    "-----",
+    0
+   ],
+   "772": [
+    "-----",
+    0
+   ],
+   "773": [
+    "-----",
+    0
+   ],
+   "774": [
+    "-----",
+    0
+   ],
+   "775": [
+    "Dracofonia",
+    0
+   ],
+   "776": [
+    "Schiacciacorpo",
+    8
+   ],
+   "777": [
+    "Decorazione",
+    0
+   ],
+   "778": [
+    "Tamburattacco",
+    0
+   ],
+   "779": [
+    "Tagliola",
+    0
+   ],
+   "780": [
+    "Palla Infuocata",
+    0
+   ],
+   "781": [
+    "Taglio Maestoso",
+    0
+   ],
+   "782": [
+    "Colpo Maestoso",
+    0
+   ],
+   "783": [
+    "Ruota d’Aura",
+    0
+   ],
+   "784": [
+    "Vastoimpatto",
+    0
+   ],
+   "785": [
+    "Ramostoccata",
+    0
+   ],
+   "786": [
+    "Overdrive",
+    4
+   ],
+   "787": [
+    "Acido Malico",
+    4
+   ],
+   "788": [
+    "Forza G",
+    0
+   ],
+   "789": [
+    "Frantumanima",
+    0
+   ],
+   "790": [
+    "Vapore Incantato",
+    0
+   ],
+   "791": [
+    "Goccia Vitale",
+    0
+   ],
+   "792": [
+    "Sbarramento",
+    8
+   ],
+   "793": [
+    "Supplicolpo",
+    0
+   ],
+   "794": [
+    "Sfolgorassalto",
+    8
+   ],
+   "795": [
+    "Raggio Infinito",
+    0
+   ],
+   "796": [
+    "Raggio d’Acciaio",
+    0
+   ],
+   "797": [
+    "Vastenergia",
+    0
+   ],
+   "798": [
+    "Ferrorullo",
+    0
+   ],
+   "799": [
+    "Squamacolpo",
+    8
+   ],
+   "800": [
+    "Raggiometeora",
+    0
+   ],
+   "801": [
+    "Armaguscio",
+    4
+   ],
+   "802": [
+    "Nebbioscoppio",
+    0
+   ],
+   "803": [
+    "Erboscivolata",
+    4
+   ],
+   "804": [
+    "Elettroimpennata",
+    4
+   ],
+   "805": [
+    "Campopulsar",
+    0
+   ],
+   "806": [
+    "Strisciacolpo",
+    8
+   ],
+   "807": [
+    "Fiamminvidia",
+    0
+   ],
+   "808": [
+    "Sfogarabbia",
+    8
+   ],
+   "809": [
+    "Poltergeist",
+    0
+   ],
+   "810": [
+    "Gas Corrosivo",
+    0
+   ],
+   "811": [
+    "Coaching",
+    0
+   ],
+   "812": [
+    "Virata",
+    0
+   ],
+   "813": [
+    "Triplo Axel",
+    0
+   ],
+   "814": [
+    "Doppia Ala",
+    0
+   ],
+   "815": [
+    "Sabbiardente",
+    0
+   ],
+   "816": [
+    "Giunglacura",
+    0
+   ],
+   "817": [
+    "Pugnotenebra",
+    0
+   ],
+   "818": [
+    "Idroraffica",
+    4
+   ],
+   "819": [
+    "Elettrogabbia",
+    4
+   ],
+   "820": [
+    "Dragoenergia",
+    0
+   ],
+   "821": [
+    "Sguardo Gelido",
+    8
+   ],
+   "822": [
+    "Furia Ardente",
+    0
+   ],
+   "823": [
+    "Calcio Tonante",
+    0
+   ],
+   "824": [
+    "Lancia Glaciale",
+    0
+   ],
+   "825": [
+    "Schegge Astrali",
+    8
+   ],
+   "826": [
+    "Inquietantesimo",
+    4
+   ],
+   "827": [
+    "Artigli Fatali",
+    4
+   ],
+   "828": [
+    "Barrierassalto",
+    0
+   ],
+   "829": [
+    "Scambioforza",
+    8
+   ],
+   "830": [
+    "Rocciascure",
+    0
+   ],
+   "831": [
+    "Tempesta Zefirea",
+    0
+   ],
+   "832": [
+    "Forza Mistica",
+    0
+   ],
+   "833": [
+    "Ira Furente",
+    4
+   ],
+   "834": [
+    "Ondaschianto",
+    4
+   ],
+   "835": [
+    "Clorofillaser",
+    0
+   ],
+   "836": [
+    "Soffio d’Iceberg",
+    0
+   ],
+   "837": [
+    "Danzavittoria",
+    0
+   ],
+   "838": [
+    "Scontro Frontale",
+    8
+   ],
+   "839": [
+    "Mille Fielespine",
+    0
+   ],
+   "840": [
+    "Ali d’Aura",
+    4
+   ],
+   "841": [
+    "Livore",
+    0
+   ],
+   "842": [
+    "Barricata",
+    0
+   ],
+   "843": [
+    "Triplodardo",
+    0
+   ],
+   "844": [
+    "Corteo Spettrale",
+    0
+   ],
+   "845": [
+    "Lama Milleflutti",
+    0
+   ],
+   "846": [
+    "Tempesta Boreale",
+    0
+   ],
+   "847": [
+    "Tempesta Tonante",
+    0
+   ],
+   "848": [
+    "Tempesta Ardente",
+    0
+   ],
+   "849": [
+    "Invocaluna",
+    4
+   ],
+   "850": [
+    "Baldimpulso",
+    0
+   ],
+   "851": [
+    "Terascoppio",
+    0
+   ],
+   "852": [
+    "Telatrappola",
+    0
+   ],
+   "853": [
+    "Calcio ad Ascia",
+    0
+   ],
+   "854": [
+    "Omaggio ai KO",
+    4
+   ],
+   "855": [
+    "Fotocollisione",
+    0
+   ],
+   "856": [
+    "Alta Cucina",
+    4
+   ],
+   "857": [
+    "Pugnojet",
+    0
+   ],
+   "858": [
+    "Essenza Piccante",
+    4
+   ],
+   "859": [
+    "Slittaruote",
+    8
+   ],
+   "860": [
+    "Infestazione",
+    4
+   ],
+   "861": [
+    "Vortighiaccio",
+    0
+   ],
+   "862": [
+    "Spadoncarica",
+    8
+   ],
+   "863": [
+    "Preghiera Vitale",
+    0
+   ],
+   "864": [
+    "Sotto Sale",
+    0
+   ],
+   "865": [
+    "Triplo Tuffo",
+    0
+   ],
+   "866": [
+    "Glitturbine",
+    0
+   ],
+   "867": [
+    "Ricalco",
+    0
+   ],
+   "868": [
+    "Alleggerimento",
+    4
+   ],
+   "869": [
+    "Genufendente",
+    0
+   ],
+   "870": [
+    "Prestigiafiore",
+    0
+   ],
+   "871": [
+    "Canzone Ardente",
+    0
+   ],
+   "872": [
+    "Idroballetto",
+    4
+   ],
+   "873": [
+    "Scatenatoro",
+    8
+   ],
+   "874": [
+    "Corsa all’Oro",
+    0
+   ],
+   "875": [
+    "Psicolama",
+    8
+   ],
+   "876": [
+    "Idrovapore",
+    4
+   ],
+   "877": [
+    "Catastrofe",
+    0
+   ],
+   "878": [
+    "Turboschianto",
+    0
+   ],
+   "879": [
+    "Fulmiscatto",
+    0
+   ],
+   "880": [
+    "Tagliacoda",
+    0
+   ],
+   "881": [
+    "Freddura",
+    0
+   ],
+   "882": [
+    "Pulizie",
+    0
+   ],
+   "883": [
+    "Vista Innevata",
+    0
+   ],
+   "884": [
+    "Balzo",
+    0
+   ],
+   "885": [
+    "Apripista",
+    4
+   ],
+   "886": [
+    "Doccia Fredda",
+    0
+   ],
+   "887": [
+    "Ipertrapano",
+    4
+   ],
+   "888": [
+    "Doppioraggio",
+    0
+   ],
+   "889": [
+    "Pugno Furibondo",
+    0
+   ],
+   "890": [
+    "Corazza Cannone",
+    0
+   ],
+   "891": [
+    "Lama del Rimorso",
+    0
+   ],
+   "892": [
+    "Doppiolampo",
+    0
+   ],
+   "893": [
+    "Granmartello",
+    0
+   ],
+   "894": [
+    "Ritorsione",
+    0
+   ],
+   "895": [
+    "Idrotaglio",
+    4
+   ],
+   "896": [
+    "Turboustione",
+    0
+   ],
+   "897": [
+    "Turbotenebra",
+    0
+   ],
+   "898": [
+    "Turbotossina",
+    0
+   ],
+   "899": [
+    "Turborissa",
+    0
+   ],
+   "900": [
+    "Turboincanto",
+    0
+   ],
+   "901": [
+    "Luna Rossa",
+    0
+   ],
+   "902": [
+    "Spruzzatè",
+    8
+   ],
+   "903": [
+    "Bomba Sciroppata",
+    0
+   ],
+   "904": [
+    "Clava di Liane",
+    0
+   ],
+   "905": [
+    "Elettroraggio",
+    4
+   ],
+   "906": [
+    "Teracluster",
+    0
+   ],
+   "907": [
+    "Irregolaser",
+    4
+   ],
+   "908": [
+    "Egida Ignea",
+    4
+   ],
+   "909": [
+    "Saetta",
+    0
+   ],
+   "910": [
+    "Taglio Poderoso",
+    0
+   ],
+   "911": [
+    "Tachiontaglio",
+    0
+   ],
+   "912": [
+    "Pressa d’Acciaio",
+    0
+   ],
+   "913": [
+    "Grido del Drago",
+    0
+   ],
+   "914": [
+    "Ammaliavoce",
+    4
+   ],
+   "915": [
+    "Rabbia Bruciante",
+    0
+   ],
+   "916": [
+    "Elettrotuffo",
+    4
+   ],
+   "917": [
+    "Psicorumore",
+    8
+   ],
+   "918": [
+    "Colpo di Mano",
+    0
+   ],
+   "919": [
+    "Intossicatena",
+    4
+   ],
+   "920": [
+    "Tabula Laser",
+    0
+   ]
+  }
+ }
+}

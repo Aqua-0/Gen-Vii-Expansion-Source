@@ -1,0 +1,121 @@
+{
+  "code": [
+    {
+      "path": "executable/abilities/storage"
+    },
+    {
+      "path": "executable/abilities/comparisons"
+    },
+    {
+      "path": "executable/audio/cry_lookup"
+    },
+    {
+      "path": "executable/icons/form_lookup"
+    },
+    {
+      "path": "executable/icons/item_lookup"
+    },
+    {
+      "path": "executable/evolution/item_effects"
+    },
+    {
+      "path": "executable/forms/held_items"
+    },
+    {
+      "path": "executable/forms/mega_lookup"
+    },
+    {
+      "path": "executable/models/missing_motion_key"
+    },
+    {
+      "path": "link/executable_sites"
+    },
+    {
+      "path": "executable/models/thin_outlines",
+      "when": "thin"
+    }
+  ],
+  "battle": [
+    {
+      "path": "link/battle_events"
+    },
+    {
+      "path": "battle/animations/sequences"
+    },
+    {
+      "path": "link/choice_and_switch_in"
+    },
+    {
+      "path": "link/nihil_and_court"
+    },
+    {
+      "path": "link/turn_resolution"
+    },
+    {
+      "path": "battle/animations/scorching_sands_and_flip_turn"
+    },
+    {
+      "path": "battle/animations/triple_axel_and_glacial_lance"
+    },
+    {
+      "path": "battle/animations/astral_barrage"
+    },
+    {
+      "path": "battle/moves/ceaseless_edge/messages"
+    },
+    {
+      "path": "battle/moves/court_change/filter"
+    },
+    {
+      "path": "battle/forms/eternamax_eternabeam"
+    },
+    {
+      "path": "battle/presentation/entry_hazards/handler"
+    },
+    {
+      "path": "battle/animations/clangorous_soul"
+    },
+    {
+      "path": "battle/moves/matcha_gotcha/burn"
+    },
+    {
+      "path": "battle/animations/nihil_light"
+    },
+    {
+      "path": "battle/moves/no_retreat/guard"
+    },
+    {
+      "path": "battle/moves/salt_cure/damage"
+    },
+    {
+      "path": "battle/moves/salt_cure/and_population_bomb"
+    },
+    {
+      "path": "battle/moves/salt_cure/turn_check"
+    },
+    {
+      "path": "battle/presentation/salt_cure"
+    },
+    {
+      "path": "battle/animations/salt_cure_and_matcha_gotcha"
+    },
+    {
+      "path": "battle/animations/temper_flare"
+    },
+    {
+      "path": "battle/animations/tera_starstorm"
+    },
+    {
+      "path": "battle/abilities/special_order/handler"
+    },
+    {
+      "path": "link/battle_effects"
+    },
+    {
+      "path": "battle/presentation/model_heap"
+    },
+    {
+      "path": "link/battle_routes"
+    }
+  ]
+}

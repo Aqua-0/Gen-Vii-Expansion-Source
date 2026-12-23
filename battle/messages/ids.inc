@@ -1,0 +1,16 @@
+.equ msg_KazeUkeHatsuden,2067
+.equ msg_MightyChange,2071
+.equ msg_ShireiTou,2075
+.equ msg_WazawaiNoUtsuwa,2079
+.equ msg_WazawaiNoTsurugi,2083
+.equ msg_WazawaiNoOfuda,2087
+.equ msg_WazawaiNoTama,2091
+.equ msg_SouDaisho,2095
+.equ msg_HihiironoKodo,2099
+.equ msg_HihiironoKodo2,2103
+.equ msg_HydroEngine,2107
+.equ msg_HydroEngine2,2111
+.equ msg_MotenashiNoKokoro,2115
+.equ msg_MitsuMamire,2119
+.equ msg_kanronamitu,2123
+.equ msg_terasushell,2127

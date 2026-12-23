@@ -1,0 +1,33 @@
+bit,mask,examples
+0,1,Pound / Karate Chop / Double Slap / Comet Punch / Mega Punch / Fire Punch / Ice Punch / Thunder Punch
+1,2,Razor Wind / Fly / Solar Beam / Dig / Skull Bash / Sky Attack / Dive / Bounce
+2,4,Hyper Beam / Blast Burn / Hydro Cannon / Frenzy Plant / Giga Impact / Rock Wrecker / Roar of Time / Prismatic Laser
+3,8,Pound / Karate Chop / Double Slap / Comet Punch / Mega Punch / Pay Day / Fire Punch / Ice Punch
+4,16,Whirlwind / Sand Attack / Tail Whip / Leer / Growl / Roar / Sing / Supersonic
+5,32,Swords Dance / Mist / Growth / Meditate / Agility / Double Team / Recover / Harden
+6,64,Pound / Karate Chop / Double Slap / Comet Punch / Mega Punch / Pay Day / Fire Punch / Ice Punch
+7,128,Comet Punch / Mega Punch / Fire Punch / Ice Punch / Thunder Punch / Dizzy Punch / Mach Punch / Dynamic Punch
+8,256,Growl / Roar / Sing / Supersonic / Screech / Snore / Perish Song / Heal Bell
+9,512,Fly / Jump Kick / High Jump Kick / Splash / Bounce / Magnet Rise / Telekinesis / Sky Drop
+10,1024,Flame Wheel / Sacred Fire / Flare Blitz / Scald / Fusion Flare / Steam Eruption / Burn Up / Pyro Ball
+11,2048,Gust / Wing Attack / Fly / Peck / Drill Peck / Sky Attack / Aeroblast / Perish Song
+12,4096,Absorb / Mega Drain / Recover / Soft-Boiled / Dream Eater / Leech Life / Rest / Giga Drain
+13,8192,Whirlwind / Growl / Roar / Sing / Supersonic / Disable / Mimic / Screech
+14,16384,Slam / Stomp / Body Slam / Surf / Seismic Toss / Earthquake / Fissure / Dig
+15,32768,Whirlwind / Roar / Mimic / Screech / Transform / Sketch / Scary Face / Charm
+16,65536,Swords Dance / Petal Dance / Feather Dance / Teeter Dance / Dragon Dance / Lunar Dance / Quiver Dance / Fiery Dance
+17,131072,
+18,262144,
+19,524288,
+20,1048576,
+21,2097152,
+22,4194304,
+23,8388608,
+24,16777216,
+25,33554432,
+26,67108864,Gust / Whirlwind / Blizzard / Aeroblast / Icy Wind / Sandstorm / Twister / Heat Wave
+27,134217728,
+28,268435456,
+29,536870912,
+30,1073741824,
+31,2147483648,

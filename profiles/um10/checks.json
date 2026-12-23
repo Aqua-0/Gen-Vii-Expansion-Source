@@ -1,0 +1,159 @@
+{
+  "ExeFS/code.bin": {
+    "um10": "0aa12056d403a7d747d9c299e1dfbd3c0d5e4ce147675bc8300a8d61e999919b",
+    "home_sha": "d80b8c8f74650e5304b413ccf3df3bbd22ef1b37d54d974071564c34816ea414",
+    "original": "73b7c2fb36f2a4d9254c9fad70e2c59da9d0118e02cd0834de409f6212c9e74a"
+  },
+  "RomFS/Battle.cro": {
+    "um10": "334ab92012b8dd9179ba27e0faeeb6d1fd21113e13812ec065e68309dae8396c",
+    "home_sha": "9815eedebbd788dd125b330a6fdc35b665a4fca577e741fc64f83d5583a46745"
+  },
+  "RomFS/Bag.cro": {
+    "um10": "bd97393e3440a04ca6f61c98771c11e595c4ee649f9c4985e793a81e7721155c",
+    "home_sha": "cc04561772739cac85a728a5fa2aac49925144bdf039f8da836d94a98b02a8ea"
+  },
+  "RomFS/Box.cro": {
+    "um10": "0526141c1d53123c36c1d1cdc11f0c72221194416331bc8272c1d9981dd29b9f",
+    "home_sha": "d75c2e1c2dc78f5a278b8e279d5674035bbf98f775f328745dbc450442ea3058"
+  },
+  "RomFS/Finder.cro": {
+    "um10": "003a875f5a513c9f104904c126492576ba3efb7d6d844f1a673591a41d8fc986",
+    "home_sha": "d300efdf0581858d14b2521665957b772212650c56e106232113c9c9430bdc16"
+  },
+  "RomFS/FinderStudioCapture.cro": {
+    "um10": "d780b36094e5a68976994a51770283199c62f0d19bc3b5eedbc3da2b3ce6af1d",
+    "home_sha": "48d8a2d14ffc294c84847f11cf7642326afe8598aa09a5f93444d56237a92d1a"
+  },
+  "RomFS/FinderStudioDecoration.cro": {
+    "um10": "a62121c6f8e93ac26f6d7e36b5454ab0c047f2affb229d11bfa3a8a1dc227593",
+    "home_sha": "846030ab8fa65c71dc0584c1cbe971e884b695b45e157bb8e3fd58591271308b"
+  },
+  "RomFS/FinderStudioViewer.cro": {
+    "um10": "de954e347516029f67a691ca6222fc021f43c839c6586b36a66e200096ea4562",
+    "home_sha": "8b9b215a55d3eed3b767b332fce0faadcd294056111948b7c1fcbe1456e10158"
+  },
+  "RomFS/MyAlbum.cro": {
+    "um10": "dae85820f4999690371e789a542e5bbb125669812e2ee5e46a9488008254d0f4",
+    "home_sha": "d00d1768705afb7340991d896416db61e08883159af2009bb1b00f640fb79969"
+  },
+  "RomFS/Status.cro": {
+    "um10": "51922c6225cf79070455c555e88f2fa950ac3d378381ccb594c6916803c12d53",
+    "home_sha": "c149f4fe615653d04806dd88db571556590ab64850d290f25744c2b3b0831a99"
+  },
+  "RomFS/a/0/1/1": {
+    "um10": "f5f2cdc538087ae07f61da5ea32229e6e4b17aaf4828b07ed8eaf16fdd37f1da",
+    "home_sha": "56e5384fbef67dbe090e280c0dce768eabdcfffbd29247e91429c0a99a8ee4a2"
+  },
+  "RomFS/a/0/1/2": {
+    "um10": "3929f95fe0efc7c5a92694b4931cf4bcc4364e526c6a3882e25e217843a41cdb",
+    "home_sha": "6a2c39a06aacc2fafbfb26f1d5ba7a50e58698afdf3c57276e061b4b1a99e555"
+  },
+  "RomFS/a/0/1/3": {
+    "um10": "77bb831620496b6753c4c92bbd510edaea029528a77b51c744c67190235f17cc",
+    "home_sha": "e7bd1401081085762f3e26aa58d84334d3caa608dd124ea5db462206f5b915a5"
+  },
+  "RomFS/a/0/1/4": {
+    "um10": "e091a5c41d4e626ea3cd7c9a8d1c437190f21418ea693ba0c5d76640b4496b4c",
+    "home_sha": "e0fd7500adca23375ed18bd698b88027404ac2096c0f4ac37cd0de8d9e808696"
+  },
+  "RomFS/a/0/1/5": {
+    "um10": "df87e20ec62105786b968e417ddfc3cd630ee64251b0543f11dc05ea25b8b58d",
+    "home_sha": "209986550c1964c02ac21d1bbf7f3f398c27aa1ed057388584a926c3448cb778"
+  },
+  "RomFS/a/0/1/7": {
+    "um10": "463069f2eb69ef77d613c67be6eb7585b0533e5cb32b73dd406fec92960181b6",
+    "home_sha": "fa52d210ed93b6e64247f585753e3d8cefb245f740cfb22b7fd99b51f0f4fd73"
+  },
+  "RomFS/a/0/1/8": {
+    "um10": "54435c840f8147d57d5658ad8eddf5a972f78eb03ac2bb27753e3635757d31fe",
+    "home_sha": "aa6f99b2560a0e0945a7f5cd490102abb01366d0b1a5a534c66a3675c4270236"
+  },
+  "RomFS/a/0/1/9": {
+    "um10": "225dd1dca45eee88901803b5dc6013b0ba4b1627790c8e62324cf0d78512d4ca",
+    "home_sha": "7f9f8abb61a91d5a29f32df8dea5e0042bec49c972f04be355d3eb8b13e6fc80"
+  },
+  "RomFS/a/0/2/0": {
+    "um10": "6eb1eb465355f66652241bddd1fd8aa2bd1bc10b5764aeb1174032f1fd2a690e",
+    "home_sha": "b17d38a1f4e1731f09b5370c4318ad854251eab928201a6a40b3dc85d415070b"
+  },
+  "RomFS/a/0/3/0": {
+    "um10": "a0336c53d28bf81f38429fcd058c2fe5d1f7506e1ca81253b0670fa040f79d23",
+    "home_sha": "ccaaeec56cba0fde59b6c8447b5f45187470625e84b35a156ffc4e89adcd2c60"
+  },
+  "RomFS/a/0/3/1": {
+    "um10": "afe955b2c3b2fd9dc1023862826521426e761e8d8993864d0aba96a097e03c40",
+    "home_sha": "15110aba95a7a79a66b917d634f6f9f3dba3935143508c62b7fa3f2fa138dd78"
+  },
+  "RomFS/a/0/3/2": {
+    "um10": "24a27dcf364fae2b910ef3120c51474bfd567ba9c55150f4ef549a6424938bea",
+    "home_sha": "50a69244b3afd0811fd0a113a23d02b9dcc0da52bf6b800a46381e6ff929f82c"
+  },
+  "RomFS/a/0/3/3": {
+    "um10": "7d62ca29bc10d406080419241c9f7f32c1aaf92be71fcf0068f42c82201de769",
+    "home_sha": "a129c15b7444ce47a14e5d0c7b6152b13036d9417cc1a2cc7459ec342859f747"
+  },
+  "RomFS/a/0/3/4": {
+    "um10": "8daaedbbb586d0d93990890167042322e7b06ad5eb48b51756a74b3db04f93d8",
+    "home_sha": "e691d865dd8558ed38f5bceee5dc74849ed914c5fc86128117141c5b0b0654d5"
+  },
+  "RomFS/a/0/3/5": {
+    "um10": "a93840c7e923a8eccdc39a1d4679c8a5d43f5e196c7904c835e85507d67dc7d2",
+    "home_sha": "51089a2d0594ebd3b2c6582cc14ee0a60bd59e7cd012e4d295f63c130f5d2d01"
+  },
+  "RomFS/a/0/3/6": {
+    "um10": "5570b9c1c833dbed8a0f363596f5af913215148ba23e130503a20c252b9a2bb3",
+    "home_sha": "2118c6cb9332f1e9e4c10f6c369c186f9945241e4614fc5070da0068a726e0d9"
+  },
+  "RomFS/a/0/3/7": {
+    "um10": "f31818ae86165bef14d1f57d377997045b98dcdb6a0f4efba95c3716ebb6028b",
+    "home_sha": "055b7fafbb137c04916b4a6db9c8cc63651674722bd06759978b89485c512b9d"
+  },
+  "RomFS/a/0/6/1": {
+    "um10": "f198b27133255fb00d2398cfb71eeccb0bdcbd0635f5dd825b0285cc2a5a07f3",
+    "home_sha": "145cf18f8df7221f062c9ef6f582c5ab2ded31e37f17cb83cda54b1122861972"
+  },
+  "RomFS/a/0/6/2": {
+    "um10": "7277605601746f979f7784b54a1f4e0292edffab4bff5d7c01b849459e69b2f3",
+    "home_sha": "03de7db675ebbae011f1768ed1e1b67f868cd0d87fbdb2686f57c54ce539d32b"
+  },
+  "RomFS/a/0/7/3": {
+    "um10": "840d3abc362a22b77cad28119b78f5ce92bf7b18c6db59d50a3ee103f6ad39e5",
+    "home_sha": "173e817b152f38236089c66cc3c2b570b0b37a1681dd9c92c86628dd2aba5f9f"
+  },
+  "RomFS/a/0/8/8": {
+    "um10": "1b9f2fa8374d1d98fcc432a973bdea9302c7b5b533dae160bbd1a256df8541fb",
+    "home_sha": "aa6153bd075b8afd330e061ec703e25577da54cf21eb71fe64bfb31f6296b765"
+  },
+  "RomFS/a/1/0/3": {
+    "um10": "b8b9cd4354ec9fa826a97a73491a1afd1c348986c656fbcd2a016c2e91895cba",
+    "home_sha": "53c2aa022bfddb4acb296ba42fa8b0d03ff962a5551c2aa55fca02e313685986"
+  },
+  "RomFS/a/1/4/0": {
+    "um10": "0f5075ce6af9f32570d85e1ab2fa6538bfe79bbdf99fd4de9f163fb04333f136",
+    "home_sha": "728da520716216475f2b7d1f357caf580e22018d070371cad1a3f57e325edea1"
+  },
+  "RomFS/a/2/4/4": {
+    "um10": "830232ef1bbc5ea9201b026567ddea21e0861c6ae8ebe46b0624084e741eea15",
+    "home_sha": "64af814e404272c2ecef14f3c45e49847bb786d3e42b364964ab69ad8184fe20"
+  },
+  "RomFS/a/2/5/7": {
+    "um10": "b0577cc53159e17a10dee2b06e624091d524789dee937272eac14cb66b09ceb7",
+    "home_sha": "756f43d8e3ea02c0fbbf1f797eab220d1c1a9c07442931944bdfd429198b1e38"
+  },
+  "RomFS/a/2/7/7": {
+    "um10": "ffe50581f9accecb85b5580b8bbd22e6ec1ae1f6cea2f930dbd9dfb07d2b7541",
+    "home_sha": "af39a50a2caa307d2f8d50d246dccc3dd2a8a5b798f7e216f2df61219340e754"
+  },
+  "RomFS/a/2/7/8": {
+    "um10": "b636798b59e0c098ec478851bd63e667208ee3e1f6dab85482580677db281927",
+    "home_sha": "141404165cc42729a748a2f1293fe8db6028b136443b2e02b596a0d75bc8eba9"
+  },
+  "RomFS/a/3/2/6": {
+    "um10": "f2964b25ebadd677380d9c1046246977b16845db5516db3df53e62a3a90d7c14",
+    "home_sha": "0836d205050859a20120232a6fe8a5286ea20f8a05acb60d8f08b4566c027dcf"
+  },
+  "RomFS/a/3/3/0": {
+    "um10": "73b48272cc8b3efb5f3640f704d3f0eb58529f55c379300ce697472faf6101fe",
+    "home_sha": "168e2509c8cf877a67fe17f1ea665caf1e29455494c743ec8ee1eec8f3f259e8"
+  }
+}

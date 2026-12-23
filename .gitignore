@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+out/
+*.garc
+*.cia
+*.3ds
+Thumbs.db
+.DS_Store
+
+# Keep game files and generated overlays private
+/game/
+/update/
+/romfs/
+/RomFS/
+/exefs/
+/ExeFS/
+/luma/
+*.3dsx
+*.cci
+*.cro
+*.bin
+*.zip
+*.log

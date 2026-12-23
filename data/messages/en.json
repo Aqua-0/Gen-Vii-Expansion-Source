@@ -1,0 +1,8427 @@
+{
+ "13": {
+  "align": true,
+  "changes": {
+   "2916": [
+    "",
+    0
+   ],
+   "2917": [
+    "",
+    0
+   ],
+   "2918": [
+    "",
+    0
+   ],
+   "2919": [
+    "",
+    0
+   ],
+   "2920": [
+    "",
+    0
+   ],
+   "2921": [
+    "",
+    0
+   ],
+   "2922": [
+    "",
+    0
+   ],
+   "2923": [
+    "",
+    0
+   ],
+   "2924": [
+    "",
+    0
+   ],
+   "2925": [
+    "",
+    0
+   ],
+   "2926": [
+    "",
+    0
+   ],
+   "2927": [
+    "",
+    0
+   ],
+   "2928": [
+    "",
+    0
+   ],
+   "2929": [
+    "",
+    0
+   ],
+   "2930": [
+    "",
+    0
+   ],
+   "2931": [
+    "",
+    0
+   ],
+   "2932": [
+    "",
+    0
+   ],
+   "2933": [
+    "",
+    0
+   ],
+   "2934": [
+    "",
+    0
+   ],
+   "2935": [
+    "",
+    0
+   ],
+   "2936": [
+    "",
+    0
+   ],
+   "2937": [
+    "",
+    0
+   ],
+   "2938": [
+    "",
+    0
+   ],
+   "2939": [
+    "",
+    0
+   ],
+   "2940": [
+    "",
+    0
+   ],
+   "2941": [
+    "",
+    0
+   ],
+   "2942": [
+    "",
+    0
+   ],
+   "2943": [
+    "",
+    0
+   ],
+   "2944": [
+    "",
+    0
+   ],
+   "2945": [
+    "",
+    0
+   ],
+   "2946": [
+    "",
+    0
+   ],
+   "2947": [
+    "",
+    0
+   ],
+   "2948": [
+    "",
+    0
+   ],
+   "2949": [
+    "",
+    0
+   ],
+   "2950": [
+    "",
+    0
+   ],
+   "2951": [
+    "",
+    0
+   ],
+   "2952": [
+    "",
+    0
+   ],
+   "2953": [
+    "",
+    0
+   ],
+   "2954": [
+    "",
+    0
+   ],
+   "2955": [
+    "",
+    0
+   ],
+   "2956": [
+    "",
+    0
+   ],
+   "2957": [
+    "",
+    0
+   ],
+   "2958": [
+    "",
+    0
+   ],
+   "2959": [
+    "",
+    0
+   ],
+   "2960": [
+    "",
+    0
+   ],
+   "2961": [
+    "",
+    0
+   ],
+   "2962": [
+    "",
+    0
+   ],
+   "2963": [
+    "",
+    0
+   ],
+   "2964": [
+    "",
+    0
+   ],
+   "2965": [
+    "",
+    0
+   ],
+   "2966": [
+    "",
+    0
+   ],
+   "2967": [
+    "",
+    0
+   ],
+   "2968": [
+    "\u0010\u0002ā\u0000 used Double Iron Bash!",
+    0
+   ],
+   "2969": [
+    "The wild \u0010\u0002ā\u0000 used Double Iron Bash!",
+    0
+   ],
+   "2970": [
+    "The opposing \u0010\u0002ā\u0000 used Double Iron Bash!",
+    0
+   ],
+   "2971": [
+    "Totem \u0010\u0002ā\u0000 used Double Iron Bash!",
+    0
+   ],
+   "2972": [
+    "",
+    0
+   ],
+   "2973": [
+    "",
+    0
+   ],
+   "2974": [
+    "",
+    0
+   ],
+   "2975": [
+    "",
+    0
+   ],
+   "2976": [
+    "\u0010\u0002ā\u0000 used Dynamax Cannon!",
+    0
+   ],
+   "2977": [
+    "The wild \u0010\u0002ā\u0000 used Dynamax Cannon!",
+    0
+   ],
+   "2978": [
+    "The opposing \u0010\u0002ā\u0000 used Dynamax Cannon!",
+    0
+   ],
+   "2979": [
+    "Totem \u0010\u0002ā\u0000 used Dynamax Cannon!",
+    0
+   ],
+   "2980": [
+    "\u0010\u0002ā\u0000 used Snipe Shot!",
+    0
+   ],
+   "2981": [
+    "The wild \u0010\u0002ā\u0000 used Snipe Shot!",
+    0
+   ],
+   "2982": [
+    "The opposing \u0010\u0002ā\u0000 used Snipe Shot!",
+    0
+   ],
+   "2983": [
+    "Totem \u0010\u0002ā\u0000 used Snipe Shot!",
+    0
+   ],
+   "2984": [
+    "\u0010\u0002ā\u0000 used Jaw Lock!",
+    0
+   ],
+   "2985": [
+    "The wild \u0010\u0002ā\u0000 used Jaw Lock!",
+    0
+   ],
+   "2986": [
+    "The opposing \u0010\u0002ā\u0000 used Jaw Lock!",
+    0
+   ],
+   "2987": [
+    "Totem \u0010\u0002ā\u0000 used Jaw Lock!",
+    0
+   ],
+   "2988": [
+    "\u0010\u0002ā\u0000 used Stuff Cheeks!",
+    0
+   ],
+   "2989": [
+    "The wild \u0010\u0002ā\u0000 used Stuff Cheeks!",
+    0
+   ],
+   "2990": [
+    "The opposing \u0010\u0002ā\u0000 used Stuff Cheeks!",
+    0
+   ],
+   "2991": [
+    "Totem \u0010\u0002ā\u0000 used Stuff Cheeks!",
+    0
+   ],
+   "2992": [
+    "\u0010\u0002ā\u0000 used No Retreat!",
+    0
+   ],
+   "2993": [
+    "The wild \u0010\u0002ā\u0000 used No Retreat!",
+    0
+   ],
+   "2994": [
+    "The opposing \u0010\u0002ā\u0000 used No Retreat!",
+    0
+   ],
+   "2995": [
+    "Totem \u0010\u0002ā\u0000 used No Retreat!",
+    0
+   ],
+   "2996": [
+    "\u0010\u0002ā\u0000 used Tar Shot!",
+    0
+   ],
+   "2997": [
+    "The wild \u0010\u0002ā\u0000 used Tar Shot!",
+    0
+   ],
+   "2998": [
+    "The opposing \u0010\u0002ā\u0000 used Tar Shot!",
+    0
+   ],
+   "2999": [
+    "Totem \u0010\u0002ā\u0000 used Tar Shot!",
+    0
+   ],
+   "3000": [
+    "\u0010\u0002ā\u0000 used Magic Powder!",
+    0
+   ],
+   "3001": [
+    "The wild \u0010\u0002ā\u0000 used Magic Powder!",
+    0
+   ],
+   "3002": [
+    "The opposing \u0010\u0002ā\u0000 used Magic Powder!",
+    0
+   ],
+   "3003": [
+    "Totem \u0010\u0002ā\u0000 used Magic Powder!",
+    0
+   ],
+   "3004": [
+    "\u0010\u0002ā\u0000 used Dragon Darts!",
+    0
+   ],
+   "3005": [
+    "The wild \u0010\u0002ā\u0000 used Dragon Darts!",
+    0
+   ],
+   "3006": [
+    "The opposing \u0010\u0002ā\u0000 used Dragon Darts!",
+    0
+   ],
+   "3007": [
+    "Totem \u0010\u0002ā\u0000 used Dragon Darts!",
+    0
+   ],
+   "3008": [
+    "\u0010\u0002ā\u0000 used Teatime!",
+    0
+   ],
+   "3009": [
+    "The wild \u0010\u0002ā\u0000 used Teatime!",
+    0
+   ],
+   "3010": [
+    "The opposing \u0010\u0002ā\u0000 used Teatime!",
+    0
+   ],
+   "3011": [
+    "Totem \u0010\u0002ā\u0000 used Teatime!",
+    0
+   ],
+   "3012": [
+    "\u0010\u0002ā\u0000 used Octolock!",
+    0
+   ],
+   "3013": [
+    "The wild \u0010\u0002ā\u0000 used Octolock!",
+    0
+   ],
+   "3014": [
+    "The opposing \u0010\u0002ā\u0000 used Octolock!",
+    0
+   ],
+   "3015": [
+    "Totem \u0010\u0002ā\u0000 used Octolock!",
+    0
+   ],
+   "3016": [
+    "\u0010\u0002ā\u0000 used Bolt Beak!",
+    0
+   ],
+   "3017": [
+    "The wild \u0010\u0002ā\u0000 used Bolt Beak!",
+    0
+   ],
+   "3018": [
+    "The opposing \u0010\u0002ā\u0000 used Bolt Beak!",
+    0
+   ],
+   "3019": [
+    "Totem \u0010\u0002ā\u0000 used Bolt Beak!",
+    0
+   ],
+   "3020": [
+    "\u0010\u0002ā\u0000 used Fishious Rend!",
+    0
+   ],
+   "3021": [
+    "The wild \u0010\u0002ā\u0000 used Fishious Rend!",
+    0
+   ],
+   "3022": [
+    "The opposing \u0010\u0002ā\u0000 used Fishious Rend!",
+    0
+   ],
+   "3023": [
+    "Totem \u0010\u0002ā\u0000 used Fishious Rend!",
+    0
+   ],
+   "3024": [
+    "\u0010\u0002ā\u0000 used Court Change!",
+    0
+   ],
+   "3025": [
+    "The wild \u0010\u0002ā\u0000 used Court Change!",
+    0
+   ],
+   "3026": [
+    "The opposing \u0010\u0002ā\u0000 used Court Change!",
+    0
+   ],
+   "3027": [
+    "Totem \u0010\u0002ā\u0000 used Court Change!",
+    0
+   ],
+   "3028": [
+    "",
+    0
+   ],
+   "3029": [
+    "",
+    0
+   ],
+   "3030": [
+    "",
+    0
+   ],
+   "3031": [
+    "",
+    0
+   ],
+   "3032": [
+    "",
+    0
+   ],
+   "3033": [
+    "",
+    0
+   ],
+   "3034": [
+    "",
+    0
+   ],
+   "3035": [
+    "",
+    0
+   ],
+   "3036": [
+    "",
+    0
+   ],
+   "3037": [
+    "",
+    0
+   ],
+   "3038": [
+    "",
+    0
+   ],
+   "3039": [
+    "",
+    0
+   ],
+   "3040": [
+    "",
+    0
+   ],
+   "3041": [
+    "",
+    0
+   ],
+   "3042": [
+    "",
+    0
+   ],
+   "3043": [
+    "",
+    0
+   ],
+   "3044": [
+    "",
+    0
+   ],
+   "3045": [
+    "",
+    0
+   ],
+   "3046": [
+    "",
+    0
+   ],
+   "3047": [
+    "",
+    0
+   ],
+   "3048": [
+    "",
+    0
+   ],
+   "3049": [
+    "",
+    0
+   ],
+   "3050": [
+    "",
+    0
+   ],
+   "3051": [
+    "",
+    0
+   ],
+   "3052": [
+    "",
+    0
+   ],
+   "3053": [
+    "",
+    0
+   ],
+   "3054": [
+    "",
+    0
+   ],
+   "3055": [
+    "",
+    0
+   ],
+   "3056": [
+    "",
+    0
+   ],
+   "3057": [
+    "",
+    0
+   ],
+   "3058": [
+    "",
+    0
+   ],
+   "3059": [
+    "",
+    0
+   ],
+   "3060": [
+    "",
+    0
+   ],
+   "3061": [
+    "",
+    0
+   ],
+   "3062": [
+    "",
+    0
+   ],
+   "3063": [
+    "",
+    0
+   ],
+   "3064": [
+    "",
+    0
+   ],
+   "3065": [
+    "",
+    0
+   ],
+   "3066": [
+    "",
+    0
+   ],
+   "3067": [
+    "",
+    0
+   ],
+   "3068": [
+    "",
+    0
+   ],
+   "3069": [
+    "",
+    0
+   ],
+   "3070": [
+    "",
+    0
+   ],
+   "3071": [
+    "",
+    0
+   ],
+   "3072": [
+    "",
+    0
+   ],
+   "3073": [
+    "",
+    0
+   ],
+   "3074": [
+    "",
+    0
+   ],
+   "3075": [
+    "",
+    0
+   ],
+   "3076": [
+    "",
+    0
+   ],
+   "3077": [
+    "",
+    0
+   ],
+   "3078": [
+    "",
+    0
+   ],
+   "3079": [
+    "",
+    0
+   ],
+   "3080": [
+    "",
+    0
+   ],
+   "3081": [
+    "",
+    0
+   ],
+   "3082": [
+    "",
+    0
+   ],
+   "3083": [
+    "",
+    0
+   ],
+   "3084": [
+    "",
+    0
+   ],
+   "3085": [
+    "",
+    0
+   ],
+   "3086": [
+    "",
+    0
+   ],
+   "3087": [
+    "",
+    0
+   ],
+   "3088": [
+    "",
+    0
+   ],
+   "3089": [
+    "",
+    0
+   ],
+   "3090": [
+    "",
+    0
+   ],
+   "3091": [
+    "",
+    0
+   ],
+   "3092": [
+    "",
+    0
+   ],
+   "3093": [
+    "",
+    0
+   ],
+   "3094": [
+    "",
+    0
+   ],
+   "3095": [
+    "",
+    0
+   ],
+   "3096": [
+    "",
+    0
+   ],
+   "3097": [
+    "",
+    0
+   ],
+   "3098": [
+    "",
+    0
+   ],
+   "3099": [
+    "",
+    0
+   ],
+   "3100": [
+    "\u0010\u0002ā\u0000 used Clangorous Soul!",
+    0
+   ],
+   "3101": [
+    "The wild \u0010\u0002ā\u0000 used Clangorous Soul!",
+    0
+   ],
+   "3102": [
+    "The opposing \u0010\u0002ā\u0000 used Clangorous Soul!",
+    0
+   ],
+   "3103": [
+    "Totem \u0010\u0002ā\u0000 used Clangorous Soul!",
+    0
+   ],
+   "3104": [
+    "\u0010\u0002ā\u0000 used Body Press!",
+    0
+   ],
+   "3105": [
+    "The wild \u0010\u0002ā\u0000 used Body Press!",
+    0
+   ],
+   "3106": [
+    "The opposing \u0010\u0002ā\u0000 used Body Press!",
+    0
+   ],
+   "3107": [
+    "Totem \u0010\u0002ā\u0000 used Body Press!",
+    0
+   ],
+   "3108": [
+    "\u0010\u0002ā\u0000 used Decorate!",
+    0
+   ],
+   "3109": [
+    "The wild \u0010\u0002ā\u0000 used Decorate!",
+    0
+   ],
+   "3110": [
+    "The opposing \u0010\u0002ā\u0000 used Decorate!",
+    0
+   ],
+   "3111": [
+    "Totem \u0010\u0002ā\u0000 used Decorate!",
+    0
+   ],
+   "3112": [
+    "\u0010\u0002ā\u0000 used Drum Beating!",
+    0
+   ],
+   "3113": [
+    "The wild \u0010\u0002ā\u0000 used Drum Beating!",
+    0
+   ],
+   "3114": [
+    "The opposing \u0010\u0002ā\u0000 used Drum Beating!",
+    0
+   ],
+   "3115": [
+    "Totem \u0010\u0002ā\u0000 used Drum Beating!",
+    0
+   ],
+   "3116": [
+    "\u0010\u0002ā\u0000 used Snap Trap!",
+    0
+   ],
+   "3117": [
+    "The wild \u0010\u0002ā\u0000 used Snap Trap!",
+    0
+   ],
+   "3118": [
+    "The opposing \u0010\u0002ā\u0000 used Snap Trap!",
+    0
+   ],
+   "3119": [
+    "Totem \u0010\u0002ā\u0000 used Snap Trap!",
+    0
+   ],
+   "3120": [
+    "\u0010\u0002ā\u0000 used Pyro Ball!",
+    0
+   ],
+   "3121": [
+    "The wild \u0010\u0002ā\u0000 used Pyro Ball!",
+    0
+   ],
+   "3122": [
+    "The opposing \u0010\u0002ā\u0000 used Pyro Ball!",
+    0
+   ],
+   "3123": [
+    "Totem \u0010\u0002ā\u0000 used Pyro Ball!",
+    0
+   ],
+   "3124": [
+    "\u0010\u0002ā\u0000 used Behemoth Blade!",
+    0
+   ],
+   "3125": [
+    "The wild \u0010\u0002ā\u0000 used Behemoth Blade!",
+    0
+   ],
+   "3126": [
+    "The opposing \u0010\u0002ā\u0000 used Behemoth Blade!",
+    0
+   ],
+   "3127": [
+    "Totem \u0010\u0002ā\u0000 used Behemoth Blade!",
+    0
+   ],
+   "3128": [
+    "\u0010\u0002ā\u0000 used Behemoth Bash!",
+    0
+   ],
+   "3129": [
+    "The wild \u0010\u0002ā\u0000 used Behemoth Bash!",
+    0
+   ],
+   "3130": [
+    "The opposing \u0010\u0002ā\u0000 used Behemoth Bash!",
+    0
+   ],
+   "3131": [
+    "Totem \u0010\u0002ā\u0000 used Behemoth Bash!",
+    0
+   ],
+   "3132": [
+    "\u0010\u0002ā\u0000 used Aura Wheel!",
+    0
+   ],
+   "3133": [
+    "The wild \u0010\u0002ā\u0000 used Aura Wheel!",
+    0
+   ],
+   "3134": [
+    "The opposing \u0010\u0002ā\u0000 used Aura Wheel!",
+    0
+   ],
+   "3135": [
+    "Totem \u0010\u0002ā\u0000 used Aura Wheel!",
+    0
+   ],
+   "3136": [
+    "\u0010\u0002ā\u0000 used Breaking Swipe!",
+    0
+   ],
+   "3137": [
+    "The wild \u0010\u0002ā\u0000 used Breaking Swipe!",
+    0
+   ],
+   "3138": [
+    "The opposing \u0010\u0002ā\u0000 used Breaking Swipe!",
+    0
+   ],
+   "3139": [
+    "Totem \u0010\u0002ā\u0000 used Breaking Swipe!",
+    0
+   ],
+   "3140": [
+    "\u0010\u0002ā\u0000 used Branch Poke!",
+    0
+   ],
+   "3141": [
+    "The wild \u0010\u0002ā\u0000 used Branch Poke!",
+    0
+   ],
+   "3142": [
+    "The opposing \u0010\u0002ā\u0000 used Branch Poke!",
+    0
+   ],
+   "3143": [
+    "Totem \u0010\u0002ā\u0000 used Branch Poke!",
+    0
+   ],
+   "3144": [
+    "\u0010\u0002ā\u0000 used Overdrive!",
+    0
+   ],
+   "3145": [
+    "The wild \u0010\u0002ā\u0000 used Overdrive!",
+    0
+   ],
+   "3146": [
+    "The opposing \u0010\u0002ā\u0000 used Overdrive!",
+    0
+   ],
+   "3147": [
+    "Totem \u0010\u0002ā\u0000 used Overdrive!",
+    0
+   ],
+   "3148": [
+    "\u0010\u0002ā\u0000 used Apple Acid!",
+    0
+   ],
+   "3149": [
+    "The wild \u0010\u0002ā\u0000 used Apple Acid!",
+    0
+   ],
+   "3150": [
+    "The opposing \u0010\u0002ā\u0000 used Apple Acid!",
+    0
+   ],
+   "3151": [
+    "Totem \u0010\u0002ā\u0000 used Apple Acid!",
+    0
+   ],
+   "3152": [
+    "\u0010\u0002ā\u0000 used Grav Apple!",
+    0
+   ],
+   "3153": [
+    "The wild \u0010\u0002ā\u0000 used Grav Apple!",
+    0
+   ],
+   "3154": [
+    "The opposing \u0010\u0002ā\u0000 used Grav Apple!",
+    0
+   ],
+   "3155": [
+    "Totem \u0010\u0002ā\u0000 used Grav Apple!",
+    0
+   ],
+   "3156": [
+    "\u0010\u0002ā\u0000 used Spirit Break!",
+    0
+   ],
+   "3157": [
+    "The wild \u0010\u0002ā\u0000 used Spirit Break!",
+    0
+   ],
+   "3158": [
+    "The opposing \u0010\u0002ā\u0000 used Spirit Break!",
+    0
+   ],
+   "3159": [
+    "Totem \u0010\u0002ā\u0000 used Spirit Break!",
+    0
+   ],
+   "3160": [
+    "\u0010\u0002ā\u0000 used Strange Steam!",
+    0
+   ],
+   "3161": [
+    "The wild \u0010\u0002ā\u0000 used Strange Steam!",
+    0
+   ],
+   "3162": [
+    "The opposing \u0010\u0002ā\u0000 used Strange Steam!",
+    0
+   ],
+   "3163": [
+    "Totem \u0010\u0002ā\u0000 used Strange Steam!",
+    0
+   ],
+   "3164": [
+    "\u0010\u0002ā\u0000 used Life Dew!",
+    0
+   ],
+   "3165": [
+    "The wild \u0010\u0002ā\u0000 used Life Dew!",
+    0
+   ],
+   "3166": [
+    "The opposing \u0010\u0002ā\u0000 used Life Dew!",
+    0
+   ],
+   "3167": [
+    "Totem \u0010\u0002ā\u0000 used Life Dew!",
+    0
+   ],
+   "3168": [
+    "\u0010\u0002ā\u0000 used Obstruct!",
+    0
+   ],
+   "3169": [
+    "The wild \u0010\u0002ā\u0000 used Obstruct!",
+    0
+   ],
+   "3170": [
+    "The opposing \u0010\u0002ā\u0000 used Obstruct!",
+    0
+   ],
+   "3171": [
+    "Totem \u0010\u0002ā\u0000 used Obstruct!",
+    0
+   ],
+   "3172": [
+    "\u0010\u0002ā\u0000 used False Surrender!",
+    0
+   ],
+   "3173": [
+    "The wild \u0010\u0002ā\u0000 used False Surrender!",
+    0
+   ],
+   "3174": [
+    "The opposing \u0010\u0002ā\u0000 used False Surrender!",
+    0
+   ],
+   "3175": [
+    "Totem \u0010\u0002ā\u0000 used False Surrender!",
+    0
+   ],
+   "3176": [
+    "\u0010\u0002ā\u0000 used Meteor Assault!",
+    0
+   ],
+   "3177": [
+    "The wild \u0010\u0002ā\u0000 used Meteor Assault!",
+    0
+   ],
+   "3178": [
+    "The opposing \u0010\u0002ā\u0000 used Meteor Assault!",
+    0
+   ],
+   "3179": [
+    "Totem \u0010\u0002ā\u0000 used Meteor Assault!",
+    0
+   ],
+   "3180": [
+    "\u0010\u0002ā\u0000 used Eternabeam!",
+    0
+   ],
+   "3181": [
+    "The wild \u0010\u0002ā\u0000 used Eternabeam!",
+    0
+   ],
+   "3182": [
+    "The opposing \u0010\u0002ā\u0000 used Eternabeam!",
+    0
+   ],
+   "3183": [
+    "Totem \u0010\u0002ā\u0000 used Eternabeam!",
+    0
+   ],
+   "3184": [
+    "\u0010\u0002ā\u0000 used Steel Beam!",
+    0
+   ],
+   "3185": [
+    "The wild \u0010\u0002ā\u0000 used Steel Beam!",
+    0
+   ],
+   "3186": [
+    "The opposing \u0010\u0002ā\u0000 used Steel Beam!",
+    0
+   ],
+   "3187": [
+    "Totem \u0010\u0002ā\u0000 used Steel Beam!",
+    0
+   ],
+   "3188": [
+    "\u0010\u0002ā\u0000 used Expanding Force!",
+    0
+   ],
+   "3189": [
+    "The wild \u0010\u0002ā\u0000 used Expanding Force!",
+    0
+   ],
+   "3190": [
+    "The opposing \u0010\u0002ā\u0000 used Expanding Force!",
+    0
+   ],
+   "3191": [
+    "Totem \u0010\u0002ā\u0000 used Expanding Force!",
+    0
+   ],
+   "3192": [
+    "\u0010\u0002ā\u0000 used Steel Roller!",
+    0
+   ],
+   "3193": [
+    "The wild \u0010\u0002ā\u0000 used Steel Roller!",
+    0
+   ],
+   "3194": [
+    "The opposing \u0010\u0002ā\u0000 used Steel Roller!",
+    0
+   ],
+   "3195": [
+    "Totem \u0010\u0002ā\u0000 used Steel Roller!",
+    0
+   ],
+   "3196": [
+    "\u0010\u0002ā\u0000 used Scale Shot!",
+    0
+   ],
+   "3197": [
+    "The wild \u0010\u0002ā\u0000 used Scale Shot!",
+    0
+   ],
+   "3198": [
+    "The opposing \u0010\u0002ā\u0000 used Scale Shot!",
+    0
+   ],
+   "3199": [
+    "Totem \u0010\u0002ā\u0000 used Scale Shot!",
+    0
+   ],
+   "3200": [
+    "\u0010\u0002ā\u0000 used Meteor Beam!",
+    0
+   ],
+   "3201": [
+    "The wild \u0010\u0002ā\u0000 used Meteor Beam!",
+    0
+   ],
+   "3202": [
+    "The opposing \u0010\u0002ā\u0000 used Meteor Beam!",
+    0
+   ],
+   "3203": [
+    "Totem \u0010\u0002ā\u0000 used Meteor Beam!",
+    0
+   ],
+   "3204": [
+    "\u0010\u0002ā\u0000 used Shell Side Arm!",
+    0
+   ],
+   "3205": [
+    "The wild \u0010\u0002ā\u0000 used Shell Side Arm!",
+    0
+   ],
+   "3206": [
+    "The opposing \u0010\u0002ā\u0000 used Shell Side Arm!",
+    0
+   ],
+   "3207": [
+    "Totem \u0010\u0002ā\u0000 used Shell Side Arm!",
+    0
+   ],
+   "3208": [
+    "\u0010\u0002ā\u0000 used Misty Explosion!",
+    0
+   ],
+   "3209": [
+    "The wild \u0010\u0002ā\u0000 used Misty Explosion!",
+    0
+   ],
+   "3210": [
+    "The opposing \u0010\u0002ā\u0000 used Misty Explosion!",
+    0
+   ],
+   "3211": [
+    "Totem \u0010\u0002ā\u0000 used Misty Explosion!",
+    0
+   ],
+   "3212": [
+    "\u0010\u0002ā\u0000 used Grassy Glide!",
+    0
+   ],
+   "3213": [
+    "The wild \u0010\u0002ā\u0000 used Grassy Glide!",
+    0
+   ],
+   "3214": [
+    "The opposing \u0010\u0002ā\u0000 used Grassy Glide!",
+    0
+   ],
+   "3215": [
+    "Totem \u0010\u0002ā\u0000 used Grassy Glide!",
+    0
+   ],
+   "3216": [
+    "\u0010\u0002ā\u0000 used Rising Voltage!",
+    0
+   ],
+   "3217": [
+    "The wild \u0010\u0002ā\u0000 used Rising Voltage!",
+    0
+   ],
+   "3218": [
+    "The opposing \u0010\u0002ā\u0000 used Rising Voltage!",
+    0
+   ],
+   "3219": [
+    "Totem \u0010\u0002ā\u0000 used Rising Voltage!",
+    0
+   ],
+   "3220": [
+    "\u0010\u0002ā\u0000 used Terrain Pulse!",
+    0
+   ],
+   "3221": [
+    "The wild \u0010\u0002ā\u0000 used Terrain Pulse!",
+    0
+   ],
+   "3222": [
+    "The opposing \u0010\u0002ā\u0000 used Terrain Pulse!",
+    0
+   ],
+   "3223": [
+    "Totem \u0010\u0002ā\u0000 used Terrain Pulse!",
+    0
+   ],
+   "3224": [
+    "\u0010\u0002ā\u0000 used Skitter Smack!",
+    0
+   ],
+   "3225": [
+    "The wild \u0010\u0002ā\u0000 used Skitter Smack!",
+    0
+   ],
+   "3226": [
+    "The opposing \u0010\u0002ā\u0000 used Skitter Smack!",
+    0
+   ],
+   "3227": [
+    "Totem \u0010\u0002ā\u0000 used Skitter Smack!",
+    0
+   ],
+   "3228": [
+    "\u0010\u0002ā\u0000 used Burning Jealousy!",
+    0
+   ],
+   "3229": [
+    "The wild \u0010\u0002ā\u0000 used Burning Jealousy!",
+    0
+   ],
+   "3230": [
+    "The opposing \u0010\u0002ā\u0000 used Burning Jealousy!",
+    0
+   ],
+   "3231": [
+    "Totem \u0010\u0002ā\u0000 used Burning Jealousy!",
+    0
+   ],
+   "3232": [
+    "\u0010\u0002ā\u0000 used Lash Out!",
+    0
+   ],
+   "3233": [
+    "The wild \u0010\u0002ā\u0000 used Lash Out!",
+    0
+   ],
+   "3234": [
+    "The opposing \u0010\u0002ā\u0000 used Lash Out!",
+    0
+   ],
+   "3235": [
+    "Totem \u0010\u0002ā\u0000 used Lash Out!",
+    0
+   ],
+   "3236": [
+    "\u0010\u0002ā\u0000 used Poltergeist!",
+    0
+   ],
+   "3237": [
+    "The wild \u0010\u0002ā\u0000 used Poltergeist!",
+    0
+   ],
+   "3238": [
+    "The opposing \u0010\u0002ā\u0000 used Poltergeist!",
+    0
+   ],
+   "3239": [
+    "Totem \u0010\u0002ā\u0000 used Poltergeist!",
+    0
+   ],
+   "3240": [
+    "\u0010\u0002ā\u0000 used Corrosive Gas!",
+    0
+   ],
+   "3241": [
+    "The wild \u0010\u0002ā\u0000 used Corrosive Gas!",
+    0
+   ],
+   "3242": [
+    "The opposing \u0010\u0002ā\u0000 used Corrosive Gas!",
+    0
+   ],
+   "3243": [
+    "Totem \u0010\u0002ā\u0000 used Corrosive Gas!",
+    0
+   ],
+   "3244": [
+    "\u0010\u0002ā\u0000 used Coaching!",
+    0
+   ],
+   "3245": [
+    "The wild \u0010\u0002ā\u0000 used Coaching!",
+    0
+   ],
+   "3246": [
+    "The opposing \u0010\u0002ā\u0000 used Coaching!",
+    0
+   ],
+   "3247": [
+    "Totem \u0010\u0002ā\u0000 used Coaching!",
+    0
+   ],
+   "3248": [
+    "\u0010\u0002ā\u0000 used Flip Turn!",
+    0
+   ],
+   "3249": [
+    "The wild \u0010\u0002ā\u0000 used Flip Turn!",
+    0
+   ],
+   "3250": [
+    "The opposing \u0010\u0002ā\u0000 used Flip Turn!",
+    0
+   ],
+   "3251": [
+    "Totem \u0010\u0002ā\u0000 used Flip Turn!",
+    0
+   ],
+   "3252": [
+    "\u0010\u0002ā\u0000 used Triple Axel!",
+    0
+   ],
+   "3253": [
+    "The wild \u0010\u0002ā\u0000 used Triple Axel!",
+    0
+   ],
+   "3254": [
+    "The opposing \u0010\u0002ā\u0000 used Triple Axel!",
+    0
+   ],
+   "3255": [
+    "Totem \u0010\u0002ā\u0000 used Triple Axel!",
+    0
+   ],
+   "3256": [
+    "\u0010\u0002ā\u0000 used Dual Wingbeat!",
+    0
+   ],
+   "3257": [
+    "The wild \u0010\u0002ā\u0000 used Dual Wingbeat!",
+    0
+   ],
+   "3258": [
+    "The opposing \u0010\u0002ā\u0000 used Dual Wingbeat!",
+    0
+   ],
+   "3259": [
+    "Totem \u0010\u0002ā\u0000 used Dual Wingbeat!",
+    0
+   ],
+   "3260": [
+    "\u0010\u0002ā\u0000 used Scorching Sands!",
+    0
+   ],
+   "3261": [
+    "The wild \u0010\u0002ā\u0000 used Scorching Sands!",
+    0
+   ],
+   "3262": [
+    "The opposing \u0010\u0002ā\u0000 used Scorching Sands!",
+    0
+   ],
+   "3263": [
+    "Totem \u0010\u0002ā\u0000 used Scorching Sands!",
+    0
+   ],
+   "3264": [
+    "\u0010\u0002ā\u0000 used Jungle Healing!",
+    0
+   ],
+   "3265": [
+    "The wild \u0010\u0002ā\u0000 used Jungle Healing!",
+    0
+   ],
+   "3266": [
+    "The opposing \u0010\u0002ā\u0000 used Jungle Healing!",
+    0
+   ],
+   "3267": [
+    "Totem \u0010\u0002ā\u0000 used Jungle Healing!",
+    0
+   ],
+   "3268": [
+    "\u0010\u0002ā\u0000 used Wicked Blow!",
+    0
+   ],
+   "3269": [
+    "The wild \u0010\u0002ā\u0000 used Wicked Blow!",
+    0
+   ],
+   "3270": [
+    "The opposing \u0010\u0002ā\u0000 used Wicked Blow!",
+    0
+   ],
+   "3271": [
+    "Totem \u0010\u0002ā\u0000 used Wicked Blow!",
+    0
+   ],
+   "3272": [
+    "\u0010\u0002ā\u0000 used Surging Strikes!",
+    0
+   ],
+   "3273": [
+    "The wild \u0010\u0002ā\u0000 used Surging Strikes!",
+    0
+   ],
+   "3274": [
+    "The opposing \u0010\u0002ā\u0000 used Surging Strikes!",
+    0
+   ],
+   "3275": [
+    "Totem \u0010\u0002ā\u0000 used Surging Strikes!",
+    0
+   ],
+   "3276": [
+    "\u0010\u0002ā\u0000 used Thunder Cage!",
+    0
+   ],
+   "3277": [
+    "The wild \u0010\u0002ā\u0000 used Thunder Cage!",
+    0
+   ],
+   "3278": [
+    "The opposing \u0010\u0002ā\u0000 used Thunder Cage!",
+    0
+   ],
+   "3279": [
+    "Totem \u0010\u0002ā\u0000 used Thunder Cage!",
+    0
+   ],
+   "3280": [
+    "\u0010\u0002ā\u0000 used Dragon Energy!",
+    0
+   ],
+   "3281": [
+    "The wild \u0010\u0002ā\u0000 used Dragon Energy!",
+    0
+   ],
+   "3282": [
+    "The opposing \u0010\u0002ā\u0000 used Dragon Energy!",
+    0
+   ],
+   "3283": [
+    "Totem \u0010\u0002ā\u0000 used Dragon Energy!",
+    0
+   ],
+   "3284": [
+    "\u0010\u0002ā\u0000 used Freezing Glare!",
+    0
+   ],
+   "3285": [
+    "The wild \u0010\u0002ā\u0000 used Freezing Glare!",
+    0
+   ],
+   "3286": [
+    "The opposing \u0010\u0002ā\u0000 used Freezing Glare!",
+    0
+   ],
+   "3287": [
+    "Totem \u0010\u0002ā\u0000 used Freezing Glare!",
+    0
+   ],
+   "3288": [
+    "\u0010\u0002ā\u0000 used Fiery Wrath!",
+    0
+   ],
+   "3289": [
+    "The wild \u0010\u0002ā\u0000 used Fiery Wrath!",
+    0
+   ],
+   "3290": [
+    "The opposing \u0010\u0002ā\u0000 used Fiery Wrath!",
+    0
+   ],
+   "3291": [
+    "Totem \u0010\u0002ā\u0000 used Fiery Wrath!",
+    0
+   ],
+   "3292": [
+    "\u0010\u0002ā\u0000 used Thunderous Kick!",
+    0
+   ],
+   "3293": [
+    "The wild \u0010\u0002ā\u0000 used Thunderous Kick!",
+    0
+   ],
+   "3294": [
+    "The opposing \u0010\u0002ā\u0000 used Thunderous Kick!",
+    0
+   ],
+   "3295": [
+    "Totem \u0010\u0002ā\u0000 used Thunderous Kick!",
+    0
+   ],
+   "3296": [
+    "\u0010\u0002ā\u0000 used Glacial Lance!",
+    0
+   ],
+   "3297": [
+    "The wild \u0010\u0002ā\u0000 used Glacial Lance!",
+    0
+   ],
+   "3298": [
+    "The opposing \u0010\u0002ā\u0000 used Glacial Lance!",
+    0
+   ],
+   "3299": [
+    "Totem \u0010\u0002ā\u0000 used Glacial Lance!",
+    0
+   ],
+   "3300": [
+    "\u0010\u0002ā\u0000 used Astral Barrage!",
+    0
+   ],
+   "3301": [
+    "The wild \u0010\u0002ā\u0000 used Astral Barrage!",
+    0
+   ],
+   "3302": [
+    "The opposing \u0010\u0002ā\u0000 used Astral Barrage!",
+    0
+   ],
+   "3303": [
+    "Totem \u0010\u0002ā\u0000 used Astral Barrage!",
+    0
+   ],
+   "3304": [
+    "\u0010\u0002ā\u0000 used Eerie Spell!",
+    0
+   ],
+   "3305": [
+    "The wild \u0010\u0002ā\u0000 used Eerie Spell!",
+    0
+   ],
+   "3306": [
+    "The opposing \u0010\u0002ā\u0000 used Eerie Spell!",
+    0
+   ],
+   "3307": [
+    "Totem \u0010\u0002ā\u0000 used Eerie Spell!",
+    0
+   ],
+   "3308": [
+    "\u0010\u0002ā\u0000 used Dire Claw!",
+    0
+   ],
+   "3309": [
+    "The wild \u0010\u0002ā\u0000 used Dire Claw!",
+    0
+   ],
+   "3310": [
+    "The opposing \u0010\u0002ā\u0000 used Dire Claw!",
+    0
+   ],
+   "3311": [
+    "Totem \u0010\u0002ā\u0000 used Dire Claw!",
+    0
+   ],
+   "3312": [
+    "\u0010\u0002ā\u0000 used Psyshield Bash!",
+    0
+   ],
+   "3313": [
+    "The wild \u0010\u0002ā\u0000 used Psyshield Bash!",
+    0
+   ],
+   "3314": [
+    "The opposing \u0010\u0002ā\u0000 used Psyshield Bash!",
+    0
+   ],
+   "3315": [
+    "Totem \u0010\u0002ā\u0000 used Psyshield Bash!",
+    0
+   ],
+   "3316": [
+    "\u0010\u0002ā\u0000 used Power Shift!",
+    0
+   ],
+   "3317": [
+    "The wild \u0010\u0002ā\u0000 used Power Shift!",
+    0
+   ],
+   "3318": [
+    "The opposing \u0010\u0002ā\u0000 used Power Shift!",
+    0
+   ],
+   "3319": [
+    "Totem \u0010\u0002ā\u0000 used Power Shift!",
+    0
+   ],
+   "3320": [
+    "\u0010\u0002ā\u0000 used Stone Axe!",
+    0
+   ],
+   "3321": [
+    "The wild \u0010\u0002ā\u0000 used Stone Axe!",
+    0
+   ],
+   "3322": [
+    "The opposing \u0010\u0002ā\u0000 used Stone Axe!",
+    0
+   ],
+   "3323": [
+    "Totem \u0010\u0002ā\u0000 used Stone Axe!",
+    0
+   ],
+   "3324": [
+    "\u0010\u0002ā\u0000 used Springtide Storm!",
+    0
+   ],
+   "3325": [
+    "The wild \u0010\u0002ā\u0000 used Springtide Storm!",
+    0
+   ],
+   "3326": [
+    "The opposing \u0010\u0002ā\u0000 used Springtide Storm!",
+    0
+   ],
+   "3327": [
+    "Totem \u0010\u0002ā\u0000 used Springtide Storm!",
+    0
+   ],
+   "3328": [
+    "\u0010\u0002ā\u0000 used Mystical Power!",
+    0
+   ],
+   "3329": [
+    "The wild \u0010\u0002ā\u0000 used Mystical Power!",
+    0
+   ],
+   "3330": [
+    "The opposing \u0010\u0002ā\u0000 used Mystical Power!",
+    0
+   ],
+   "3331": [
+    "Totem \u0010\u0002ā\u0000 used Mystical Power!",
+    0
+   ],
+   "3332": [
+    "\u0010\u0002ā\u0000 used Raging Fury!",
+    0
+   ],
+   "3333": [
+    "The wild \u0010\u0002ā\u0000 used Raging Fury!",
+    0
+   ],
+   "3334": [
+    "The opposing \u0010\u0002ā\u0000 used Raging Fury!",
+    0
+   ],
+   "3335": [
+    "Totem \u0010\u0002ā\u0000 used Raging Fury!",
+    0
+   ],
+   "3336": [
+    "\u0010\u0002ā\u0000 used Wave Crash!",
+    0
+   ],
+   "3337": [
+    "The wild \u0010\u0002ā\u0000 used Wave Crash!",
+    0
+   ],
+   "3338": [
+    "The opposing \u0010\u0002ā\u0000 used Wave Crash!",
+    0
+   ],
+   "3339": [
+    "Totem \u0010\u0002ā\u0000 used Wave Crash!",
+    0
+   ],
+   "3340": [
+    "\u0010\u0002ā\u0000 used Chloroblast!",
+    0
+   ],
+   "3341": [
+    "The wild \u0010\u0002ā\u0000 used Chloroblast!",
+    0
+   ],
+   "3342": [
+    "The opposing \u0010\u0002ā\u0000 used Chloroblast!",
+    0
+   ],
+   "3343": [
+    "Totem \u0010\u0002ā\u0000 used Chloroblast!",
+    0
+   ],
+   "3344": [
+    "\u0010\u0002ā\u0000 used Mountain Gale!",
+    0
+   ],
+   "3345": [
+    "The wild \u0010\u0002ā\u0000 used Mountain Gale!",
+    0
+   ],
+   "3346": [
+    "The opposing \u0010\u0002ā\u0000 used Mountain Gale!",
+    0
+   ],
+   "3347": [
+    "Totem \u0010\u0002ā\u0000 used Mountain Gale!",
+    0
+   ],
+   "3348": [
+    "\u0010\u0002ā\u0000 used Victory Dance!",
+    0
+   ],
+   "3349": [
+    "The wild \u0010\u0002ā\u0000 used Victory Dance!",
+    0
+   ],
+   "3350": [
+    "The opposing \u0010\u0002ā\u0000 used Victory Dance!",
+    0
+   ],
+   "3351": [
+    "Totem \u0010\u0002ā\u0000 used Victory Dance!",
+    0
+   ],
+   "3352": [
+    "\u0010\u0002ā\u0000 used Headlong Rush!",
+    0
+   ],
+   "3353": [
+    "The wild \u0010\u0002ā\u0000 used Headlong Rush!",
+    0
+   ],
+   "3354": [
+    "The opposing \u0010\u0002ā\u0000 used Headlong Rush!",
+    0
+   ],
+   "3355": [
+    "Totem \u0010\u0002ā\u0000 used Headlong Rush!",
+    0
+   ],
+   "3356": [
+    "\u0010\u0002ā\u0000 used Barb Barrage!",
+    0
+   ],
+   "3357": [
+    "The wild \u0010\u0002ā\u0000 used Barb Barrage!",
+    0
+   ],
+   "3358": [
+    "The opposing \u0010\u0002ā\u0000 used Barb Barrage!",
+    0
+   ],
+   "3359": [
+    "Totem \u0010\u0002ā\u0000 used Barb Barrage!",
+    0
+   ],
+   "3360": [
+    "\u0010\u0002ā\u0000 used Esper Wing!",
+    0
+   ],
+   "3361": [
+    "The wild \u0010\u0002ā\u0000 used Esper Wing!",
+    0
+   ],
+   "3362": [
+    "The opposing \u0010\u0002ā\u0000 used Esper Wing!",
+    0
+   ],
+   "3363": [
+    "Totem \u0010\u0002ā\u0000 used Esper Wing!",
+    0
+   ],
+   "3364": [
+    "\u0010\u0002ā\u0000 used Bitter Malice!",
+    0
+   ],
+   "3365": [
+    "The wild \u0010\u0002ā\u0000 used Bitter Malice!",
+    0
+   ],
+   "3366": [
+    "The opposing \u0010\u0002ā\u0000 used Bitter Malice!",
+    0
+   ],
+   "3367": [
+    "Totem \u0010\u0002ā\u0000 used Bitter Malice!",
+    0
+   ],
+   "3368": [
+    "\u0010\u0002ā\u0000 used Shelter!",
+    0
+   ],
+   "3369": [
+    "The wild \u0010\u0002ā\u0000 used Shelter!",
+    0
+   ],
+   "3370": [
+    "The opposing \u0010\u0002ā\u0000 used Shelter!",
+    0
+   ],
+   "3371": [
+    "Totem \u0010\u0002ā\u0000 used Shelter!",
+    0
+   ],
+   "3372": [
+    "\u0010\u0002ā\u0000 used Triple Arrows!",
+    0
+   ],
+   "3373": [
+    "The wild \u0010\u0002ā\u0000 used Triple Arrows!",
+    0
+   ],
+   "3374": [
+    "The opposing \u0010\u0002ā\u0000 used Triple Arrows!",
+    0
+   ],
+   "3375": [
+    "Totem \u0010\u0002ā\u0000 used Triple Arrows!",
+    0
+   ],
+   "3376": [
+    "\u0010\u0002ā\u0000 used Infernal Parade!",
+    0
+   ],
+   "3377": [
+    "The wild \u0010\u0002ā\u0000 used Infernal Parade!",
+    0
+   ],
+   "3378": [
+    "The opposing \u0010\u0002ā\u0000 used Infernal Parade!",
+    0
+   ],
+   "3379": [
+    "Totem \u0010\u0002ā\u0000 used Infernal Parade!",
+    0
+   ],
+   "3380": [
+    "\u0010\u0002ā\u0000 used Ceaseless Edge!",
+    0
+   ],
+   "3381": [
+    "The wild \u0010\u0002ā\u0000 used Ceaseless Edge!",
+    0
+   ],
+   "3382": [
+    "The opposing \u0010\u0002ā\u0000 used Ceaseless Edge!",
+    0
+   ],
+   "3383": [
+    "Totem \u0010\u0002ā\u0000 used Ceaseless Edge!",
+    0
+   ],
+   "3384": [
+    "\u0010\u0002ā\u0000 used Bleakwind Storm!",
+    0
+   ],
+   "3385": [
+    "The wild \u0010\u0002ā\u0000 used Bleakwind Storm!",
+    0
+   ],
+   "3386": [
+    "The opposing \u0010\u0002ā\u0000 used Bleakwind Storm!",
+    0
+   ],
+   "3387": [
+    "Totem \u0010\u0002ā\u0000 used Bleakwind Storm!",
+    0
+   ],
+   "3388": [
+    "\u0010\u0002ā\u0000 used Wildbolt Storm!",
+    0
+   ],
+   "3389": [
+    "The wild \u0010\u0002ā\u0000 used Wildbolt Storm!",
+    0
+   ],
+   "3390": [
+    "The opposing \u0010\u0002ā\u0000 used Wildbolt Storm!",
+    0
+   ],
+   "3391": [
+    "Totem \u0010\u0002ā\u0000 used Wildbolt Storm!",
+    0
+   ],
+   "3392": [
+    "\u0010\u0002ā\u0000 used Sandsear Storm!",
+    0
+   ],
+   "3393": [
+    "The wild \u0010\u0002ā\u0000 used Sandsear Storm!",
+    0
+   ],
+   "3394": [
+    "The opposing \u0010\u0002ā\u0000 used Sandsear Storm!",
+    0
+   ],
+   "3395": [
+    "Totem \u0010\u0002ā\u0000 used Sandsear Storm!",
+    0
+   ],
+   "3396": [
+    "\u0010\u0002ā\u0000 used Lunar Blessing!",
+    0
+   ],
+   "3397": [
+    "The wild \u0010\u0002ā\u0000 used Lunar Blessing!",
+    0
+   ],
+   "3398": [
+    "The opposing \u0010\u0002ā\u0000 used Lunar Blessing!",
+    0
+   ],
+   "3399": [
+    "Totem \u0010\u0002ā\u0000 used Lunar Blessing!",
+    0
+   ],
+   "3400": [
+    "\u0010\u0002ā\u0000 used Take Heart!",
+    0
+   ],
+   "3401": [
+    "The wild \u0010\u0002ā\u0000 used Take Heart!",
+    0
+   ],
+   "3402": [
+    "The opposing \u0010\u0002ā\u0000 used Take Heart!",
+    0
+   ],
+   "3403": [
+    "Totem \u0010\u0002ā\u0000 used Take Heart!",
+    0
+   ],
+   "3404": [
+    "\u0010\u0002ā\u0000 used Tera Blast!",
+    0
+   ],
+   "3405": [
+    "The wild \u0010\u0002ā\u0000 used Tera Blast!",
+    0
+   ],
+   "3406": [
+    "The opposing \u0010\u0002ā\u0000 used Tera Blast!",
+    0
+   ],
+   "3407": [
+    "Totem \u0010\u0002ā\u0000 used Tera Blast!",
+    0
+   ],
+   "3408": [
+    "\u0010\u0002ā\u0000 used Silk Trap!",
+    0
+   ],
+   "3409": [
+    "The wild \u0010\u0002ā\u0000 used Silk Trap!",
+    0
+   ],
+   "3410": [
+    "The opposing \u0010\u0002ā\u0000 used Silk Trap!",
+    0
+   ],
+   "3411": [
+    "Totem \u0010\u0002ā\u0000 used Silk Trap!",
+    0
+   ],
+   "3412": [
+    "\u0010\u0002ā\u0000 used Axe Kick!",
+    0
+   ],
+   "3413": [
+    "The wild \u0010\u0002ā\u0000 used Axe Kick!",
+    0
+   ],
+   "3414": [
+    "The opposing \u0010\u0002ā\u0000 used Axe Kick!",
+    0
+   ],
+   "3415": [
+    "Totem \u0010\u0002ā\u0000 used Axe Kick!",
+    0
+   ],
+   "3416": [
+    "\u0010\u0002ā\u0000 used Last Respects!",
+    0
+   ],
+   "3417": [
+    "The wild \u0010\u0002ā\u0000 used Last Respects!",
+    0
+   ],
+   "3418": [
+    "The opposing \u0010\u0002ā\u0000 used Last Respects!",
+    0
+   ],
+   "3419": [
+    "Totem \u0010\u0002ā\u0000 used Last Respects!",
+    0
+   ],
+   "3420": [
+    "\u0010\u0002ā\u0000 used Lumina Crash!",
+    0
+   ],
+   "3421": [
+    "The wild \u0010\u0002ā\u0000 used Lumina Crash!",
+    0
+   ],
+   "3422": [
+    "The opposing \u0010\u0002ā\u0000 used Lumina Crash!",
+    0
+   ],
+   "3423": [
+    "Totem \u0010\u0002ā\u0000 used Lumina Crash!",
+    0
+   ],
+   "3424": [
+    "\u0010\u0002ā\u0000 used Order Up!",
+    0
+   ],
+   "3425": [
+    "The wild \u0010\u0002ā\u0000 used Order Up!",
+    0
+   ],
+   "3426": [
+    "The opposing \u0010\u0002ā\u0000 used Order Up!",
+    0
+   ],
+   "3427": [
+    "Totem \u0010\u0002ā\u0000 used Order Up!",
+    0
+   ],
+   "3428": [
+    "\u0010\u0002ā\u0000 used Jet Punch!",
+    0
+   ],
+   "3429": [
+    "The wild \u0010\u0002ā\u0000 used Jet Punch!",
+    0
+   ],
+   "3430": [
+    "The opposing \u0010\u0002ā\u0000 used Jet Punch!",
+    0
+   ],
+   "3431": [
+    "Totem \u0010\u0002ā\u0000 used Jet Punch!",
+    0
+   ],
+   "3432": [
+    "\u0010\u0002ā\u0000 used Spicy Extract!",
+    0
+   ],
+   "3433": [
+    "The wild \u0010\u0002ā\u0000 used Spicy Extract!",
+    0
+   ],
+   "3434": [
+    "The opposing \u0010\u0002ā\u0000 used Spicy Extract!",
+    0
+   ],
+   "3435": [
+    "Totem \u0010\u0002ā\u0000 used Spicy Extract!",
+    0
+   ],
+   "3436": [
+    "\u0010\u0002ā\u0000 used Spin Out!",
+    0
+   ],
+   "3437": [
+    "The wild \u0010\u0002ā\u0000 used Spin Out!",
+    0
+   ],
+   "3438": [
+    "The opposing \u0010\u0002ā\u0000 used Spin Out!",
+    0
+   ],
+   "3439": [
+    "Totem \u0010\u0002ā\u0000 used Spin Out!",
+    0
+   ],
+   "3440": [
+    "\u0010\u0002ā\u0000 used Population Bomb!",
+    0
+   ],
+   "3441": [
+    "The wild \u0010\u0002ā\u0000 used Population Bomb!",
+    0
+   ],
+   "3442": [
+    "The opposing \u0010\u0002ā\u0000 used Population Bomb!",
+    0
+   ],
+   "3443": [
+    "Totem \u0010\u0002ā\u0000 used Population Bomb!",
+    0
+   ],
+   "3444": [
+    "\u0010\u0002ā\u0000 used Ice Spinner!",
+    0
+   ],
+   "3445": [
+    "The wild \u0010\u0002ā\u0000 used Ice Spinner!",
+    0
+   ],
+   "3446": [
+    "The opposing \u0010\u0002ā\u0000 used Ice Spinner!",
+    0
+   ],
+   "3447": [
+    "Totem \u0010\u0002ā\u0000 used Ice Spinner!",
+    0
+   ],
+   "3448": [
+    "\u0010\u0002ā\u0000 used Glaive Rush!",
+    0
+   ],
+   "3449": [
+    "The wild \u0010\u0002ā\u0000 used Glaive Rush!",
+    0
+   ],
+   "3450": [
+    "The opposing \u0010\u0002ā\u0000 used Glaive Rush!",
+    0
+   ],
+   "3451": [
+    "Totem \u0010\u0002ā\u0000 used Glaive Rush!",
+    0
+   ],
+   "3452": [
+    "\u0010\u0002ā\u0000 used Revival Blessing!",
+    0
+   ],
+   "3453": [
+    "The wild \u0010\u0002ā\u0000 used Revival Blessing!",
+    0
+   ],
+   "3454": [
+    "The opposing \u0010\u0002ā\u0000 used Revival Blessing!",
+    0
+   ],
+   "3455": [
+    "Totem \u0010\u0002ā\u0000 used Revival Blessing!",
+    0
+   ],
+   "3456": [
+    "\u0010\u0002ā\u0000 used Salt Cure!",
+    0
+   ],
+   "3457": [
+    "The wild \u0010\u0002ā\u0000 used Salt Cure!",
+    0
+   ],
+   "3458": [
+    "The opposing \u0010\u0002ā\u0000 used Salt Cure!",
+    0
+   ],
+   "3459": [
+    "Totem \u0010\u0002ā\u0000 used Salt Cure!",
+    0
+   ],
+   "3460": [
+    "\u0010\u0002ā\u0000 used Triple Dive!",
+    0
+   ],
+   "3461": [
+    "The wild \u0010\u0002ā\u0000 used Triple Dive!",
+    0
+   ],
+   "3462": [
+    "The opposing \u0010\u0002ā\u0000 used Triple Dive!",
+    0
+   ],
+   "3463": [
+    "Totem \u0010\u0002ā\u0000 used Triple Dive!",
+    0
+   ],
+   "3464": [
+    "\u0010\u0002ā\u0000 used Mortal Spin!",
+    0
+   ],
+   "3465": [
+    "The wild \u0010\u0002ā\u0000 used Mortal Spin!",
+    0
+   ],
+   "3466": [
+    "The opposing \u0010\u0002ā\u0000 used Mortal Spin!",
+    0
+   ],
+   "3467": [
+    "Totem \u0010\u0002ā\u0000 used Mortal Spin!",
+    0
+   ],
+   "3468": [
+    "\u0010\u0002ā\u0000 used Doodle!",
+    0
+   ],
+   "3469": [
+    "The wild \u0010\u0002ā\u0000 used Doodle!",
+    0
+   ],
+   "3470": [
+    "The opposing \u0010\u0002ā\u0000 used Doodle!",
+    0
+   ],
+   "3471": [
+    "Totem \u0010\u0002ā\u0000 used Doodle!",
+    0
+   ],
+   "3472": [
+    "\u0010\u0002ā\u0000 used Fillet Away!",
+    0
+   ],
+   "3473": [
+    "The wild \u0010\u0002ā\u0000 used Fillet Away!",
+    0
+   ],
+   "3474": [
+    "The opposing \u0010\u0002ā\u0000 used Fillet Away!",
+    0
+   ],
+   "3475": [
+    "Totem \u0010\u0002ā\u0000 used Fillet Away!",
+    0
+   ],
+   "3476": [
+    "\u0010\u0002ā\u0000 used Kowtow Cleave!",
+    0
+   ],
+   "3477": [
+    "The wild \u0010\u0002ā\u0000 used Kowtow Cleave!",
+    0
+   ],
+   "3478": [
+    "The opposing \u0010\u0002ā\u0000 used Kowtow Cleave!",
+    0
+   ],
+   "3479": [
+    "Totem \u0010\u0002ā\u0000 used Kowtow Cleave!",
+    0
+   ],
+   "3480": [
+    "\u0010\u0002ā\u0000 used Flower Trick!",
+    0
+   ],
+   "3481": [
+    "The wild \u0010\u0002ā\u0000 used Flower Trick!",
+    0
+   ],
+   "3482": [
+    "The opposing \u0010\u0002ā\u0000 used Flower Trick!",
+    0
+   ],
+   "3483": [
+    "Totem \u0010\u0002ā\u0000 used Flower Trick!",
+    0
+   ],
+   "3484": [
+    "\u0010\u0002ā\u0000 used Torch Song!",
+    0
+   ],
+   "3485": [
+    "The wild \u0010\u0002ā\u0000 used Torch Song!",
+    0
+   ],
+   "3486": [
+    "The opposing \u0010\u0002ā\u0000 used Torch Song!",
+    0
+   ],
+   "3487": [
+    "Totem \u0010\u0002ā\u0000 used Torch Song!",
+    0
+   ],
+   "3488": [
+    "\u0010\u0002ā\u0000 used Aqua Step!",
+    0
+   ],
+   "3489": [
+    "The wild \u0010\u0002ā\u0000 used Aqua Step!",
+    0
+   ],
+   "3490": [
+    "The opposing \u0010\u0002ā\u0000 used Aqua Step!",
+    0
+   ],
+   "3491": [
+    "Totem \u0010\u0002ā\u0000 used Aqua Step!",
+    0
+   ],
+   "3492": [
+    "\u0010\u0002ā\u0000 used Raging Bull!",
+    0
+   ],
+   "3493": [
+    "The wild \u0010\u0002ā\u0000 used Raging Bull!",
+    0
+   ],
+   "3494": [
+    "The opposing \u0010\u0002ā\u0000 used Raging Bull!",
+    0
+   ],
+   "3495": [
+    "Totem \u0010\u0002ā\u0000 used Raging Bull!",
+    0
+   ],
+   "3496": [
+    "\u0010\u0002ā\u0000 used Make It Rain!",
+    0
+   ],
+   "3497": [
+    "The wild \u0010\u0002ā\u0000 used Make It Rain!",
+    0
+   ],
+   "3498": [
+    "The opposing \u0010\u0002ā\u0000 used Make It Rain!",
+    0
+   ],
+   "3499": [
+    "Totem \u0010\u0002ā\u0000 used Make It Rain!",
+    0
+   ],
+   "3500": [
+    "\u0010\u0002ā\u0000 used Psyblade!",
+    0
+   ],
+   "3501": [
+    "The wild \u0010\u0002ā\u0000 used Psyblade!",
+    0
+   ],
+   "3502": [
+    "The opposing \u0010\u0002ā\u0000 used Psyblade!",
+    0
+   ],
+   "3503": [
+    "Totem \u0010\u0002ā\u0000 used Psyblade!",
+    0
+   ],
+   "3504": [
+    "\u0010\u0002ā\u0000 used Hydro Steam!",
+    0
+   ],
+   "3505": [
+    "The wild \u0010\u0002ā\u0000 used Hydro Steam!",
+    0
+   ],
+   "3506": [
+    "The opposing \u0010\u0002ā\u0000 used Hydro Steam!",
+    0
+   ],
+   "3507": [
+    "Totem \u0010\u0002ā\u0000 used Hydro Steam!",
+    0
+   ],
+   "3508": [
+    "\u0010\u0002ā\u0000 used Ruination!",
+    0
+   ],
+   "3509": [
+    "The wild \u0010\u0002ā\u0000 used Ruination!",
+    0
+   ],
+   "3510": [
+    "The opposing \u0010\u0002ā\u0000 used Ruination!",
+    0
+   ],
+   "3511": [
+    "Totem \u0010\u0002ā\u0000 used Ruination!",
+    0
+   ],
+   "3512": [
+    "\u0010\u0002ā\u0000 used Collision Course!",
+    0
+   ],
+   "3513": [
+    "The wild \u0010\u0002ā\u0000 used Collision Course!",
+    0
+   ],
+   "3514": [
+    "The opposing \u0010\u0002ā\u0000 used Collision Course!",
+    0
+   ],
+   "3515": [
+    "Totem \u0010\u0002ā\u0000 used Collision Course!",
+    0
+   ],
+   "3516": [
+    "\u0010\u0002ā\u0000 used Electro Drift!",
+    0
+   ],
+   "3517": [
+    "The wild \u0010\u0002ā\u0000 used Electro Drift!",
+    0
+   ],
+   "3518": [
+    "The opposing \u0010\u0002ā\u0000 used Electro Drift!",
+    0
+   ],
+   "3519": [
+    "Totem \u0010\u0002ā\u0000 used Electro Drift!",
+    0
+   ],
+   "3520": [
+    "\u0010\u0002ā\u0000 used Shed Tail!",
+    0
+   ],
+   "3521": [
+    "The wild \u0010\u0002ā\u0000 used Shed Tail!",
+    0
+   ],
+   "3522": [
+    "The opposing \u0010\u0002ā\u0000 used Shed Tail!",
+    0
+   ],
+   "3523": [
+    "Totem \u0010\u0002ā\u0000 used Shed Tail!",
+    0
+   ],
+   "3524": [
+    "\u0010\u0002ā\u0000 used Chilly Reception!",
+    0
+   ],
+   "3525": [
+    "The wild \u0010\u0002ā\u0000 used Chilly Reception!",
+    0
+   ],
+   "3526": [
+    "The opposing \u0010\u0002ā\u0000 used Chilly Reception!",
+    0
+   ],
+   "3527": [
+    "Totem \u0010\u0002ā\u0000 used Chilly Reception!",
+    0
+   ],
+   "3528": [
+    "\u0010\u0002ā\u0000 used Tidy Up!",
+    0
+   ],
+   "3529": [
+    "The wild \u0010\u0002ā\u0000 used Tidy Up!",
+    0
+   ],
+   "3530": [
+    "The opposing \u0010\u0002ā\u0000 used Tidy Up!",
+    0
+   ],
+   "3531": [
+    "Totem \u0010\u0002ā\u0000 used Tidy Up!",
+    0
+   ],
+   "3532": [
+    "\u0010\u0002ā\u0000 used Snowscape!",
+    0
+   ],
+   "3533": [
+    "The wild \u0010\u0002ā\u0000 used Snowscape!",
+    0
+   ],
+   "3534": [
+    "The opposing \u0010\u0002ā\u0000 used Snowscape!",
+    0
+   ],
+   "3535": [
+    "Totem \u0010\u0002ā\u0000 used Snowscape!",
+    0
+   ],
+   "3536": [
+    "\u0010\u0002ā\u0000 used Pounce!",
+    0
+   ],
+   "3537": [
+    "The wild \u0010\u0002ā\u0000 used Pounce!",
+    0
+   ],
+   "3538": [
+    "The opposing \u0010\u0002ā\u0000 used Pounce!",
+    0
+   ],
+   "3539": [
+    "Totem \u0010\u0002ā\u0000 used Pounce!",
+    0
+   ],
+   "3540": [
+    "\u0010\u0002ā\u0000 used Trailblaze!",
+    0
+   ],
+   "3541": [
+    "The wild \u0010\u0002ā\u0000 used Trailblaze!",
+    0
+   ],
+   "3542": [
+    "The opposing \u0010\u0002ā\u0000 used Trailblaze!",
+    0
+   ],
+   "3543": [
+    "Totem \u0010\u0002ā\u0000 used Trailblaze!",
+    0
+   ],
+   "3544": [
+    "\u0010\u0002ā\u0000 used Chilling Water!",
+    0
+   ],
+   "3545": [
+    "The wild \u0010\u0002ā\u0000 used Chilling Water!",
+    0
+   ],
+   "3546": [
+    "The opposing \u0010\u0002ā\u0000 used Chilling Water!",
+    0
+   ],
+   "3547": [
+    "Totem \u0010\u0002ā\u0000 used Chilling Water!",
+    0
+   ],
+   "3548": [
+    "\u0010\u0002ā\u0000 used Hyper Drill!",
+    0
+   ],
+   "3549": [
+    "The wild \u0010\u0002ā\u0000 used Hyper Drill!",
+    0
+   ],
+   "3550": [
+    "The opposing \u0010\u0002ā\u0000 used Hyper Drill!",
+    0
+   ],
+   "3551": [
+    "Totem \u0010\u0002ā\u0000 used Hyper Drill!",
+    0
+   ],
+   "3552": [
+    "\u0010\u0002ā\u0000 used Twin Beam!",
+    0
+   ],
+   "3553": [
+    "The wild \u0010\u0002ā\u0000 used Twin Beam!",
+    0
+   ],
+   "3554": [
+    "The opposing \u0010\u0002ā\u0000 used Twin Beam!",
+    0
+   ],
+   "3555": [
+    "Totem \u0010\u0002ā\u0000 used Twin Beam!",
+    0
+   ],
+   "3556": [
+    "\u0010\u0002ā\u0000 used Rage Fist!",
+    0
+   ],
+   "3557": [
+    "The wild \u0010\u0002ā\u0000 used Rage Fist!",
+    0
+   ],
+   "3558": [
+    "The opposing \u0010\u0002ā\u0000 used Rage Fist!",
+    0
+   ],
+   "3559": [
+    "Totem \u0010\u0002ā\u0000 used Rage Fist!",
+    0
+   ],
+   "3560": [
+    "\u0010\u0002ā\u0000 used Armor Cannon!",
+    0
+   ],
+   "3561": [
+    "The wild \u0010\u0002ā\u0000 used Armor Cannon!",
+    0
+   ],
+   "3562": [
+    "The opposing \u0010\u0002ā\u0000 used Armor Cannon!",
+    0
+   ],
+   "3563": [
+    "Totem \u0010\u0002ā\u0000 used Armor Cannon!",
+    0
+   ],
+   "3564": [
+    "\u0010\u0002ā\u0000 used Bitter Blade!",
+    0
+   ],
+   "3565": [
+    "The wild \u0010\u0002ā\u0000 used Bitter Blade!",
+    0
+   ],
+   "3566": [
+    "The opposing \u0010\u0002ā\u0000 used Bitter Blade!",
+    0
+   ],
+   "3567": [
+    "Totem \u0010\u0002ā\u0000 used Bitter Blade!",
+    0
+   ],
+   "3568": [
+    "\u0010\u0002ā\u0000 used Double Shock!",
+    0
+   ],
+   "3569": [
+    "The wild \u0010\u0002ā\u0000 used Double Shock!",
+    0
+   ],
+   "3570": [
+    "The opposing \u0010\u0002ā\u0000 used Double Shock!",
+    0
+   ],
+   "3571": [
+    "Totem \u0010\u0002ā\u0000 used Double Shock!",
+    0
+   ],
+   "3572": [
+    "\u0010\u0002ā\u0000 used Gigaton Hammer!",
+    0
+   ],
+   "3573": [
+    "The wild \u0010\u0002ā\u0000 used Gigaton Hammer!",
+    0
+   ],
+   "3574": [
+    "The opposing \u0010\u0002ā\u0000 used Gigaton Hammer!",
+    0
+   ],
+   "3575": [
+    "Totem \u0010\u0002ā\u0000 used Gigaton Hammer!",
+    0
+   ],
+   "3576": [
+    "\u0010\u0002ā\u0000 used Comeuppance!",
+    0
+   ],
+   "3577": [
+    "The wild \u0010\u0002ā\u0000 used Comeuppance!",
+    0
+   ],
+   "3578": [
+    "The opposing \u0010\u0002ā\u0000 used Comeuppance!",
+    0
+   ],
+   "3579": [
+    "Totem \u0010\u0002ā\u0000 used Comeuppance!",
+    0
+   ],
+   "3580": [
+    "\u0010\u0002ā\u0000 used Aqua Cutter!",
+    0
+   ],
+   "3581": [
+    "The wild \u0010\u0002ā\u0000 used Aqua Cutter!",
+    0
+   ],
+   "3582": [
+    "The opposing \u0010\u0002ā\u0000 used Aqua Cutter!",
+    0
+   ],
+   "3583": [
+    "Totem \u0010\u0002ā\u0000 used Aqua Cutter!",
+    0
+   ],
+   "3584": [
+    "\u0010\u0002ā\u0000 used Blazing Torque!",
+    0
+   ],
+   "3585": [
+    "The wild \u0010\u0002ā\u0000 used Blazing Torque!",
+    0
+   ],
+   "3586": [
+    "The opposing \u0010\u0002ā\u0000 used Blazing Torque!",
+    0
+   ],
+   "3587": [
+    "Totem \u0010\u0002ā\u0000 used Blazing Torque!",
+    0
+   ],
+   "3588": [
+    "\u0010\u0002ā\u0000 used Wicked Torque!",
+    0
+   ],
+   "3589": [
+    "The wild \u0010\u0002ā\u0000 used Wicked Torque!",
+    0
+   ],
+   "3590": [
+    "The opposing \u0010\u0002ā\u0000 used Wicked Torque!",
+    0
+   ],
+   "3591": [
+    "Totem \u0010\u0002ā\u0000 used Wicked Torque!",
+    0
+   ],
+   "3592": [
+    "\u0010\u0002ā\u0000 used Noxious Torque!",
+    0
+   ],
+   "3593": [
+    "The wild \u0010\u0002ā\u0000 used Noxious Torque!",
+    0
+   ],
+   "3594": [
+    "The opposing \u0010\u0002ā\u0000 used Noxious Torque!",
+    0
+   ],
+   "3595": [
+    "Totem \u0010\u0002ā\u0000 used Noxious Torque!",
+    0
+   ],
+   "3596": [
+    "\u0010\u0002ā\u0000 used Combat Torque!",
+    0
+   ],
+   "3597": [
+    "The wild \u0010\u0002ā\u0000 used Combat Torque!",
+    0
+   ],
+   "3598": [
+    "The opposing \u0010\u0002ā\u0000 used Combat Torque!",
+    0
+   ],
+   "3599": [
+    "Totem \u0010\u0002ā\u0000 used Combat Torque!",
+    0
+   ],
+   "3600": [
+    "\u0010\u0002ā\u0000 used Magical Torque!",
+    0
+   ],
+   "3601": [
+    "The wild \u0010\u0002ā\u0000 used Magical Torque!",
+    0
+   ],
+   "3602": [
+    "The opposing \u0010\u0002ā\u0000 used Magical Torque!",
+    0
+   ],
+   "3603": [
+    "Totem \u0010\u0002ā\u0000 used Magical Torque!",
+    0
+   ],
+   "3604": [
+    "\u0010\u0002ā\u0000 used Blood Moon!",
+    0
+   ],
+   "3605": [
+    "The wild \u0010\u0002ā\u0000 used Blood Moon!",
+    0
+   ],
+   "3606": [
+    "The opposing \u0010\u0002ā\u0000 used Blood Moon!",
+    0
+   ],
+   "3607": [
+    "Totem \u0010\u0002ā\u0000 used Blood Moon!",
+    0
+   ],
+   "3608": [
+    "\u0010\u0002ā\u0000 used Matcha Gotcha!",
+    0
+   ],
+   "3609": [
+    "The wild \u0010\u0002ā\u0000 used Matcha Gotcha!",
+    0
+   ],
+   "3610": [
+    "The opposing \u0010\u0002ā\u0000 used Matcha Gotcha!",
+    0
+   ],
+   "3611": [
+    "Totem \u0010\u0002ā\u0000 used Matcha Gotcha!",
+    0
+   ],
+   "3612": [
+    "\u0010\u0002ā\u0000 used Syrup Bomb!",
+    0
+   ],
+   "3613": [
+    "The wild \u0010\u0002ā\u0000 used Syrup Bomb!",
+    0
+   ],
+   "3614": [
+    "The opposing \u0010\u0002ā\u0000 used Syrup Bomb!",
+    0
+   ],
+   "3615": [
+    "Totem \u0010\u0002ā\u0000 used Syrup Bomb!",
+    0
+   ],
+   "3616": [
+    "\u0010\u0002ā\u0000 used Ivy Cudgel!",
+    0
+   ],
+   "3617": [
+    "The wild \u0010\u0002ā\u0000 used Ivy Cudgel!",
+    0
+   ],
+   "3618": [
+    "The opposing \u0010\u0002ā\u0000 used Ivy Cudgel!",
+    0
+   ],
+   "3619": [
+    "Totem \u0010\u0002ā\u0000 used Ivy Cudgel!",
+    0
+   ],
+   "3620": [
+    "\u0010\u0002ā\u0000 used Electro Shot!",
+    0
+   ],
+   "3621": [
+    "The wild \u0010\u0002ā\u0000 used Electro Shot!",
+    0
+   ],
+   "3622": [
+    "The opposing \u0010\u0002ā\u0000 used Electro Shot!",
+    0
+   ],
+   "3623": [
+    "Totem \u0010\u0002ā\u0000 used Electro Shot!",
+    0
+   ],
+   "3624": [
+    "\u0010\u0002ā\u0000 used Tera Starstorm!",
+    0
+   ],
+   "3625": [
+    "The wild \u0010\u0002ā\u0000 used Tera Starstorm!",
+    0
+   ],
+   "3626": [
+    "The opposing \u0010\u0002ā\u0000 used Tera Starstorm!",
+    0
+   ],
+   "3627": [
+    "Totem \u0010\u0002ā\u0000 used Tera Starstorm!",
+    0
+   ],
+   "3628": [
+    "\u0010\u0002ā\u0000 used Fickle Beam!",
+    0
+   ],
+   "3629": [
+    "The wild \u0010\u0002ā\u0000 used Fickle Beam!",
+    0
+   ],
+   "3630": [
+    "The opposing \u0010\u0002ā\u0000 used Fickle Beam!",
+    0
+   ],
+   "3631": [
+    "Totem \u0010\u0002ā\u0000 used Fickle Beam!",
+    0
+   ],
+   "3632": [
+    "\u0010\u0002ā\u0000 used Burning Bulwark!",
+    0
+   ],
+   "3633": [
+    "The wild \u0010\u0002ā\u0000 used Burning Bulwark!",
+    0
+   ],
+   "3634": [
+    "The opposing \u0010\u0002ā\u0000 used Burning Bulwark!",
+    0
+   ],
+   "3635": [
+    "Totem \u0010\u0002ā\u0000 used Burning Bulwark!",
+    0
+   ],
+   "3636": [
+    "\u0010\u0002ā\u0000 used Thunderclap!",
+    0
+   ],
+   "3637": [
+    "The wild \u0010\u0002ā\u0000 used Thunderclap!",
+    0
+   ],
+   "3638": [
+    "The opposing \u0010\u0002ā\u0000 used Thunderclap!",
+    0
+   ],
+   "3639": [
+    "Totem \u0010\u0002ā\u0000 used Thunderclap!",
+    0
+   ],
+   "3640": [
+    "\u0010\u0002ā\u0000 used Mighty Cleave!",
+    0
+   ],
+   "3641": [
+    "The wild \u0010\u0002ā\u0000 used Mighty Cleave!",
+    0
+   ],
+   "3642": [
+    "The opposing \u0010\u0002ā\u0000 used Mighty Cleave!",
+    0
+   ],
+   "3643": [
+    "Totem \u0010\u0002ā\u0000 used Mighty Cleave!",
+    0
+   ],
+   "3644": [
+    "\u0010\u0002ā\u0000 used Tachyon Cutter!",
+    0
+   ],
+   "3645": [
+    "The wild \u0010\u0002ā\u0000 used Tachyon Cutter!",
+    0
+   ],
+   "3646": [
+    "The opposing \u0010\u0002ā\u0000 used Tachyon Cutter!",
+    0
+   ],
+   "3647": [
+    "Totem \u0010\u0002ā\u0000 used Tachyon Cutter!",
+    0
+   ],
+   "3648": [
+    "\u0010\u0002ā\u0000 used Hard Press!",
+    0
+   ],
+   "3649": [
+    "The wild \u0010\u0002ā\u0000 used Hard Press!",
+    0
+   ],
+   "3650": [
+    "The opposing \u0010\u0002ā\u0000 used Hard Press!",
+    0
+   ],
+   "3651": [
+    "Totem \u0010\u0002ā\u0000 used Hard Press!",
+    0
+   ],
+   "3652": [
+    "\u0010\u0002ā\u0000 used Dragon Cheer!",
+    0
+   ],
+   "3653": [
+    "The wild \u0010\u0002ā\u0000 used Dragon Cheer!",
+    0
+   ],
+   "3654": [
+    "The opposing \u0010\u0002ā\u0000 used Dragon Cheer!",
+    0
+   ],
+   "3655": [
+    "Totem \u0010\u0002ā\u0000 used Dragon Cheer!",
+    0
+   ],
+   "3656": [
+    "\u0010\u0002ā\u0000 used Alluring Voice!",
+    0
+   ],
+   "3657": [
+    "The wild \u0010\u0002ā\u0000 used Alluring Voice!",
+    0
+   ],
+   "3658": [
+    "The opposing \u0010\u0002ā\u0000 used Alluring Voice!",
+    0
+   ],
+   "3659": [
+    "Totem \u0010\u0002ā\u0000 used Alluring Voice!",
+    0
+   ],
+   "3660": [
+    "\u0010\u0002ā\u0000 used Temper Flare!",
+    0
+   ],
+   "3661": [
+    "The wild \u0010\u0002ā\u0000 used Temper Flare!",
+    0
+   ],
+   "3662": [
+    "The opposing \u0010\u0002ā\u0000 used Temper Flare!",
+    0
+   ],
+   "3663": [
+    "Totem \u0010\u0002ā\u0000 used Temper Flare!",
+    0
+   ],
+   "3664": [
+    "\u0010\u0002ā\u0000 used Supercell Slam!",
+    0
+   ],
+   "3665": [
+    "The wild \u0010\u0002ā\u0000 used Supercell Slam!",
+    0
+   ],
+   "3666": [
+    "The opposing \u0010\u0002ā\u0000 used Supercell Slam!",
+    0
+   ],
+   "3667": [
+    "Totem \u0010\u0002ā\u0000 used Supercell Slam!",
+    0
+   ],
+   "3668": [
+    "\u0010\u0002ā\u0000 used Psychic Noise!",
+    0
+   ],
+   "3669": [
+    "The wild \u0010\u0002ā\u0000 used Psychic Noise!",
+    0
+   ],
+   "3670": [
+    "The opposing \u0010\u0002ā\u0000 used Psychic Noise!",
+    0
+   ],
+   "3671": [
+    "Totem \u0010\u0002ā\u0000 used Psychic Noise!",
+    0
+   ],
+   "3672": [
+    "\u0010\u0002ā\u0000 used Upper Hand!",
+    0
+   ],
+   "3673": [
+    "The wild \u0010\u0002ā\u0000 used Upper Hand!",
+    0
+   ],
+   "3674": [
+    "The opposing \u0010\u0002ā\u0000 used Upper Hand!",
+    0
+   ],
+   "3675": [
+    "Totem \u0010\u0002ā\u0000 used Upper Hand!",
+    0
+   ],
+   "3676": [
+    "\u0010\u0002ā\u0000 used Malignant Chain!",
+    0
+   ],
+   "3677": [
+    "The wild \u0010\u0002ā\u0000 used Malignant Chain!",
+    0
+   ],
+   "3678": [
+    "The opposing \u0010\u0002ā\u0000 used Malignant Chain!",
+    0
+   ],
+   "3679": [
+    "Totem \u0010\u0002ā\u0000 used Malignant Chain!",
+    0
+   ],
+   "3680": [
+    "\u0010\u0002ā\u0000 used Nihil Light!",
+    0
+   ],
+   "3681": [
+    "The wild \u0010\u0002ā\u0000 used Nihil Light!",
+    0
+   ],
+   "3682": [
+    "The opposing \u0010\u0002ā\u0000 used Nihil Light!",
+    0
+   ],
+   "3683": [
+    "Totem \u0010\u0002ā\u0000 used Nihil Light!",
+    0
+   ]
+  }
+ },
+ "15": {
+  "align": true,
+  "changes": {
+   "1950": [
+    "\u0010\u0002Ă\u0000 is being salt cured!",
+    0
+   ],
+   "1951": [
+    "The wild \u0010\u0002Ă\u0000 is being salt cured!",
+    0
+   ],
+   "1952": [
+    "The opposing \u0010\u0002Ă\u0000 is being salt cured!",
+    0
+   ],
+   "1953": [
+    "\u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 is being salt cured!",
+    0
+   ],
+   "1954": [
+    "\u0010\u0002Ă\u0000 was revived and is ready to fight again!",
+    0
+   ],
+   "1955": [
+    "The wild \u0010\u0002Ă\u0000 was revived and is ready to fight again!",
+    0
+   ],
+   "1956": [
+    "The opposing \u0010\u0002Ă\u0000 was revived and is ready to\nfight again!",
+    0
+   ],
+   "1957": [
+    "\u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 was revived and is\nready\nto\nfight again!",
+    0
+   ],
+   "1958": [
+    "\u0010\u0002Ă\u0000 copied \u0010\u0002Ă\u0001’s\n\u0010\u0002Ć\u0002 Ability!",
+    0
+   ],
+   "1959": [
+    "\u0010\u0002Ă\u0000 copied the wild \u0010\u0002Ă\u0001’s\n\u0010\u0002Ć\u0002 Ability!",
+    0
+   ],
+   "1960": [
+    "\u0010\u0002Ă\u0000 copied the opposing \u0010\u0002Ă\u0001’s\n\u0010\u0002Ć\u0002 Ability!",
+    0
+   ],
+   "1961": [
+    "\u0010\u0002Ă\u0000 copied the \u0010\u0002Ć\u0002 Ability of\n\u0010\u0002Ā\u000b’s\n\u0010\u0002Ă\u0001!",
+    0
+   ],
+   "1962": [
+    "The wild \u0010\u0002Ă\u0000 copied \u0010\u0002Ă\u0001’s\n\u0010\u0002Ć\u0002 Ability!",
+    0
+   ],
+   "1963": [
+    "The wild \u0010\u0002Ă\u0000 copied the wild\n\u0010\u0002Ă\u0001’s \u0010\u0002Ć\u0002 Ability!",
+    0
+   ],
+   "1964": [
+    "The opposing \u0010\u0002Ă\u0000 copied \u0010\u0002Ă\u0001’s\n\u0010\u0002Ć\u0002 Ability!",
+    0
+   ],
+   "1965": [
+    "The opposing \u0010\u0002Ă\u0000 copied the opposing\n\u0010\u0002Ă\u0001’s \u0010\u0002Ć\u0002 Ability!",
+    0
+   ],
+   "1966": [
+    "\u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 copied\n\u0010\u0002Ă\u0001’s \u0010\u0002Ć\u0002 Ability!",
+    0
+   ],
+   "1967": [
+    "\u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 copied the\n\u0010\u0002Ć\u0002\nAbility\nof \u0010\u0002Ā\u000b’s\n\u0010\u0002Ă\u0001!",
+    0
+   ],
+   "1968": [
+    "\u0010\u0002Ă\u0000 corroded\n\u0010\u0002Ă\u0001’s \u0010\u0002ĉ\u0002!",
+    0
+   ],
+   "1969": [
+    "\u0010\u0002Ă\u0000 corroded the wild\n\u0010\u0002Ă\u0001’s \u0010\u0002ĉ\u0002!",
+    0
+   ],
+   "1970": [
+    "\u0010\u0002Ă\u0000 corroded the opposing\n\u0010\u0002Ă\u0001’s \u0010\u0002ĉ\u0002!",
+    0
+   ],
+   "1971": [
+    "\u0010\u0002Ă\u0000 corroded the \u0010\u0002ĉ\u0002\nthat\n\u0010\u0002Ā\u000b’s\n\u0010\u0002Ă\u0001\nwas holding!",
+    0
+   ],
+   "1972": [
+    "The wild \u0010\u0002Ă\u0000 corroded\n\u0010\u0002Ă\u0001’s \u0010\u0002ĉ\u0002!",
+    0
+   ],
+   "1973": [
+    "The wild \u0010\u0002Ă\u0000 corroded the wild\n\u0010\u0002Ă\u0001’s \u0010\u0002ĉ\u0002!",
+    0
+   ],
+   "1974": [
+    "The opposing \u0010\u0002Ă\u0000 corroded\n\u0010\u0002Ă\u0001’s \u0010\u0002ĉ\u0002!",
+    0
+   ],
+   "1975": [
+    "The opposing \u0010\u0002Ă\u0000 corroded the\nopposing \u0010\u0002Ă\u0001’s \u0010\u0002ĉ\u0002!",
+    0
+   ],
+   "1976": [
+    "\u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 corroded\n\u0010\u0002Ă\u0001’s \u0010\u0002ĉ\u0002!",
+    0
+   ],
+   "1977": [
+    "\u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 corroded the\n\u0010\u0002ĉ\u0002\nthat\n\u0010\u0002Ā\u000b’s\n\u0010\u0002Ă\u0001\nwas holding!",
+    0
+   ],
+   "1978": [
+    "\u0010\u0002Ă\u0000 swapped the battle effects affecting each\nside of the field!",
+    0
+   ],
+   "1979": [
+    "The wild \u0010\u0002Ă\u0000 swapped the battle effects\naffecting each side of the field!",
+    0
+   ],
+   "1980": [
+    "The opposing \u0010\u0002Ă\u0000 swapped the battle effects\naffecting each side of the field!",
+    0
+   ],
+   "1981": [
+    "\u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 swapped the battle\neffects affecting each side of the field!",
+    0
+   ],
+   "1982": [
+    "\u0010\u0002Ă\u0000 used up all its electricity!",
+    0
+   ],
+   "1983": [
+    "The wild \u0010\u0002Ă\u0000 used up all its electricity!",
+    0
+   ],
+   "1984": [
+    "The opposing \u0010\u0002Ă\u0000 used up all its electricity!",
+    0
+   ],
+   "1985": [
+    "\u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 used up all\nits electricity!",
+    0
+   ],
+   "1986": [
+    "\u0010\u0002Ă\u0000 became weaker to fire!",
+    0
+   ],
+   "1987": [
+    "The wild \u0010\u0002Ă\u0000 became weaker to fire!",
+    0
+   ],
+   "1988": [
+    "The opposing \u0010\u0002Ă\u0000 became weaker to fire!",
+    0
+   ],
+   "1989": [
+    "\u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 became weaker to fire!",
+    0
+   ],
+   "1990": [
+    "\u0010\u0002Ă\u0000 can no longer escape because it used\nNo Retreat!",
+    0
+   ],
+   "1991": [
+    "The wild \u0010\u0002Ă\u0000 can no longer escape\nbecause it used No Retreat!",
+    0
+   ],
+   "1992": [
+    "The opposing \u0010\u0002Ă\u0000 can no longer escape\nbecause it used No Retreat!",
+    0
+   ],
+   "1993": [
+    "\u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 can no longer escape\nbecause it used No Retreat!",
+    0
+   ],
+   "1994": [
+    "\u0010\u0002Ă\u0000 can no longer escape because\nof Octolock!",
+    0
+   ],
+   "1995": [
+    "The wild \u0010\u0002Ă\u0000 can no longer escape because\nof Octolock!",
+    0
+   ],
+   "1996": [
+    "The opposing \u0010\u0002Ă\u0000 can no longer escape\nbecause of Octolock!",
+    0
+   ],
+   "1997": [
+    "\u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 can no longer escape\nbecause of Octolock!",
+    0
+   ],
+   "1998": [
+    "\u0010\u0002Ă\u0000 is about to be attacked by\nits \u0010\u0002ĉ\u0001!",
+    0
+   ],
+   "1999": [
+    "The wild \u0010\u0002Ă\u0000 is about to be attacked by\nits \u0010\u0002ĉ\u0001!",
+    0
+   ],
+   "2000": [
+    "The opposing \u0010\u0002Ă\u0000 is about to be attacked by\nits \u0010\u0002ĉ\u0001!",
+    0
+   ],
+   "2001": [
+    "\u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 is about to be attacked by\nits \u0010\u0002ĉ\u0001!",
+    0
+   ],
+   "2002": [
+    "\u0010\u0002Ă\u0000 is getting pumped!",
+    0
+   ],
+   "2003": [
+    "The wild \u0010\u0002Ă\u0000 is getting pumped!",
+    0
+   ],
+   "2004": [
+    "The opposing \u0010\u0002Ă\u0000 is getting pumped!",
+    0
+   ],
+   "2005": [
+    "\u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 is getting pumped!",
+    0
+   ],
+   "2006": [
+    "\u0010\u0002Ă\u0000 copied its ally’s stat changes!",
+    0
+   ],
+   "2007": [
+    "The wild \u0010\u0002Ă\u0000 copied its ally’s stat changes!",
+    0
+   ],
+   "2008": [
+    "The opposing \u0010\u0002Ă\u0000 copied its ally’s stat changes!",
+    0
+   ],
+   "2009": [
+    "\u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 copied its ally’s\nstat changes!",
+    0
+   ],
+   "2010": [
+    "A lingering aroma clings to \u0010\u0002Ă\u0000!",
+    4
+   ],
+   "2011": [
+    "A lingering aroma clings to the wild \u0010\u0002Ă\u0000!",
+    4
+   ],
+   "2012": [
+    "A lingering aroma clings to the opposing \u0010\u0002Ă\u0000!",
+    4
+   ],
+   "2013": [
+    "A lingering aroma clings to\n\u0010\u0002Ā\n’s \u0010\u0002Ă\u0000!",
+    0
+   ],
+   "2014": [
+    "\u0010\u0002Ă\u0000 swapped Abilities with its target!",
+    0
+   ],
+   "2015": [
+    "The wild \u0010\u0002Ă\u0000 swapped Abilities with its target!",
+    0
+   ],
+   "2016": [
+    "The opposing \u0010\u0002Ă\u0000 swapped Abilities\nwith its target!",
+    0
+   ],
+   "2017": [
+    "\u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 swapped Abilities with\nits target!",
+    0
+   ],
+   "2018": [
+    "\u0010\u0002Ă\u0000 found \u0010\u0002ጂ\u0001\u0010\u0002ĉ\u0001!",
+    0
+   ],
+   "2019": [
+    "The wild \u0010\u0002Ă\u0000 found\n\u0010\u0002ጂ\u0001\u0010\u0002ĉ\u0001!",
+    0
+   ],
+   "2020": [
+    "The opposing \u0010\u0002Ă\u0000 found\n\u0010\u0002ጂ\u0001\u0010\u0002ĉ\u0001!",
+    0
+   ],
+   "2021": [
+    "\u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 found\n\u0010\u0002ጂ\u0001\u0010\u0002ĉ\u0001!",
+    0
+   ],
+   "2022": [
+    "The harsh sunlight activated \u0010\u0002Ă\u0000’s Protosynthesis!",
+    0
+   ],
+   "2023": [
+    "The harsh sunlight activated the wild\n\u0010\u0002Ă\u0000’s\nProtosynthesis!",
+    0
+   ],
+   "2024": [
+    "The harsh sunlight activated the opposing\n\u0010\u0002Ă\u0000’s\nProtosynthesis!",
+    0
+   ],
+   "2025": [
+    "The harsh sunlight activated Protosynthesis for\n\u0010\u0002Ā\n’s\n\u0010\u0002Ă\u0000!",
+    0
+   ],
+   "2026": [
+    "\u0010\u0002Ă\u0000 used its Booster Energy to activate Protosynthesis!",
+    0
+   ],
+   "2027": [
+    "The wild \u0010\u0002Ă\u0000 used its Booster Energy to\nactivate\nProtosynthesis!",
+    0
+   ],
+   "2028": [
+    "The opposing \u0010\u0002Ă\u0000 used its Booster Energy to\nactivate\nProtosynthesis!",
+    0
+   ],
+   "2029": [
+    "\u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 used its Booster Energy\nto\nactivate\nProtosynthesis!",
+    0
+   ],
+   "2030": [
+    "The Electric Terrain activated \u0010\u0002Ă\u0000’s Quark Drive!",
+    0
+   ],
+   "2031": [
+    "The Electric Terrain activated the wild \u0010\u0002Ă\u0000’s\nQuark Drive!",
+    0
+   ],
+   "2032": [
+    "The Electric Terrain activated the opposing \u0010\u0002Ă\u0000’s\nQuark Drive!",
+    0
+   ],
+   "2033": [
+    "The Electric Terrain activated Quark Drive for\n\u0010\u0002Ā\n’s\n\u0010\u0002Ă\u0000!",
+    0
+   ],
+   "2034": [
+    "\u0010\u0002Ă\u0000 used its Booster Energy to activate its Quark Drive!",
+    0
+   ],
+   "2035": [
+    "The wild \u0010\u0002Ă\u0000 used its Booster Energy to activate its\nQuark Drive!",
+    0
+   ],
+   "2036": [
+    "The opposing \u0010\u0002Ă\u0000 used its Booster Energy to\nactivate\nits\nQuark Drive!",
+    0
+   ],
+   "2037": [
+    "\u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 used its Booster Energy\nto\nactivate\nits\nQuark Drive!",
+    0
+   ],
+   "2038": [
+    "The effects of \u0010\u0002Ă\u0000’s Protosynthesis wore off!",
+    0
+   ],
+   "2039": [
+    "The effects of the wild \u0010\u0002Ă\u0000’s Protosynthesis wore off!",
+    0
+   ],
+   "2040": [
+    "The effects of the opposing \u0010\u0002Ă\u0000’s\nProtosynthesis\nwore off!",
+    0
+   ],
+   "2041": [
+    "The effects of Protosynthesis wore off for\n\u0010\u0002Ā\n’s\n\u0010\u0002Ă\u0000!",
+    0
+   ],
+   "2042": [
+    "The effects of \u0010\u0002Ă\u0000’s Quark Drive wore off!",
+    0
+   ],
+   "2043": [
+    "The effects of the wild \u0010\u0002Ă\u0000’s Quark Drive wore off!",
+    0
+   ],
+   "2044": [
+    "The effects of the opposing \u0010\u0002Ă\u0000’s Quark Drive wore off!",
+    0
+   ],
+   "2045": [
+    "The effects of Quark Drive wore off for\n\u0010\u0002Ā\n’s\n\u0010\u0002Ă\u0000!",
+    0
+   ],
+   "2046": [
+    "\u0010\u0002Ă\u0000’s Attack was heightened!",
+    0
+   ],
+   "2047": [
+    "The wild \u0010\u0002Ă\u0000’s Attack was heightened!",
+    0
+   ],
+   "2048": [
+    "The opposing \u0010\u0002Ă\u0000’s Attack was heightened!",
+    0
+   ],
+   "2049": [
+    "The Attack of \u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 was\nheightened!",
+    0
+   ],
+   "2050": [
+    "\u0010\u0002Ă\u0000’s Defense was heightened!",
+    0
+   ],
+   "2051": [
+    "The wild \u0010\u0002Ă\u0000’s Defense was heightened!",
+    0
+   ],
+   "2052": [
+    "The opposing \u0010\u0002Ă\u0000’s Defense was heightened!",
+    0
+   ],
+   "2053": [
+    "The Defense of \u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 was\nheightened!",
+    0
+   ],
+   "2054": [
+    "\u0010\u0002Ă\u0000’s Sp. Atk was heightened!",
+    0
+   ],
+   "2055": [
+    "The wild \u0010\u0002Ă\u0000’s Sp. Atk was heightened!",
+    0
+   ],
+   "2056": [
+    "The opposing \u0010\u0002Ă\u0000’s Sp. Atk was heightened!",
+    0
+   ],
+   "2057": [
+    "The Sp. Atk of \u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 was\nheightened!",
+    0
+   ],
+   "2058": [
+    "\u0010\u0002Ă\u0000’s Sp. Def was heightened!",
+    0
+   ],
+   "2059": [
+    "The wild \u0010\u0002Ă\u0000’s Sp. Def was heightened!",
+    0
+   ],
+   "2060": [
+    "The opposing \u0010\u0002Ă\u0000’s Sp. Def was heightened!",
+    0
+   ],
+   "2061": [
+    "The Sp. Def of \u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 was\nheightened!",
+    0
+   ],
+   "2062": [
+    "\u0010\u0002Ă\u0000’s Speed was heightened!",
+    0
+   ],
+   "2063": [
+    "The wild \u0010\u0002Ă\u0000’s Speed was heightened!",
+    0
+   ],
+   "2064": [
+    "The opposing \u0010\u0002Ă\u0000’s Speed was heightened!",
+    0
+   ],
+   "2065": [
+    "The Speed of \u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 was\nheightened!",
+    0
+   ],
+   "2066": [
+    "\u0010\u0002Ă\u0000 is going all out for this attack!",
+    0
+   ],
+   "2067": [
+    "Being hit by \u0010\u0002ć\u0001\ncharged \u0010\u0002Ă\u0000 with power!",
+    0
+   ],
+   "2068": [
+    "Being hit by \u0010\u0002ć\u0001 charged\nthe wild \u0010\u0002Ă\u0000 with power!",
+    0
+   ],
+   "2069": [
+    "Being hit by \u0010\u0002ć\u0001 charged\nthe opposing \u0010\u0002Ă\u0000 with power!",
+    0
+   ],
+   "2070": [
+    "Being hit by \u0010\u0002ć\u0001 charged\n\u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 with power!",
+    0
+   ],
+   "2071": [
+    "\u0010\u0002Ă\u0000 underwent a heroic transformation!",
+    0
+   ],
+   "2072": [
+    "The wild \u0010\u0002Ă\u0000 underwent\na heroic transformation!",
+    0
+   ],
+   "2073": [
+    "The opposing \u0010\u0002Ă\u0000 underwent\na heroic transformation!",
+    0
+   ],
+   "2074": [
+    "\u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 underwent\na heroic transformation!",
+    0
+   ],
+   "2075": [
+    "\u0010\u0002Ă\u0000 was swallowed by \u0010\u0002Ă\u0001\nand became \u0010\u0002Ă\u0001’s commander!",
+    0
+   ],
+   "2076": [
+    "The wild \u0010\u0002Ă\u0000 was swallowed by\n\u0010\u0002Ă\u0001 and became \u0010\u0002Ă\u0001’s commander!",
+    0
+   ],
+   "2077": [
+    "The opposing \u0010\u0002Ă\u0000 was swallowed by\n\u0010\u0002Ă\u0001 and became \u0010\u0002Ă\u0001’s commander!",
+    0
+   ],
+   "2078": [
+    "\u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 was swallowed by\n\u0010\u0002Ă\u0001 and became \u0010\u0002Ă\u0001’s commander!",
+    0
+   ],
+   "2079": [
+    "\u0010\u0002Ă\u0000’s Vessel of Ruin weakened the\nSp. Atk of all surrounding Pokémon!",
+    0
+   ],
+   "2080": [
+    "The wild \u0010\u0002Ă\u0000’s Vessel of Ruin weakened\nthe Sp. Atk of all surrounding Pokémon!",
+    0
+   ],
+   "2081": [
+    "The opposing \u0010\u0002Ă\u0000’s Vessel of Ruin\nweakened the Sp. Atk of\nall surrounding Pokémon!",
+    0
+   ],
+   "2082": [
+    "The Vessel of Ruin possessed by \u0010\u0002Ā\n’s\n\u0010\u0002Ă\u0000 weakened the Sp. Atk\nof all surrounding Pokémon!",
+    0
+   ],
+   "2083": [
+    "\u0010\u0002Ă\u0000’s Sword of Ruin weakened the\nDefense of all surrounding Pokémon!",
+    0
+   ],
+   "2084": [
+    "The wild \u0010\u0002Ă\u0000’s Sword of Ruin weakened\nthe Defense of all surrounding Pokémon!",
+    0
+   ],
+   "2085": [
+    "The opposing \u0010\u0002Ă\u0000’s Sword of Ruin\nweakened the Defense of\nall surrounding Pokémon!",
+    0
+   ],
+   "2086": [
+    "The Sword of Ruin possessed by \u0010\u0002Ā\n’s\n\u0010\u0002Ă\u0000 weakened the Defense\nof all surrounding Pokémon!",
+    0
+   ],
+   "2087": [
+    "\u0010\u0002Ă\u0000’s Tablets of Ruin weakened\nthe Attack of all surrounding Pokémon!",
+    0
+   ],
+   "2088": [
+    "The wild \u0010\u0002Ă\u0000’s Tablets of Ruin weakened\nthe Attack of all surrounding Pokémon!",
+    0
+   ],
+   "2089": [
+    "The opposing \u0010\u0002Ă\u0000’s Tablets of Ruin\nweakened the Attack of\nall surrounding Pokémon!",
+    0
+   ],
+   "2090": [
+    "The Tablets of Ruin possessed by \u0010\u0002Ā\n’s\n\u0010\u0002Ă\u0000 weakened the Attack\nof all surrounding Pokémon!",
+    0
+   ],
+   "2091": [
+    "\u0010\u0002Ă\u0000’s Beads of Ruin weakened the\nSp. Def of all surrounding Pokémon!",
+    0
+   ],
+   "2092": [
+    "The wild \u0010\u0002Ă\u0000’s Beads of Ruin weakened\nthe Sp. Def of all surrounding Pokémon!",
+    0
+   ],
+   "2093": [
+    "The opposing \u0010\u0002Ă\u0000’s Beads of Ruin\nweakened the Sp. Def of\nall surrounding Pokémon!",
+    0
+   ],
+   "2094": [
+    "The Beads of Ruin possessed by \u0010\u0002Ā\n’s\n\u0010\u0002Ă\u0000 weakened the Sp. Def\nof all surrounding Pokémon!",
+    0
+   ],
+   "2095": [
+    "\u0010\u0002Ă\u0000 gained strength from the fallen!",
+    0
+   ],
+   "2096": [
+    "The wild \u0010\u0002Ă\u0000 gained\nstrength from the fallen!",
+    0
+   ],
+   "2097": [
+    "The opposing \u0010\u0002Ă\u0000 gained\nstrength from the fallen!",
+    0
+   ],
+   "2098": [
+    "\u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 gained\nstrength from the fallen!",
+    0
+   ],
+   "2099": [
+    "\u0010\u0002Ă\u0000 turned the sunlight harsh,\nsending its ancient pulse into a frenzy!",
+    0
+   ],
+   "2100": [
+    "The wild \u0010\u0002Ă\u0000 turned the sunlight harsh,\nsending its ancient pulse into a frenzy!",
+    0
+   ],
+   "2101": [
+    "The opposing \u0010\u0002Ă\u0000 turned the sunlight\nharsh, sending its ancient\npulse into a frenzy!",
+    0
+   ],
+   "2102": [
+    "\u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 turned the sunlight\nharsh, sending its ancient\npulse into a frenzy!",
+    0
+   ],
+   "2103": [
+    "\u0010\u0002Ă\u0000 basked in the sunlight,\nsending its ancient pulse into a frenzy!",
+    0
+   ],
+   "2104": [
+    "The wild \u0010\u0002Ă\u0000 basked in the sunlight,\nsending its ancient pulse into a frenzy!",
+    0
+   ],
+   "2105": [
+    "The opposing \u0010\u0002Ă\u0000 basked in the\nsunlight, sending its ancient\npulse into a frenzy!",
+    0
+   ],
+   "2106": [
+    "\u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 basked in the\nsunlight, sending its ancient\npulse into a frenzy!",
+    0
+   ],
+   "2107": [
+    "\u0010\u0002Ă\u0000 turned the ground into Electric\nTerrain, energizing its futuristic engine!",
+    0
+   ],
+   "2108": [
+    "The wild \u0010\u0002Ă\u0000 turned the ground into\nElectric Terrain, energizing\nits futuristic engine!",
+    0
+   ],
+   "2109": [
+    "The opposing \u0010\u0002Ă\u0000 turned the ground into\nElectric Terrain, energizing\nits futuristic engine!",
+    0
+   ],
+   "2110": [
+    "\u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 turned the ground into\nElectric Terrain, energizing\nits futuristic engine!",
+    0
+   ],
+   "2111": [
+    "\u0010\u0002Ă\u0000 used the Electric Terrain\nto energize its futuristic engine!",
+    0
+   ],
+   "2112": [
+    "The wild \u0010\u0002Ă\u0000 used the Electric\nTerrain to energize its futuristic engine!",
+    0
+   ],
+   "2113": [
+    "The opposing \u0010\u0002Ă\u0000 used the Electric\nTerrain to energize its futuristic engine!",
+    0
+   ],
+   "2114": [
+    "\u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 used the Electric\nTerrain to energize its futuristic engine!",
+    0
+   ],
+   "2115": [
+    "\u0010\u0002Ă\u0001 drank down all the\nmatcha that \u0010\u0002Ă\u0000 made!",
+    0
+   ],
+   "2116": [
+    "\u0010\u0002Ă\u0001 drank down all the matcha\nthat the wild \u0010\u0002Ă\u0000 made!",
+    0
+   ],
+   "2117": [
+    "\u0010\u0002Ă\u0001 drank down all the matcha\nthat the opposing \u0010\u0002Ă\u0000 made!",
+    0
+   ],
+   "2118": [
+    "\u0010\u0002Ă\u0001 drank down all the matcha\nthat the \u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 made!",
+    0
+   ],
+   "2119": [
+    "\u0010\u0002Ă\u0000 got covered in sticky candy syrup!",
+    0
+   ],
+   "2120": [
+    "The wild \u0010\u0002Ă\u0000 got covered\nin sticky candy syrup!",
+    0
+   ],
+   "2121": [
+    "The opposing \u0010\u0002Ă\u0000 got\ncovered in sticky candy syrup!",
+    0
+   ],
+   "2122": [
+    "\u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 got\ncovered in sticky candy syrup!",
+    0
+   ],
+   "2123": [
+    "A supersweet aroma is wafting from\nthe syrup covering \u0010\u0002Ă\u0000!",
+    0
+   ],
+   "2124": [
+    "A supersweet aroma is wafting from the\nsyrup covering the wild \u0010\u0002Ă\u0000!",
+    0
+   ],
+   "2125": [
+    "A supersweet aroma is wafting from the\nsyrup covering the opposing \u0010\u0002Ă\u0000!",
+    0
+   ],
+   "2126": [
+    "A supersweet aroma is wafting from the\nsyrup covering \u0010\u0002Ā\n’s \u0010\u0002Ă\u0000!",
+    0
+   ],
+   "2127": [
+    "\u0010\u0002Ă\u0000 made its shell gleam!\nIt’s distorting type matchups!",
+    0
+   ],
+   "2128": [
+    "The wild \u0010\u0002Ă\u0000 made its shell\ngleam! It’s distorting type matchups!",
+    0
+   ],
+   "2129": [
+    "The opposing \u0010\u0002Ă\u0000 made its shell\ngleam! It’s distorting type matchups!",
+    0
+   ],
+   "2130": [
+    "\u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 made its shell\ngleam! It’s distorting type matchups!",
+    0
+   ]
+  }
+ },
+ "16": {
+  "align": true,
+  "changes": {
+   "158": [
+    "Salt Cure",
+    0
+   ],
+   "159": [
+    "This Pokémon loses HP each turn.\nWater and Steel types lose more.",
+    0
+   ],
+   "160": [
+    "Syrup Bomb",
+    0
+   ],
+   "161": [
+    "This Pokémon’s Speed falls at the\nend of each turn.",
+    0
+   ],
+   "162": [
+    "Tar Shot",
+    0
+   ],
+   "163": [
+    "Fire-type moves deal more damage\nto this Pokémon.",
+    0
+   ],
+   "164": [
+    "Octolock",
+    0
+   ],
+   "165": [
+    "This Pokémon can’t escape. Its\nDefense and Sp. Def fall each turn.",
+    0
+   ],
+   "166": [
+    "No Retreat",
+    0
+   ],
+   "167": [
+    "This Pokémon raised its stats\nbut can no longer escape.",
+    0
+   ],
+   "168": [
+    "Protosynthesis",
+    0
+   ],
+   "169": [
+    "This Pokémon’s Attack is boosted.",
+    0
+   ],
+   "170": [
+    "Protosynthesis",
+    0
+   ],
+   "171": [
+    "This Pokémon’s Defense is boosted.",
+    0
+   ],
+   "172": [
+    "Protosynthesis",
+    0
+   ],
+   "173": [
+    "This Pokémon’s Sp. Atk is boosted.",
+    0
+   ],
+   "174": [
+    "Protosynthesis",
+    0
+   ],
+   "175": [
+    "This Pokémon’s Sp. Def is boosted.",
+    0
+   ],
+   "176": [
+    "Protosynthesis",
+    0
+   ],
+   "177": [
+    "This Pokémon’s Speed is boosted.",
+    0
+   ],
+   "178": [
+    "Quark Drive",
+    0
+   ],
+   "179": [
+    "This Pokémon’s Attack is boosted.",
+    0
+   ],
+   "180": [
+    "Quark Drive",
+    0
+   ],
+   "181": [
+    "This Pokémon’s Defense is boosted.",
+    0
+   ],
+   "182": [
+    "Quark Drive",
+    0
+   ],
+   "183": [
+    "This Pokémon’s Sp. Atk is boosted.",
+    0
+   ],
+   "184": [
+    "Quark Drive",
+    0
+   ],
+   "185": [
+    "This Pokémon’s Sp. Def is boosted.",
+    0
+   ],
+   "186": [
+    "Quark Drive",
+    0
+   ],
+   "187": [
+    "This Pokémon’s Speed is boosted.",
+    0
+   ],
+   "188": [
+    "Glaive Rush",
+    0
+   ],
+   "189": [
+    "Attacks against this Pokémon won’t\nmiss and deal double damage.",
+    0
+   ],
+   "190": [
+    "Cud Chew",
+    0
+   ],
+   "191": [
+    "This Pokémon will eat its Berry\nagain at the end of the turn.",
+    0
+   ],
+   "192": [
+    "Wind Power",
+    0
+   ],
+   "193": [
+    "This Pokémon’s next Electric-type\nmove has double power.",
+    0
+   ],
+   "194": [
+    "Electromorphosis",
+    0
+   ],
+   "195": [
+    "This Pokémon’s next Electric-type\nmove has double power.",
+    0
+   ],
+   "196": [
+    "Gigaton Hammer",
+    0
+   ],
+   "197": [
+    "This Pokémon can’t use Gigaton\nHammer twice in a row.",
+    0
+   ],
+   "198": [
+    "Blood Moon",
+    0
+   ],
+   "199": [
+    "This Pokémon can’t use Blood Moon\ntwice in a row.",
+    0
+   ]
+  }
+ },
+ "17": {
+  "align": true,
+  "changes": {
+   "34": [
+    "Hit \u0010\u0002ȁ\u0000 time\u0010\u0003ᄁ\u0000Ās!",
+    0
+   ],
+   "375": [
+    "It’s teatime! Everyone dug in to their Berries!",
+    4
+   ],
+   "376": [
+    "Tidying up complete!",
+    0
+   ],
+   "377": [
+    "Poison spikes were scattered on the ground all around your team!",
+    0
+   ],
+   "378": [
+    "Poison spikes were scattered on the ground all around the opposing team!",
+    0
+   ],
+   "379": [
+    "Neither Pokémon can run away!",
+    0
+   ]
+  }
+ },
+ "39": {
+  "align": true,
+  "changes": {
+   "505": [
+    "One of a variety of mysterious Mega Stones. A Golurk\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "506": [
+    "One of a variety of mysterious Mega Stones. A\nCrabominable holding this stone will be able to\nMega Evolve during battle.",
+    4
+   ],
+   "507": [
+    "One of a variety of mysterious Mega Stones. A Golisopod\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "508": [
+    "One of a variety of mysterious Mega Stones. A Zeraora\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "509": [
+    "One of a variety of mysterious Mega Stones. A Scovillain\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "510": [
+    "One of a variety of mysterious Mega Stones. A Baxcalibur\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "511": [
+    "One of a variety of mysterious Mega Stones. A Glimmora\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "512": [
+    "One of a variety of mysterious Mega Stones. An Absol\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "513": [
+    "One of a variety of mysterious Mega Stones. A Garchomp\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "514": [
+    "One of a variety of mysterious Mega Stones. A Lucario\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "515": [
+    "One of a variety of mysterious Mega Stones. A Greninja\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "516": [
+    "One of a variety of mysterious Mega Stones. A special\nFloette holding this stone will be able to Mega Evolve\nduring battle.",
+    4
+   ],
+   "517": [
+    "One of a variety of mysterious Mega Stones. When in\nComplete Forme and holding this stone, Zygarde will\nbe able to Mega Evolve during battle.",
+    4
+   ],
+   "518": [
+    "One of a variety of mysterious Mega Stones. A Meowstic\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "519": [
+    "One of a variety of mysterious Mega Stones. A Magearna\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "520": [
+    "One of a variety of mysterious Mega Stones. A Tatsugiri\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "960": [
+    "An item to be held by Pokémon with certain Abilities.\nThe energy that fills this capsule boosts the strength of\nthe Pokémon.",
+    4
+   ],
+   "961": [
+    "A local crystal to be held by Eternatus.\nIt enables its Eternamax transformation\nonce per battle.",
+    0
+   ],
+   "962": [
+    "A local crystal to be held by Terapagos.\nIt enables its Terastal and Stellar\ntransformations.",
+    0
+   ],
+   "963": [
+    "It is said that a hero used this sword to halt a terrible\ndisaster in ancient times. But it’s grown rusty and worn.",
+    4
+   ],
+   "964": [
+    "It is said that a hero used this shield to halt a terrible\ndisaster in ancient times. But it’s grown rusty and worn.",
+    4
+   ],
+   "965": [
+    "Cords that shine when you hold them up to the light.\nThe people of old times presented these to the King of\nBountiful Harvests to express their gratitude.",
+    0
+   ],
+   "966": [
+    "An item to be held by Dialga. This large, glowing gem\nwells with power and allows the Pokémon to change\nform.",
+    4
+   ],
+   "967": [
+    "An item to be held by Palkia. This large, glowing orb\nwells with power and allows the Pokémon to change\nform.",
+    4
+   ],
+   "968": [
+    "An item to be held by Ogerpon. This carved wooden\nmask is adorned with crystals and allows Ogerpon to\nwield the Water type during battle.",
+    4
+   ],
+   "969": [
+    "An item to be held by Ogerpon. This carved wooden\nmask is adorned with crystals and allows Ogerpon to\nwield the Fire type during battle.",
+    4
+   ],
+   "970": [
+    "An item to be held by Ogerpon. This carved wooden\nmask is adorned with crystals and allows Ogerpon to\nwield the Rock type during battle.",
+    4
+   ],
+   "971": [
+    "A cuff made from woven-together Galarica Twigs.\nGiving it to a Galarian Slowpoke makes the Pokémon\nvery happy.",
+    4
+   ],
+   "972": [
+    "A wreath made from woven-together Galarica Twigs.\nPlacing it on the head of a Galarian Slowpoke makes the\nPokémon very happy.",
+    4
+   ],
+   "973": [
+    "A peculiar apple that can make a certain species of\nPokémon evolve. It’s exceptionally tart.",
+    4
+   ],
+   "974": [
+    "A peculiar apple that can make a certain species of\nPokémon evolve. It’s exceptionally sweet.",
+    4
+   ],
+   "975": [
+    "A peculiar teapot that can make a certain species of\nPokémon evolve. It may be cracked, but tea poured\nfrom it is delicious.",
+    4
+   ],
+   "976": [
+    "A peculiar teapot that can make a certain species of\nPokémon evolve. It may be chipped, but tea poured\nfrom it is delicious.",
+    4
+   ],
+   "977": [
+    "A strawberry-shaped sweet. When a Milcery holds this,\nit spins around happily.",
+    4
+   ],
+   "978": [
+    "A berry-shaped sweet. When a Milcery holds this,\nit spins around happily.",
+    4
+   ],
+   "979": [
+    "A heart-shaped sweet. When a Milcery holds this,\nit spins around happily.",
+    4
+   ],
+   "980": [
+    "A star-shaped sweet. When a Milcery holds this, it spins\naround happily.",
+    4
+   ],
+   "981": [
+    "A clover-shaped sweet. When a Milcery holds this,\nit spins around happily.",
+    4
+   ],
+   "982": [
+    "A flower-shaped sweet. When a Milcery holds this,\nit spins around happily.",
+    4
+   ],
+   "983": [
+    "A ribbon-shaped sweet. When a Milcery holds this,\nit spins around happily.",
+    4
+   ],
+   "984": [
+    "A peculiar scroll that can make a certain species of\nPokémon evolve. Written upon it are the true secrets of\nthe path of darkness.",
+    4
+   ],
+   "985": [
+    "A peculiar scroll that can make a certain species of\nPokémon evolve. Written upon it are the true secrets of\nthe path of water.",
+    4
+   ],
+   "986": [
+    "A glassy black stone that produces a sharp cutting\nedge when split. It’s loved by a certain Pokémon.",
+    4
+   ],
+   "987": [
+    "A block of muddy material that can be used as fuel for\nburning when it is dried. It’s loved by a certain Pokémon.",
+    4
+   ],
+   "988": [
+    "A peculiar set of armor that can make a certain species\nof Pokémon evolve. Auspicious wishes live within it.",
+    4
+   ],
+   "989": [
+    "A peculiar set of armor that can make a certain species\nof Pokémon evolve. Malicious will lurks within it.",
+    4
+   ],
+   "990": [
+    "A shard of what appears to be an old blade of some\nsort. It is held only by Bisharp that head up a group\nof Pawniard.",
+    4
+   ],
+   "991": [
+    "A peculiar apple that can make a certain species of\nPokémon evolve. It’s exceptionally syrupy.",
+    4
+   ],
+   "992": [
+    "A peculiar teacup that can make a certain species of\nPokémon evolve. It may be cracked, but tea drunk\nfrom it is delicious.",
+    4
+   ],
+   "993": [
+    "A peculiar teacup that can make a certain species of\nPokémon evolve. It may be chipped, but tea drunk\nfrom it is delicious.",
+    4
+   ],
+   "994": [
+    "Material accidentally dropped by a Pokémon. It seems\nthat Gimmighoul treasure and hoard these.",
+    0
+   ],
+   "995": [
+    "One of a variety of mysterious Mega Stones. A Raichu\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "996": [
+    "One of a variety of mysterious Mega Stones. A Raichu\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "997": [
+    "One of a variety of mysterious Mega Stones. A Clefable\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "998": [
+    "One of a variety of mysterious Mega Stones. A Victreebel\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "999": [
+    "One of a variety of mysterious Mega Stones. A Starmie\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "1000": [
+    "One of a variety of mysterious Mega Stones. A Dragonite\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "1001": [
+    "One of a variety of mysterious Mega Stones. A\nMeganium holding this stone will be able to Mega Evolve\nduring battle.",
+    4
+   ],
+   "1002": [
+    "One of a variety of mysterious Mega Stones. A Feraligatr\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "1003": [
+    "One of a variety of mysterious Mega Stones. A Skarmory\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "1004": [
+    "One of a variety of mysterious Mega Stones. A Froslass\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "1005": [
+    "One of a variety of mysterious Mega Stones. An Emboar\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "1006": [
+    "One of a variety of mysterious Mega Stones. An Excadrill\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "1007": [
+    "One of a variety of mysterious Mega Stones. A Scolipede\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "1008": [
+    "One of a variety of mysterious Mega Stones. A Scrafty\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "1009": [
+    "One of a variety of mysterious Mega Stones. An\nEelektross holding this stone will be able to Mega Evolve\nduring battle.",
+    4
+   ],
+   "1010": [
+    "One of a variety of mysterious Mega Stones. A\nChandelure holding this stone will be able to Mega\nEvolve during battle.",
+    4
+   ],
+   "1011": [
+    "One of a variety of mysterious Mega Stones. A\nChesnaught holding this stone will be able to Mega\nEvolve during battle.",
+    4
+   ],
+   "1012": [
+    "One of a variety of mysterious Mega Stones. A Delphox\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "1013": [
+    "One of a variety of mysterious Mega Stones. A Pyroar\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "1014": [
+    "One of a variety of mysterious Mega Stones. A Malamar\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "1015": [
+    "One of a variety of mysterious Mega Stones. A Barbaracle\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "1016": [
+    "One of a variety of mysterious Mega Stones. A Dragalge\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "1017": [
+    "One of a variety of mysterious Mega Stones. A Hawlucha\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "1018": [
+    "One of a variety of mysterious Mega Stones. A Drampa\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "1019": [
+    "One of a variety of mysterious Mega Stones. A Falinks\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "1020": [
+    "One of a variety of mysterious Mega Stones. A Chimecho\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "1021": [
+    "One of a variety of mysterious Mega Stones. A Staraptor\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "1022": [
+    "One of a variety of mysterious Mega Stones. A Heatran\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ],
+   "1023": [
+    "One of a variety of mysterious Mega Stones. A Darkrai\nholding this stone will be able to Mega Evolve during\nbattle.",
+    4
+   ]
+  }
+ },
+ "40": {
+  "align": true,
+  "changes": {
+   "505": [
+    "Golurkite",
+    0
+   ],
+   "506": [
+    "Crabominite",
+    0
+   ],
+   "507": [
+    "Golisopite",
+    0
+   ],
+   "508": [
+    "Zeraorite",
+    0
+   ],
+   "509": [
+    "Scovillainite",
+    0
+   ],
+   "510": [
+    "Baxcalibrite",
+    0
+   ],
+   "511": [
+    "Glimmoranite",
+    0
+   ],
+   "512": [
+    "Absolite Z",
+    4
+   ],
+   "513": [
+    "Garchompite Z",
+    0
+   ],
+   "514": [
+    "Lucarionite Z",
+    0
+   ],
+   "515": [
+    "Greninjite",
+    0
+   ],
+   "516": [
+    "Floettite",
+    0
+   ],
+   "517": [
+    "Zygardite",
+    0
+   ],
+   "518": [
+    "Meowsticite",
+    0
+   ],
+   "519": [
+    "Magearnite",
+    0
+   ],
+   "520": [
+    "Tatsugirinite",
+    0
+   ],
+   "960": [
+    "Booster Energy",
+    32
+   ],
+   "961": [
+    "Eternatusite",
+    0
+   ],
+   "962": [
+    "Tera Crystal",
+    0
+   ],
+   "963": [
+    "Rusted Sword",
+    0
+   ],
+   "964": [
+    "Rusted Shield",
+    0
+   ],
+   "965": [
+    "Reins of Unity",
+    64
+   ],
+   "966": [
+    "Adamant Crystal",
+    4
+   ],
+   "967": [
+    "Lustrous Globe",
+    0
+   ],
+   "968": [
+    "Wellspring Mask",
+    0
+   ],
+   "969": [
+    "Hearthflame Mask",
+    0
+   ],
+   "970": [
+    "Cornerstone Mask",
+    0
+   ],
+   "971": [
+    "Galarica Cuff",
+    0
+   ],
+   "972": [
+    "Galarica Wreath",
+    0
+   ],
+   "973": [
+    "Tart Apple",
+    0
+   ],
+   "974": [
+    "Sweet Apple",
+    0
+   ],
+   "975": [
+    "Cracked Pot",
+    0
+   ],
+   "976": [
+    "Chipped Pot",
+    0
+   ],
+   "977": [
+    "Strawberry Sweet",
+    0
+   ],
+   "978": [
+    "Berry Sweet",
+    0
+   ],
+   "979": [
+    "Love Sweet",
+    0
+   ],
+   "980": [
+    "Star Sweet",
+    0
+   ],
+   "981": [
+    "Clover Sweet",
+    0
+   ],
+   "982": [
+    "Flower Sweet",
+    0
+   ],
+   "983": [
+    "Ribbon Sweet",
+    0
+   ],
+   "984": [
+    "Scroll of Darkness",
+    0
+   ],
+   "985": [
+    "Scroll of Waters",
+    0
+   ],
+   "986": [
+    "Black Augurite",
+    0
+   ],
+   "987": [
+    "Peat Block",
+    0
+   ],
+   "988": [
+    "Auspicious Armor",
+    36
+   ],
+   "989": [
+    "Malicious Armor",
+    32
+   ],
+   "990": [
+    "Leader’s Crest",
+    0
+   ],
+   "991": [
+    "Syrupy Apple",
+    0
+   ],
+   "992": [
+    "Unremarkable Teacup",
+    4
+   ],
+   "993": [
+    "Masterpiece Teacup",
+    0
+   ],
+   "994": [
+    "Gimmighoul Coin",
+    0
+   ],
+   "995": [
+    "Raichunite X",
+    0
+   ],
+   "996": [
+    "Raichunite Y",
+    0
+   ],
+   "997": [
+    "Clefablite",
+    0
+   ],
+   "998": [
+    "Victreebelite",
+    0
+   ],
+   "999": [
+    "Starminite",
+    0
+   ],
+   "1000": [
+    "Dragoninite",
+    0
+   ],
+   "1001": [
+    "Meganiumite",
+    0
+   ],
+   "1002": [
+    "Feraligite",
+    0
+   ],
+   "1003": [
+    "Skarmorite",
+    0
+   ],
+   "1004": [
+    "Froslassite",
+    0
+   ],
+   "1005": [
+    "Emboarite",
+    4
+   ],
+   "1006": [
+    "Excadrite",
+    4
+   ],
+   "1007": [
+    "Scolipite",
+    0
+   ],
+   "1008": [
+    "Scraftinite",
+    0
+   ],
+   "1009": [
+    "Eelektrossite",
+    4
+   ],
+   "1010": [
+    "Chandelurite",
+    0
+   ],
+   "1011": [
+    "Chesnaughtite",
+    0
+   ],
+   "1012": [
+    "Delphoxite",
+    0
+   ],
+   "1013": [
+    "Pyroarite",
+    0
+   ],
+   "1014": [
+    "Malamarite",
+    0
+   ],
+   "1015": [
+    "Barbaracite",
+    0
+   ],
+   "1016": [
+    "Dragalgite",
+    0
+   ],
+   "1017": [
+    "Hawluchanite",
+    0
+   ],
+   "1018": [
+    "Drampanite",
+    0
+   ],
+   "1019": [
+    "Falinksite",
+    0
+   ],
+   "1020": [
+    "Chimechite",
+    0
+   ],
+   "1021": [
+    "Staraptite",
+    0
+   ],
+   "1022": [
+    "Heatranite",
+    0
+   ],
+   "1023": [
+    "Darkranite",
+    0
+   ]
+  }
+ },
+ "41": {
+  "align": true,
+  "changes": {
+   "505": [
+    "Golurkites",
+    0
+   ],
+   "506": [
+    "Crabominites",
+    0
+   ],
+   "507": [
+    "Golisopites",
+    0
+   ],
+   "508": [
+    "Zeraorites",
+    0
+   ],
+   "509": [
+    "Scovillainites",
+    0
+   ],
+   "510": [
+    "Baxcalibrites",
+    0
+   ],
+   "511": [
+    "Glimmoranites",
+    0
+   ],
+   "512": [
+    "Absolite Zs",
+    4
+   ],
+   "513": [
+    "Garchompite Zs",
+    0
+   ],
+   "514": [
+    "Lucarionite Zs",
+    0
+   ],
+   "515": [
+    "Greninjites",
+    0
+   ],
+   "516": [
+    "Floettites",
+    0
+   ],
+   "517": [
+    "Zygardites",
+    0
+   ],
+   "518": [
+    "Meowsticites",
+    0
+   ],
+   "519": [
+    "Magearnites",
+    0
+   ],
+   "520": [
+    "Tatsugirinites",
+    0
+   ],
+   "960": [
+    "Booster Energy",
+    0
+   ],
+   "961": [
+    "Eternatusites",
+    0
+   ],
+   "962": [
+    "Tera Crystals",
+    0
+   ],
+   "963": [
+    "Rusted Swords",
+    0
+   ],
+   "964": [
+    "Rusted Shields",
+    0
+   ],
+   "965": [
+    "Reins of Unity",
+    64
+   ],
+   "966": [
+    "Adamant Crystals",
+    4
+   ],
+   "967": [
+    "Lustrous Globes",
+    0
+   ],
+   "968": [
+    "Wellspring Masks",
+    0
+   ],
+   "969": [
+    "Hearthflame Masks",
+    0
+   ],
+   "970": [
+    "Cornerstone Masks",
+    0
+   ],
+   "971": [
+    "Galarica Cuffs",
+    0
+   ],
+   "972": [
+    "Galarica Wreaths",
+    0
+   ],
+   "973": [
+    "Tart Apples",
+    0
+   ],
+   "974": [
+    "Sweet Apples",
+    0
+   ],
+   "975": [
+    "Cracked Pots",
+    0
+   ],
+   "976": [
+    "Chipped Pots",
+    0
+   ],
+   "977": [
+    "Strawberry Sweets",
+    0
+   ],
+   "978": [
+    "Berry Sweets",
+    0
+   ],
+   "979": [
+    "Love Sweets",
+    0
+   ],
+   "980": [
+    "Star Sweets",
+    0
+   ],
+   "981": [
+    "Clover Sweets",
+    0
+   ],
+   "982": [
+    "Flower Sweets",
+    0
+   ],
+   "983": [
+    "Ribbon Sweets",
+    0
+   ],
+   "984": [
+    "Scrolls of Darkness",
+    0
+   ],
+   "985": [
+    "Scrolls of Waters",
+    0
+   ],
+   "986": [
+    "Black Augurites",
+    0
+   ],
+   "987": [
+    "Peat Blocks",
+    0
+   ],
+   "988": [
+    "Auspicious Armors",
+    36
+   ],
+   "989": [
+    "Malicious Armors",
+    32
+   ],
+   "990": [
+    "Leader’s Crests",
+    0
+   ],
+   "991": [
+    "Syrupy Apples",
+    0
+   ],
+   "992": [
+    "Unremarkable Teacups",
+    4
+   ],
+   "993": [
+    "Masterpiece Teacups",
+    0
+   ],
+   "994": [
+    "Gimmighoul Coins",
+    0
+   ],
+   "995": [
+    "Raichunite Xs",
+    0
+   ],
+   "996": [
+    "Raichunite Ys",
+    0
+   ],
+   "997": [
+    "Clefablites",
+    0
+   ],
+   "998": [
+    "Victreebelites",
+    0
+   ],
+   "999": [
+    "Starminites",
+    0
+   ],
+   "1000": [
+    "Dragoninites",
+    0
+   ],
+   "1001": [
+    "Meganiumites",
+    0
+   ],
+   "1002": [
+    "Feraligites",
+    0
+   ],
+   "1003": [
+    "Skarmorites",
+    0
+   ],
+   "1004": [
+    "Froslassites",
+    0
+   ],
+   "1005": [
+    "Emboarites",
+    4
+   ],
+   "1006": [
+    "Excadrites",
+    4
+   ],
+   "1007": [
+    "Scolipites",
+    0
+   ],
+   "1008": [
+    "Scraftinites",
+    0
+   ],
+   "1009": [
+    "Eelektrossites",
+    4
+   ],
+   "1010": [
+    "Chandelurites",
+    0
+   ],
+   "1011": [
+    "Chesnaughtites",
+    0
+   ],
+   "1012": [
+    "Delphoxites",
+    0
+   ],
+   "1013": [
+    "Pyroarites",
+    0
+   ],
+   "1014": [
+    "Malamarites",
+    0
+   ],
+   "1015": [
+    "Barbaracites",
+    0
+   ],
+   "1016": [
+    "Dragalgites",
+    0
+   ],
+   "1017": [
+    "Hawluchanites",
+    0
+   ],
+   "1018": [
+    "Drampanites",
+    0
+   ],
+   "1019": [
+    "Falinksites",
+    0
+   ],
+   "1020": [
+    "Chimechites",
+    0
+   ],
+   "1021": [
+    "Staraptites",
+    0
+   ],
+   "1022": [
+    "Heatranites",
+    0
+   ],
+   "1023": [
+    "Darkranites",
+    0
+   ]
+  }
+ },
+ "42": {
+  "align": true,
+  "changes": {
+   "505": [
+    "Golurkite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "506": [
+    "Crabominite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "507": [
+    "Golisopite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "508": [
+    "Zeraorite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "509": [
+    "Scovillainite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "510": [
+    "Baxcalibrite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "511": [
+    "Glimmoranite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "512": [
+    "Absolite Z\u0010\u0003ᄁþĀs",
+    4
+   ],
+   "513": [
+    "Garchompite Z\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "514": [
+    "Lucarionite Z\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "515": [
+    "Greninjite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "516": [
+    "Floettite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "517": [
+    "Zygardite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "518": [
+    "Meowsticite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "519": [
+    "Magearnite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "520": [
+    "Tatsugirinite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "960": [
+    "Booster Energy\u0010\u0003ᄁþ\u0000",
+    32
+   ],
+   "961": [
+    "Eternatusite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "962": [
+    "Tera Crystal\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "963": [
+    "Rusted Sword\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "964": [
+    "Rusted Shield\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "965": [
+    "Reins of Unity\u0010\u0003ᄁþ\u0000",
+    64
+   ],
+   "966": [
+    "Adamant Crystal\u0010\u0003ᄁþĀs",
+    4
+   ],
+   "967": [
+    "Lustrous Globe\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "968": [
+    "Wellspring Mask\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "969": [
+    "Hearthflame Mask\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "970": [
+    "Cornerstone Mask\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "971": [
+    "Galarica Cuff\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "972": [
+    "Galarica Wreath\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "973": [
+    "Tart Apple\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "974": [
+    "Sweet Apple\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "975": [
+    "Cracked Pot\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "976": [
+    "Chipped Pot\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "977": [
+    "Strawberry Sweet\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "978": [
+    "Berry Sweet\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "979": [
+    "Love Sweet\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "980": [
+    "Star Sweet\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "981": [
+    "Clover Sweet\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "982": [
+    "Flower Sweet\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "983": [
+    "Ribbon Sweet\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "984": [
+    "Scroll\u0010\u0003ᄁþĀs of Darkness",
+    0
+   ],
+   "985": [
+    "Scroll\u0010\u0003ᄁþĀs of Waters",
+    0
+   ],
+   "986": [
+    "Black Augurite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "987": [
+    "Peat Block\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "988": [
+    "Auspicious Armor\u0010\u0003ᄁþĀs",
+    36
+   ],
+   "989": [
+    "Malicious Armor\u0010\u0003ᄁþĀs",
+    32
+   ],
+   "990": [
+    "Leader’s Crest\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "991": [
+    "Syrupy Apple\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "992": [
+    "Unremarkable Teacup\u0010\u0003ᄁþĀs",
+    4
+   ],
+   "993": [
+    "Masterpiece Teacup\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "994": [
+    "Gimmighoul Coin\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "995": [
+    "Raichunite X\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "996": [
+    "Raichunite Y\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "997": [
+    "Clefablite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "998": [
+    "Victreebelite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "999": [
+    "Starminite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "1000": [
+    "Dragoninite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "1001": [
+    "Meganiumite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "1002": [
+    "Feraligite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "1003": [
+    "Skarmorite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "1004": [
+    "Froslassite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "1005": [
+    "Emboarite\u0010\u0003ᄁþĀs",
+    4
+   ],
+   "1006": [
+    "Excadrite\u0010\u0003ᄁþĀs",
+    4
+   ],
+   "1007": [
+    "Scolipite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "1008": [
+    "Scraftinite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "1009": [
+    "Eelektrossite\u0010\u0003ᄁþĀs",
+    4
+   ],
+   "1010": [
+    "Chandelurite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "1011": [
+    "Chesnaughtite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "1012": [
+    "Delphoxite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "1013": [
+    "Pyroarite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "1014": [
+    "Malamarite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "1015": [
+    "Barbaracite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "1016": [
+    "Dragalgite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "1017": [
+    "Hawluchanite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "1018": [
+    "Drampanite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "1019": [
+    "Falinksite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "1020": [
+    "Chimechite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "1021": [
+    "Staraptite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "1022": [
+    "Heatranite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "1023": [
+    "Darkranite\u0010\u0003ᄁþĀs",
+    0
+   ]
+  }
+ },
+ "60": {
+  "align": true,
+  "changes": {
+   "808": [
+    "Meltan",
+    0
+   ],
+   "809": [
+    "Melmetal",
+    0
+   ],
+   "810": [
+    "Grookey",
+    0
+   ],
+   "811": [
+    "Thwackey",
+    0
+   ],
+   "812": [
+    "Rillaboom",
+    0
+   ],
+   "813": [
+    "Scorbunny",
+    0
+   ],
+   "814": [
+    "Raboot",
+    0
+   ],
+   "815": [
+    "Cinderace",
+    0
+   ],
+   "816": [
+    "Sobble",
+    0
+   ],
+   "817": [
+    "Drizzile",
+    0
+   ],
+   "818": [
+    "Inteleon",
+    0
+   ],
+   "819": [
+    "Skwovet",
+    0
+   ],
+   "820": [
+    "Greedent",
+    0
+   ],
+   "821": [
+    "Rookidee",
+    0
+   ],
+   "822": [
+    "Corvisquire",
+    0
+   ],
+   "823": [
+    "Corviknight",
+    0
+   ],
+   "824": [
+    "Blipbug",
+    0
+   ],
+   "825": [
+    "Dottler",
+    0
+   ],
+   "826": [
+    "Orbeetle",
+    0
+   ],
+   "827": [
+    "Nickit",
+    0
+   ],
+   "828": [
+    "Thievul",
+    0
+   ],
+   "829": [
+    "Gossifleur",
+    0
+   ],
+   "830": [
+    "Eldegoss",
+    0
+   ],
+   "831": [
+    "Wooloo",
+    0
+   ],
+   "832": [
+    "Dubwool",
+    0
+   ],
+   "833": [
+    "Chewtle",
+    0
+   ],
+   "834": [
+    "Drednaw",
+    0
+   ],
+   "835": [
+    "Yamper",
+    0
+   ],
+   "836": [
+    "Boltund",
+    0
+   ],
+   "837": [
+    "Rolycoly",
+    0
+   ],
+   "838": [
+    "Carkol",
+    0
+   ],
+   "839": [
+    "Coalossal",
+    0
+   ],
+   "840": [
+    "Applin",
+    0
+   ],
+   "841": [
+    "Flapple",
+    0
+   ],
+   "842": [
+    "Appletun",
+    0
+   ],
+   "843": [
+    "Silicobra",
+    0
+   ],
+   "844": [
+    "Sandaconda",
+    0
+   ],
+   "845": [
+    "Cramorant",
+    0
+   ],
+   "846": [
+    "Arrokuda",
+    0
+   ],
+   "847": [
+    "Barraskewda",
+    0
+   ],
+   "848": [
+    "Toxel",
+    0
+   ],
+   "849": [
+    "Toxtricity",
+    0
+   ],
+   "850": [
+    "Sizzlipede",
+    0
+   ],
+   "851": [
+    "Centiskorch",
+    0
+   ],
+   "852": [
+    "Clobbopus",
+    0
+   ],
+   "853": [
+    "Grapploct",
+    0
+   ],
+   "854": [
+    "Sinistea",
+    0
+   ],
+   "855": [
+    "Polteageist",
+    0
+   ],
+   "856": [
+    "Hatenna",
+    0
+   ],
+   "857": [
+    "Hattrem",
+    0
+   ],
+   "858": [
+    "Hatterene",
+    0
+   ],
+   "859": [
+    "Impidimp",
+    0
+   ],
+   "860": [
+    "Morgrem",
+    0
+   ],
+   "861": [
+    "Grimmsnarl",
+    0
+   ],
+   "862": [
+    "Obstagoon",
+    0
+   ],
+   "863": [
+    "Perrserker",
+    0
+   ],
+   "864": [
+    "Cursola",
+    0
+   ],
+   "865": [
+    "Sirfetch’d",
+    0
+   ],
+   "866": [
+    "Mr. Rime",
+    0
+   ],
+   "867": [
+    "Runerigus",
+    0
+   ],
+   "868": [
+    "Milcery",
+    0
+   ],
+   "869": [
+    "Alcremie",
+    0
+   ],
+   "870": [
+    "Falinks",
+    0
+   ],
+   "871": [
+    "Pincurchin",
+    0
+   ],
+   "872": [
+    "Snom",
+    0
+   ],
+   "873": [
+    "Frosmoth",
+    0
+   ],
+   "874": [
+    "Stonjourner",
+    0
+   ],
+   "875": [
+    "Eiscue",
+    0
+   ],
+   "876": [
+    "Indeedee",
+    0
+   ],
+   "877": [
+    "Morpeko",
+    0
+   ],
+   "878": [
+    "Cufant",
+    0
+   ],
+   "879": [
+    "Copperajah",
+    0
+   ],
+   "880": [
+    "Dracozolt",
+    0
+   ],
+   "881": [
+    "Arctozolt",
+    0
+   ],
+   "882": [
+    "Dracovish",
+    0
+   ],
+   "883": [
+    "Arctovish",
+    0
+   ],
+   "884": [
+    "Duraludon",
+    0
+   ],
+   "885": [
+    "Dreepy",
+    0
+   ],
+   "886": [
+    "Drakloak",
+    0
+   ],
+   "887": [
+    "Dragapult",
+    0
+   ],
+   "888": [
+    "Zacian",
+    0
+   ],
+   "889": [
+    "Zamazenta",
+    0
+   ],
+   "890": [
+    "Eternatus",
+    0
+   ],
+   "891": [
+    "Kubfu",
+    0
+   ],
+   "892": [
+    "Urshifu",
+    0
+   ],
+   "893": [
+    "Zarude",
+    0
+   ],
+   "894": [
+    "Regieleki",
+    0
+   ],
+   "895": [
+    "Regidrago",
+    0
+   ],
+   "896": [
+    "Glastrier",
+    0
+   ],
+   "897": [
+    "Spectrier",
+    0
+   ],
+   "898": [
+    "Calyrex",
+    0
+   ],
+   "899": [
+    "Wyrdeer",
+    0
+   ],
+   "900": [
+    "Kleavor",
+    0
+   ],
+   "901": [
+    "Ursaluna",
+    0
+   ],
+   "902": [
+    "Basculegion",
+    0
+   ],
+   "903": [
+    "Sneasler",
+    0
+   ],
+   "904": [
+    "Overqwil",
+    0
+   ],
+   "905": [
+    "Enamorus",
+    0
+   ],
+   "906": [
+    "Sprigatito",
+    0
+   ],
+   "907": [
+    "Floragato",
+    0
+   ],
+   "908": [
+    "Meowscarada",
+    0
+   ],
+   "909": [
+    "Fuecoco",
+    0
+   ],
+   "910": [
+    "Crocalor",
+    0
+   ],
+   "911": [
+    "Skeledirge",
+    0
+   ],
+   "912": [
+    "Quaxly",
+    0
+   ],
+   "913": [
+    "Quaxwell",
+    0
+   ],
+   "914": [
+    "Quaquaval",
+    0
+   ],
+   "915": [
+    "Lechonk",
+    0
+   ],
+   "916": [
+    "Oinkologne",
+    0
+   ],
+   "917": [
+    "Tarountula",
+    0
+   ],
+   "918": [
+    "Spidops",
+    0
+   ],
+   "919": [
+    "Nymble",
+    0
+   ],
+   "920": [
+    "Lokix",
+    0
+   ],
+   "921": [
+    "Pawmi",
+    0
+   ],
+   "922": [
+    "Pawmo",
+    0
+   ],
+   "923": [
+    "Pawmot",
+    0
+   ],
+   "924": [
+    "Tandemaus",
+    0
+   ],
+   "925": [
+    "Maushold",
+    0
+   ],
+   "926": [
+    "Fidough",
+    0
+   ],
+   "927": [
+    "Dachsbun",
+    0
+   ],
+   "928": [
+    "Smoliv",
+    0
+   ],
+   "929": [
+    "Dolliv",
+    0
+   ],
+   "930": [
+    "Arboliva",
+    0
+   ],
+   "931": [
+    "Squawkabilly",
+    0
+   ],
+   "932": [
+    "Nacli",
+    0
+   ],
+   "933": [
+    "Naclstack",
+    0
+   ],
+   "934": [
+    "Garganacl",
+    0
+   ],
+   "935": [
+    "Charcadet",
+    0
+   ],
+   "936": [
+    "Armarouge",
+    0
+   ],
+   "937": [
+    "Ceruledge",
+    0
+   ],
+   "938": [
+    "Tadbulb",
+    0
+   ],
+   "939": [
+    "Bellibolt",
+    0
+   ],
+   "940": [
+    "Wattrel",
+    0
+   ],
+   "941": [
+    "Kilowattrel",
+    0
+   ],
+   "942": [
+    "Maschiff",
+    0
+   ],
+   "943": [
+    "Mabosstiff",
+    0
+   ],
+   "944": [
+    "Shroodle",
+    0
+   ],
+   "945": [
+    "Grafaiai",
+    0
+   ],
+   "946": [
+    "Bramblin",
+    0
+   ],
+   "947": [
+    "Brambleghast",
+    0
+   ],
+   "948": [
+    "Toedscool",
+    0
+   ],
+   "949": [
+    "Toedscruel",
+    0
+   ],
+   "950": [
+    "Klawf",
+    0
+   ],
+   "951": [
+    "Capsakid",
+    0
+   ],
+   "952": [
+    "Scovillain",
+    0
+   ],
+   "953": [
+    "Rellor",
+    0
+   ],
+   "954": [
+    "Rabsca",
+    0
+   ],
+   "955": [
+    "Flittle",
+    0
+   ],
+   "956": [
+    "Espathra",
+    0
+   ],
+   "957": [
+    "Tinkatink",
+    0
+   ],
+   "958": [
+    "Tinkatuff",
+    0
+   ],
+   "959": [
+    "Tinkaton",
+    0
+   ],
+   "960": [
+    "Wiglett",
+    0
+   ],
+   "961": [
+    "Wugtrio",
+    0
+   ],
+   "962": [
+    "Bombirdier",
+    0
+   ],
+   "963": [
+    "Finizen",
+    0
+   ],
+   "964": [
+    "Palafin",
+    0
+   ],
+   "965": [
+    "Varoom",
+    0
+   ],
+   "966": [
+    "Revavroom",
+    0
+   ],
+   "967": [
+    "Cyclizar",
+    0
+   ],
+   "968": [
+    "Orthworm",
+    0
+   ],
+   "969": [
+    "Glimmet",
+    0
+   ],
+   "970": [
+    "Glimmora",
+    0
+   ],
+   "971": [
+    "Greavard",
+    0
+   ],
+   "972": [
+    "Houndstone",
+    0
+   ],
+   "973": [
+    "Flamigo",
+    0
+   ],
+   "974": [
+    "Cetoddle",
+    0
+   ],
+   "975": [
+    "Cetitan",
+    0
+   ],
+   "976": [
+    "Veluza",
+    0
+   ],
+   "977": [
+    "Dondozo",
+    0
+   ],
+   "978": [
+    "Tatsugiri",
+    0
+   ],
+   "979": [
+    "Annihilape",
+    0
+   ],
+   "980": [
+    "Clodsire",
+    0
+   ],
+   "981": [
+    "Farigiraf",
+    0
+   ],
+   "982": [
+    "Dudunsparce",
+    0
+   ],
+   "983": [
+    "Kingambit",
+    0
+   ],
+   "984": [
+    "Great Tusk",
+    0
+   ],
+   "985": [
+    "Scream Tail",
+    0
+   ],
+   "986": [
+    "Brute Bonnet",
+    0
+   ],
+   "987": [
+    "Flutter Mane",
+    0
+   ],
+   "988": [
+    "Slither Wing",
+    0
+   ],
+   "989": [
+    "Sandy Shocks",
+    0
+   ],
+   "990": [
+    "Iron Treads",
+    0
+   ],
+   "991": [
+    "Iron Bundle",
+    0
+   ],
+   "992": [
+    "Iron Hands",
+    0
+   ],
+   "993": [
+    "Iron Jugulis",
+    0
+   ],
+   "994": [
+    "Iron Moth",
+    0
+   ],
+   "995": [
+    "Iron Thorns",
+    0
+   ],
+   "996": [
+    "Frigibax",
+    0
+   ],
+   "997": [
+    "Arctibax",
+    0
+   ],
+   "998": [
+    "Baxcalibur",
+    0
+   ],
+   "999": [
+    "Gimmighoul",
+    0
+   ],
+   "1000": [
+    "Gholdengo",
+    0
+   ],
+   "1001": [
+    "Wo-Chien",
+    0
+   ],
+   "1002": [
+    "Chien-Pao",
+    0
+   ],
+   "1003": [
+    "Ting-Lu",
+    0
+   ],
+   "1004": [
+    "Chi-Yu",
+    0
+   ],
+   "1005": [
+    "Roaring Moon",
+    0
+   ],
+   "1006": [
+    "Iron Valiant",
+    0
+   ],
+   "1007": [
+    "Koraidon",
+    0
+   ],
+   "1008": [
+    "Miraidon",
+    0
+   ],
+   "1009": [
+    "Walking Wake",
+    0
+   ],
+   "1010": [
+    "Iron Leaves",
+    0
+   ],
+   "1011": [
+    "Dipplin",
+    0
+   ],
+   "1012": [
+    "Poltchageist",
+    0
+   ],
+   "1013": [
+    "Sinistcha",
+    0
+   ],
+   "1014": [
+    "Okidogi",
+    0
+   ],
+   "1015": [
+    "Munkidori",
+    0
+   ],
+   "1016": [
+    "Fezandipiti",
+    0
+   ],
+   "1017": [
+    "Ogerpon",
+    0
+   ],
+   "1018": [
+    "Archaludon",
+    0
+   ],
+   "1019": [
+    "Hydrapple",
+    0
+   ],
+   "1020": [
+    "Gouging Fire",
+    0
+   ],
+   "1021": [
+    "Raging Bolt",
+    0
+   ],
+   "1022": [
+    "Iron Boulder",
+    0
+   ],
+   "1023": [
+    "Iron Crown",
+    0
+   ],
+   "1024": [
+    "Terapagos",
+    0
+   ],
+   "1025": [
+    "Pecharunt",
+    0
+   ]
+  }
+ },
+ "101": {
+  "align": true,
+  "changes": {
+   "234": [
+    "Intrepid Sword",
+    4
+   ],
+   "235": [
+    "Dauntless Shield",
+    0
+   ],
+   "236": [
+    "Libero",
+    0
+   ],
+   "237": [
+    "Ball Fetch",
+    0
+   ],
+   "238": [
+    "Cotton Down",
+    0
+   ],
+   "239": [
+    "Propeller Tail",
+    0
+   ],
+   "240": [
+    "Mirror Armor",
+    0
+   ],
+   "241": [
+    "Gulp Missile",
+    0
+   ],
+   "242": [
+    "Stalwart",
+    0
+   ],
+   "243": [
+    "Steam Engine",
+    0
+   ],
+   "244": [
+    "Punk Rock",
+    0
+   ],
+   "245": [
+    "Sand Spit",
+    0
+   ],
+   "246": [
+    "Ice Scales",
+    4
+   ],
+   "247": [
+    "Ripen",
+    0
+   ],
+   "248": [
+    "Ice Face",
+    4
+   ],
+   "249": [
+    "Power Spot",
+    0
+   ],
+   "250": [
+    "Mimicry",
+    0
+   ],
+   "251": [
+    "Screen Cleaner",
+    0
+   ],
+   "252": [
+    "Steely Spirit",
+    0
+   ],
+   "253": [
+    "Perish Body",
+    0
+   ],
+   "254": [
+    "Wandering Spirit",
+    0
+   ],
+   "255": [
+    "Gorilla Tactics",
+    0
+   ],
+   "256": [
+    "Neutralizing Gas",
+    0
+   ],
+   "257": [
+    "Pastel Veil",
+    0
+   ],
+   "258": [
+    "Hunger Switch",
+    0
+   ],
+   "259": [
+    "Quick Draw",
+    0
+   ],
+   "260": [
+    "Unseen Fist",
+    4
+   ],
+   "261": [
+    "Curious Medicine",
+    0
+   ],
+   "262": [
+    "Transistor",
+    0
+   ],
+   "263": [
+    "Dragon’s Maw",
+    0
+   ],
+   "264": [
+    "Chilling Neigh",
+    0
+   ],
+   "265": [
+    "Grim Neigh",
+    0
+   ],
+   "266": [
+    "As One",
+    4
+   ],
+   "267": [
+    "As One",
+    4
+   ],
+   "268": [
+    "Lingering Aroma",
+    0
+   ],
+   "269": [
+    "Seed Sower",
+    0
+   ],
+   "270": [
+    "Thermal Exchange",
+    0
+   ],
+   "271": [
+    "Anger Shell",
+    4
+   ],
+   "272": [
+    "Purifying Salt",
+    0
+   ],
+   "273": [
+    "Well-Baked Body",
+    0
+   ],
+   "274": [
+    "Wind Rider",
+    0
+   ],
+   "275": [
+    "Guard Dog",
+    0
+   ],
+   "276": [
+    "Rocky Payload",
+    0
+   ],
+   "277": [
+    "Wind Power",
+    0
+   ],
+   "278": [
+    "Zero to Hero",
+    0
+   ],
+   "279": [
+    "Commander",
+    0
+   ],
+   "280": [
+    "Electromorphosis",
+    4
+   ],
+   "281": [
+    "Protosynthesis",
+    0
+   ],
+   "282": [
+    "Quark Drive",
+    0
+   ],
+   "283": [
+    "Good as Gold",
+    0
+   ],
+   "284": [
+    "Vessel of Ruin",
+    0
+   ],
+   "285": [
+    "Sword of Ruin",
+    0
+   ],
+   "286": [
+    "Tablets of Ruin",
+    0
+   ],
+   "287": [
+    "Beads of Ruin",
+    0
+   ],
+   "288": [
+    "Orichalcum Pulse",
+    4
+   ],
+   "289": [
+    "Hadron Engine",
+    0
+   ],
+   "290": [
+    "Opportunist",
+    4
+   ],
+   "291": [
+    "Cud Chew",
+    0
+   ],
+   "292": [
+    "Sharpness",
+    0
+   ],
+   "293": [
+    "Supreme Overlord",
+    0
+   ],
+   "294": [
+    "Costar",
+    0
+   ],
+   "295": [
+    "Toxic Debris",
+    0
+   ],
+   "296": [
+    "Armor Tail",
+    4
+   ],
+   "297": [
+    "Earth Eater",
+    4
+   ],
+   "298": [
+    "Mycelium Might",
+    0
+   ],
+   "299": [
+    "Hospitality",
+    0
+   ],
+   "300": [
+    "Mind’s Eye",
+    0
+   ],
+   "301": [
+    "—",
+    0
+   ],
+   "302": [
+    "—",
+    0
+   ],
+   "303": [
+    "—",
+    0
+   ],
+   "304": [
+    "—",
+    0
+   ],
+   "305": [
+    "Toxic Chain",
+    0
+   ],
+   "306": [
+    "Supersweet Syrup",
+    0
+   ],
+   "307": [
+    "Tera Shift",
+    0
+   ],
+   "308": [
+    "Tera Shell",
+    0
+   ],
+   "309": [
+    "Teraform Zero",
+    0
+   ],
+   "310": [
+    "Poison Puppeteer",
+    0
+   ],
+   "311": [
+    "Piercing Drill\u0000",
+    0
+   ],
+   "312": [
+    "Dragonize\u0000",
+    0
+   ],
+   "313": [
+    "Mega Sol\u0000",
+    0
+   ],
+   "314": [
+    "Spicy Spray\u0000",
+    0
+   ],
+   "315": [
+    "Eelevate\u0000",
+    0
+   ],
+   "316": [
+    "Fire Mane\u0000",
+    0
+   ],
+   "317": [
+    "Special Order",
+    0
+   ],
+   "318": [
+    "—",
+    0
+   ],
+   "319": [
+    "Aura Guard\u0000",
+    0
+   ]
+  }
+ },
+ "102": {
+  "align": true,
+  "changes": {
+   "234": [
+    "Boosts the Pokémon’s Attack stat the first time the\nPokémon enters a battle.",
+    0
+   ],
+   "235": [
+    "Boosts the Pokémon’s Defense stat the first time the\nPokémon enters a battle.",
+    0
+   ],
+   "236": [
+    "Changes the Pokémon’s type to the type of the move\nit’s about to use. This works only once each time the\nPokémon enters battle.",
+    0
+   ],
+   "237": [
+    "If the Pokémon is not holding an item, it will fetch the\nPoké Ball from the first failed throw of the battle.",
+    4
+   ],
+   "238": [
+    "When the Pokémon is hit by an attack, it scatters cotton\nfluff around and lowers the Speed stats of all Pokémon\nexcept itself.",
+    0
+   ],
+   "239": [
+    "Ignores the effects of opposing Pokémon’s Abilities and\nmoves that draw in moves.",
+    4
+   ],
+   "240": [
+    "Bounces back only the stat-lowering effects that the\nPokémon receives.",
+    0
+   ],
+   "241": [
+    "When the Pokémon uses Surf or Dive, it will come back\nwith prey. When it takes damage, it will spit out the prey\nto attack.",
+    0
+   ],
+   "242": [
+    "Ignores the effects of opposing Pokémon’s Abilities and\nmoves that draw in moves.",
+    4
+   ],
+   "243": [
+    "Boosts the Speed stat drastically when the Pokémon is\nhit by a Fire- or Water-type move.",
+    0
+   ],
+   "244": [
+    "Boosts the power of sound-based moves. The Pokémon\nalso takes half the damage from these kinds of moves.",
+    0
+   ],
+   "245": [
+    "The Pokémon creates a sandstorm when it’s hit by\nan attack.",
+    0
+   ],
+   "246": [
+    "The Pokémon is protected by ice scales, which halve\nthe damage taken from special moves.",
+    0
+   ],
+   "247": [
+    "Ripens Berries and doubles their effect.",
+    0
+   ],
+   "248": [
+    "The Pokémon’s ice head can take a physical attack as\na substitute, but the attack also changes the Pokémon’s\nappearance. The ice will be restored when it snows.",
+    0
+   ],
+   "249": [
+    "Just being next to the Pokémon powers up moves.",
+    0
+   ],
+   "250": [
+    "Changes the Pokémon’s type depending on the terrain.",
+    0
+   ],
+   "251": [
+    "When the Pokémon enters a battle, the effects of\nLight Screen, Reflect, and Aurora Veil are nullified for\nboth opposing and ally Pokémon.",
+    0
+   ],
+   "252": [
+    "Powers up the Steel-type moves of the Pokémon\nand its allies.",
+    0
+   ],
+   "253": [
+    "When hit by a move that makes direct contact, the\nPokémon and the attacker will faint after three turns\nunless they switch out of battle.",
+    0
+   ],
+   "254": [
+    "The Pokémon exchanges Abilities with a Pokémon that\nhits it with a move that makes direct contact.",
+    0
+   ],
+   "255": [
+    "Boosts the Pokémon’s Attack stat but only allows the\nuse of the first selected move.",
+    0
+   ],
+   "256": [
+    "While the Pokémon is in the battle, the effects of all\nother Pokémon’s Abilities will be nullified or will not\nbe triggered.",
+    0
+   ],
+   "257": [
+    "Prevents the Pokémon and its allies from being\npoisoned.",
+    0
+   ],
+   "258": [
+    "The Pokémon changes its form, alternating between\nits Full Belly Mode and Hangry Mode after the end of\nevery turn.",
+    0
+   ],
+   "259": [
+    "Enables the Pokémon to move first occasionally.",
+    4
+   ],
+   "260": [
+    "If the Pokémon uses moves that make direct contact,\nit can attack the target even if the target protects itself.",
+    4
+   ],
+   "261": [
+    "When the Pokémon enters a battle, it scatters medicine\nfrom its shell, which removes all stat changes from allies.",
+    0
+   ],
+   "262": [
+    "Powers up Electric-type moves.",
+    0
+   ],
+   "263": [
+    "Powers up Dragon-type moves.",
+    0
+   ],
+   "264": [
+    "When the Pokémon knocks out a target, it utters a\nchilling neigh, which boosts its Attack stat.",
+    0
+   ],
+   "265": [
+    "When the Pokémon knocks out a target, it utters a\nterrifying neigh, which boosts its Sp. Atk stat.",
+    0
+   ],
+   "266": [
+    "This Ability combines the effects of both Calyrex’s\nUnnerve Ability and Glastrier’s Chilling Neigh Ability.",
+    0
+   ],
+   "267": [
+    "This Ability combines the effects of both Calyrex’s\nUnnerve Ability and Spectrier’s Grim Neigh Ability.",
+    0
+   ],
+   "268": [
+    "Contact with the Pokémon changes the attacker’s\nAbility to Lingering Aroma.",
+    0
+   ],
+   "269": [
+    "Turns the ground into Grassy Terrain when the Pokémon\nis hit by an attack.",
+    0
+   ],
+   "270": [
+    "Boosts the Attack stat when the Pokémon is hit by a\nFire-type move. The Pokémon also cannot be burned.",
+    0
+   ],
+   "271": [
+    "When an attack causes its HP to drop to half or less, the\nPokémon gets angry. This lowers its Defense and Sp. Def\nstats but boosts its Attack, Sp. Atk, and Speed stats.",
+    0
+   ],
+   "272": [
+    "The Pokémon’s pure salt protects it from status\nconditions and halves the damage taken from\nGhost-type moves.",
+    0
+   ],
+   "273": [
+    "The Pokémon takes no damage when hit by Fire-type\nmoves. Instead, its Defense stat is sharply boosted.",
+    0
+   ],
+   "274": [
+    "Boosts the Pokémon’s Attack stat if Tailwind takes effect\nor if the Pokémon is hit by a wind move. The Pokémon\nalso takes no damage from wind moves.",
+    0
+   ],
+   "275": [
+    "Boosts the Pokémon’s Attack stat if intimidated.\nMoves and items that would force the Pokémon\nto switch out also fail to work.",
+    0
+   ],
+   "276": [
+    "Powers up Rock-type moves.",
+    0
+   ],
+   "277": [
+    "The Pokémon becomes charged when it is hit by a wind\nmove, boosting the power of the next Electric-type\nmove the Pokémon uses.",
+    0
+   ],
+   "278": [
+    "The Pokémon transforms into its Hero Form when it\nswitches out.",
+    0
+   ],
+   "279": [
+    "When the Pokémon enters a battle, it goes inside the\nmouth of an ally Dondozo if one is on the field.\nThe Pokémon then issues commands from there.",
+    0
+   ],
+   "280": [
+    "The Pokémon becomes charged when it takes damage,\nboosting the power of the next Electric-type move the\nPokémon uses.",
+    0
+   ],
+   "281": [
+    "Boosts the Pokémon’s most proficient stat in harsh\nsunlight or if the Pokémon is holding Booster Energy.",
+    0
+   ],
+   "282": [
+    "Boosts the Pokémon’s most proficient stat on Electric\nTerrain or if the Pokémon is holding Booster Energy.",
+    0
+   ],
+   "283": [
+    "A body of pure, solid gold gives the Pokémon full\nimmunity to other Pokémon’s status moves.",
+    4
+   ],
+   "284": [
+    "The power of the Pokémon’s ruinous vessel lowers the\nSp. Atk stats of all Pokémon except itself.",
+    0
+   ],
+   "285": [
+    "The power of the Pokémon’s ruinous sword lowers the\nDefense stats of all Pokémon except itself.",
+    0
+   ],
+   "286": [
+    "The power of the Pokémon’s ruinous wooden tablets\nlowers the Attack stats of all Pokémon except itself.",
+    0
+   ],
+   "287": [
+    "The power of the Pokémon’s ruinous beads lowers the\nSp. Def stats of all Pokémon except itself.",
+    0
+   ],
+   "288": [
+    "Turns the sunlight harsh when the Pokémon enters a\nbattle. The ancient pulse thrumming through the\nPokémon also boosts its Attack stat in harsh sunlight.",
+    0
+   ],
+   "289": [
+    "Turns the ground into Electric Terrain when the Pokémon\nenters a battle. The futuristic engine within the Pokémon\nalso boosts its Sp. Atk stat on Electric Terrain.",
+    0
+   ],
+   "290": [
+    "If an opponent’s stat is boosted, the Pokémon seizes the\nopportunity to boost the same stat for itself.",
+    4
+   ],
+   "291": [
+    "When the Pokémon eats a Berry, it will regurgitate\nthat Berry at the end of the next turn and eat it one\nmore time.",
+    0
+   ],
+   "292": [
+    "Powers up slicing moves.",
+    0
+   ],
+   "293": [
+    "When the Pokémon enters a battle, its Attack and\nSp. Atk stats are slightly boosted for each of the allies\nin its party that have already been defeated.",
+    0
+   ],
+   "294": [
+    "When the Pokémon enters a battle, it copies an ally’s\nstat changes.",
+    0
+   ],
+   "295": [
+    "Scatters poison spikes at the feet of the opposing team\nwhen the Pokémon takes damage from physical moves.",
+    0
+   ],
+   "296": [
+    "The mysterious tail covering the Pokémon’s head makes\nopponents unable to use priority moves against the\nPokémon or its allies.",
+    0
+   ],
+   "297": [
+    "If hit by a Ground-type move, the Pokémon has its HP\nrestored instead of taking damage.",
+    4
+   ],
+   "298": [
+    "The Pokémon will always act more slowly when using\nstatus moves, but these moves will be unimpeded by\nthe Ability of the target.",
+    0
+   ],
+   "299": [
+    "When the Pokémon enters a battle, it showers its ally\nwith hospitality, restoring a small amount of the ally’s HP.",
+    0
+   ],
+   "300": [
+    "The Pokémon ignores changes to opponents’\nevasiveness, its accuracy can’t be lowered, and it can\nhit Ghost types with Normal- and Fighting-type moves.",
+    0
+   ],
+   "301": [
+    "",
+    0
+   ],
+   "302": [
+    "",
+    0
+   ],
+   "303": [
+    "",
+    0
+   ],
+   "304": [
+    "",
+    0
+   ],
+   "305": [
+    "The power of the Pokémon’s toxic chain may badly\npoison any target the Pokémon hits with a move.",
+    0
+   ],
+   "306": [
+    "A sickly sweet scent spreads across the field the\nfirst time the Pokémon enters a battle, lowering\nthe evasiveness of opposing Pokémon.",
+    4
+   ],
+   "307": [
+    "When the Pokémon enters a battle, it absorbs the energy\naround itself and transforms into its Terastal Form.",
+    0
+   ],
+   "308": [
+    "The Pokémon’s shell contains the powers of each type.\nAll damage-dealing moves that hit the Pokémon when its\nHP is full will not be very effective.",
+    0
+   ],
+   "309": [
+    "When Terapagos changes into its Stellar Form, it uses\nits hidden powers to eliminate all effects of weather and\nterrain, reducing them to zero.",
+    0
+   ],
+   "310": [
+    "Pokémon poisoned by Pecharunt’s moves will also\nbecome confused.",
+    0
+   ],
+   "311": [
+    "When the Pokémon uses contact moves, it can hit even\ntargets\nthat are protecting themselves, dealing 1/4 of the damage\nthat\nthe move would otherwise deal. Everything aside from the\ntarget’s protective effects is still triggered.\u0000",
+    0
+   ],
+   "312": [
+    "The Pokémon’s Normal-type moves become Dragon-type moves\nand their power is boosted by 20%.\u0000",
+    0
+   ],
+   "313": [
+    "Even when the sunlight has not turned harsh, the Pokémon\ncan\nuse its moves as if the weather were harsh sunlight.\u0000",
+    0
+   ],
+   "314": [
+    "When the Pokémon takes damage from a move, it burns\nthe attacker.\u0000",
+    0
+   ],
+   "315": [
+    "The Pokémon floats off the ground, making it immune to\nGround-type moves, as well as the Spikes, Toxic Spikes,\nand Sticky Web statuses. When the Pokémon knocks out a\ntarget with an attack, its highest stat is boosted by 1\nstage.\u0000",
+    0
+   ],
+   "316": [
+    "Boosts the power of the Pokémon’s Fire-type moves by 50%.\u0000",
+    0
+   ],
+   "317": [
+    "Raises Sp. Atk by one stage each time\nthe Pokémon enters battle.",
+    0
+   ],
+   "318": [
+    "",
+    0
+   ],
+   "319": [
+    "Halves the damage the Pokémon takes from contact moves.\u0000",
+    0
+   ]
+  }
+ },
+ "117": {
+  "align": true,
+  "changes": {
+   "730": [
+    "",
+    0
+   ],
+   "731": [
+    "",
+    0
+   ],
+   "732": [
+    "",
+    0
+   ],
+   "733": [
+    "",
+    0
+   ],
+   "734": [
+    "",
+    0
+   ],
+   "735": [
+    "",
+    0
+   ],
+   "736": [
+    "",
+    0
+   ],
+   "737": [
+    "",
+    0
+   ],
+   "738": [
+    "",
+    0
+   ],
+   "739": [
+    "",
+    0
+   ],
+   "740": [
+    "",
+    0
+   ],
+   "741": [
+    "",
+    0
+   ],
+   "742": [
+    "The user uses the hex nut in its chest as an axis to spin,\nstriking the target with its arms twice in a row. This may\nalso make the target flinch.",
+    0
+   ],
+   "743": [
+    "",
+    0
+   ],
+   "744": [
+    "The user condenses energy within its body and unleashes\nthat energy from its core to inflict damage.",
+    0
+   ],
+   "745": [
+    "The user ignores the effects of opposing Pokémon’s\nmoves and Abilities that draw in moves, allowing this\nmove to hit the chosen target.",
+    0
+   ],
+   "746": [
+    "This move prevents the user and the target from\nswitching out until either of them faints. The effect\ngoes away if either of the Pokémon leaves the field.",
+    0
+   ],
+   "747": [
+    "The user eats its held Berry, then sharply boosts its\nDefense stat.",
+    0
+   ],
+   "748": [
+    "This move boosts all the user’s stats but prevents\nthe user from switching out or fleeing.",
+    0
+   ],
+   "749": [
+    "The user pours sticky tar over the target, lowering the\ntarget’s Speed stat. The target becomes weaker to\nFire-type moves.",
+    0
+   ],
+   "750": [
+    "The user scatters a cloud of magic powder that changes\nthe target’s type to Psychic.",
+    0
+   ],
+   "751": [
+    "The user attacks twice using Dreepy. If there are two\nopposing Pokémon, this move hits each of them once.",
+    0
+   ],
+   "752": [
+    "The user has teatime with all the Pokémon currently in\nthe battle. Each Pokémon eats its held Berry.",
+    0
+   ],
+   "753": [
+    "The user locks the target in and prevents it from fleeing.\nThis move also lowers the target’s Defense and Sp. Def\nevery turn.",
+    0
+   ],
+   "754": [
+    "The user stabs the target with its electrified beak.\nThis move’s power is doubled if the user moves\nbefore the target.",
+    0
+   ],
+   "755": [
+    "The user rends the target with its hard gills. This move’s\npower is doubled if the user moves before the target.",
+    0
+   ],
+   "756": [
+    "With its mysterious power, the user swaps the effects on\neither side of the field.",
+    0
+   ],
+   "757": [
+    "",
+    0
+   ],
+   "758": [
+    "",
+    0
+   ],
+   "759": [
+    "",
+    0
+   ],
+   "760": [
+    "",
+    0
+   ],
+   "761": [
+    "",
+    0
+   ],
+   "762": [
+    "",
+    0
+   ],
+   "763": [
+    "",
+    0
+   ],
+   "764": [
+    "",
+    0
+   ],
+   "765": [
+    "",
+    0
+   ],
+   "766": [
+    "",
+    0
+   ],
+   "767": [
+    "",
+    0
+   ],
+   "768": [
+    "",
+    0
+   ],
+   "769": [
+    "",
+    0
+   ],
+   "770": [
+    "",
+    0
+   ],
+   "771": [
+    "",
+    0
+   ],
+   "772": [
+    "",
+    0
+   ],
+   "773": [
+    "",
+    0
+   ],
+   "774": [
+    "",
+    0
+   ],
+   "775": [
+    "The user boosts all its stats by using some of its own HP.",
+    0
+   ],
+   "776": [
+    "The user attacks by slamming its body into the target.\nThe higher the user’s Defense stat, the greater the\ndamage this move deals.",
+    0
+   ],
+   "777": [
+    "The user sharply boosts the target’s Attack and Sp. Atk\nstats by decorating the target.",
+    0
+   ],
+   "778": [
+    "The user plays its drum, controlling the drum’s roots\nto attack the target. This also lowers the target’s\nSpeed stat.",
+    0
+   ],
+   "779": [
+    "The user snares the target in a snap trap that inflicts\ndamage for four to five turns.",
+    0
+   ],
+   "780": [
+    "The user attacks by igniting a small stone and launching\nit as a fiery ball at the target. This may also leave the\ntarget with a burn.",
+    0
+   ],
+   "781": [
+    "The user wields a large, powerful sword using its whole\nbody and cuts the target in a vigorous attack.",
+    0
+   ],
+   "782": [
+    "The user’s body becomes a firm shield and slams into\nthe target fiercely.",
+    0
+   ],
+   "783": [
+    "Morpeko attacks and boosts its Speed stat with the\nenergy stored in its cheeks. This move’s type changes\ndepending on the user’s form.",
+    0
+   ],
+   "784": [
+    "The user swings its tough tail wildly and attacks opposing\nPokémon. This also lowers their Attack stats.",
+    0
+   ],
+   "785": [
+    "The user attacks the target by poking it with a sharply\npointed branch.",
+    0
+   ],
+   "786": [
+    "The user attacks opposing Pokémon by twanging a guitar\nor bass guitar, causing a huge echo and strong vibration.",
+    0
+   ],
+   "787": [
+    "The user attacks the target with an acidic liquid created\nfrom tart apples. This also lowers the target’s\nSp. Def stat.",
+    0
+   ],
+   "788": [
+    "The user inflicts damage by dropping an apple from\nhigh above. This also lowers the target’s Defense stat.",
+    0
+   ],
+   "789": [
+    "The user attacks the target with so much force that it\ncould break the target’s spirit. This also lowers the\ntarget’s Sp. Atk stat.",
+    0
+   ],
+   "790": [
+    "The user attacks the target by emitting steam. This may\nalso confuse the target.",
+    0
+   ],
+   "791": [
+    "The user scatters mysterious water around and restores\nthe HP of itself and its ally Pokémon currently in\nthe battle.",
+    0
+   ],
+   "792": [
+    "This move enables the user to protect itself from all\nattacks. Its chance of failing rises if used in succession.\nDirect contact harshly lowers the attacker’s Defense stat.",
+    0
+   ],
+   "793": [
+    "The user pretends to bow its head, but then it stabs the\ntarget with its disheveled hair. This attack never misses.",
+    0
+   ],
+   "794": [
+    "The user attacks wildly with its thick leek. The user can’t\nmove on the next turn, because the force of this move\nmakes it stagger.",
+    0
+   ],
+   "795": [
+    "This move can’t be used. It’s recommended that this\nmove is forgotten. Once forgotten, this move can’t\nbe remembered.",
+    0
+   ],
+   "796": [
+    "The user fires a beam of steel that it collected from its\nentire body. This also damages the user.",
+    0
+   ],
+   "797": [
+    "The user attacks the target with its psychic power.\nWhen the ground is Psychic Terrain, this move’s power\nis boosted and it damages all opposing Pokémon.",
+    0
+   ],
+   "798": [
+    "The user attacks while destroying the terrain. This move\nfails if the ground hasn’t turned into a terrain.",
+    0
+   ],
+   "799": [
+    "The user attacks by shooting scales two to five times\nin a row. This move boosts the user’s Speed stat but\nlowers its Defense stat.",
+    0
+   ],
+   "800": [
+    "The user gathers energy from space and boosts its\nSp. Atk stat on the first turn, then attacks on the\nnext turn.",
+    0
+   ],
+   "801": [
+    "This move is either physical or special—whichever will\ninflict more damage. This may also poison the target.",
+    0
+   ],
+   "802": [
+    "The user attacks everything around it and faints upon\nusing this move. This move’s power is boosted on\nMisty Terrain.",
+    0
+   ],
+   "803": [
+    "Gliding on the ground, the user attacks the target.\nThis move always goes first on Grassy Terrain.",
+    0
+   ],
+   "804": [
+    "The user attacks with electricity rising from the ground.\nThis move’s power is doubled if the target is on\nElectric Terrain.",
+    0
+   ],
+   "805": [
+    "The user utilizes the energy of the terrain to attack.\nThis move’s type and power change depending on\nthe terrain at the time the move is used.",
+    0
+   ],
+   "806": [
+    "The user skitters behind the target to attack. This also\nlowers the target’s Sp. Atk stat.",
+    0
+   ],
+   "807": [
+    "The user attacks with energy from jealousy. This leaves\nall opposing Pokémon that have had their stats boosted\nduring the turn with a burn.",
+    0
+   ],
+   "808": [
+    "The user lashes out to vent its frustration toward the\ntarget. This move’s power is doubled if the user’s stats\nwere lowered during this turn.",
+    0
+   ],
+   "809": [
+    "The user attacks by controlling the target’s item.\nThis move fails if the target isn’t holding an item.",
+    0
+   ],
+   "810": [
+    "The user surrounds everything around it with highly\nacidic gas and melts away items held by other Pokémon.",
+    0
+   ],
+   "811": [
+    "The user properly coaches its ally Pokémon, boosting\ntheir Attack and Defense stats.",
+    0
+   ],
+   "812": [
+    "After making its attack, the user rushes back to switch\nplaces with a party Pokémon in waiting.",
+    4
+   ],
+   "813": [
+    "A consecutive three-kick attack that becomes more\npowerful with each successful hit.",
+    4
+   ],
+   "814": [
+    "The user slams the target with its wings to inflict damage.\nThe target is hit twice in a row.",
+    0
+   ],
+   "815": [
+    "The user throws scorching sand at the target to attack.\nThis may also leave the target with a burn.",
+    0
+   ],
+   "816": [
+    "The user becomes one with the jungle, restoring HP and\ncuring status conditions for itself and its ally Pokémon\ncurrently in the battle.",
+    0
+   ],
+   "817": [
+    "The user, having mastered the Dark style, strikes the\ntarget with a fierce blow. This move always lands\na critical hit.",
+    0
+   ],
+   "818": [
+    "The user, having mastered the Water style, strikes the\ntarget with a flowing motion three times in a row. This\nmove always lands a critical hit.",
+    0
+   ],
+   "819": [
+    "The user traps the target inside a cage of sparking\nelectricity that inflicts damage for four to five turns.",
+    0
+   ],
+   "820": [
+    "Converting its life-force into power, the user attacks\nopposing Pokémon. The lower the user’s HP, the lower\nthe move’s power.",
+    0
+   ],
+   "821": [
+    "The user shoots its psychic power from its eyes to attack.\nThis may also leave the target frozen.",
+    0
+   ],
+   "822": [
+    "The user transforms its wrath into a fire-like aura to\nattack. This may also make opposing Pokémon flinch.",
+    0
+   ],
+   "823": [
+    "The user overwhelms the target with lightning-like\nmovement before delivering a kick. This also lowers\nthe target’s Defense stat.",
+    0
+   ],
+   "824": [
+    "The user attacks by hurling a blizzard-cloaked icicle\nlance at opposing Pokémon.",
+    0
+   ],
+   "825": [
+    "The user attacks by sending a frightful amount of small\nghosts at opposing Pokémon.",
+    0
+   ],
+   "826": [
+    "The user attacks with its tremendous psychic power.\nThis also drains 3 PP from the move last used by the\ntarget.",
+    0
+   ],
+   "827": [
+    "The user lashes out at the target with ruinous claws.\nThis may also leave the target poisoned, paralyzed, or\nasleep.",
+    0
+   ],
+   "828": [
+    "Cloaking itself in psychic energy, the user slams into\nthe target. This also boosts the user’s Defense stat.",
+    0
+   ],
+   "829": [
+    "The user swaps its Attack and Defense stats.",
+    0
+   ],
+   "830": [
+    "The user swings its stone axes at the target. Stone\nsplinters left behind by this attack float around the\ntarget.",
+    0
+   ],
+   "831": [
+    "The user attacks by wrapping opposing Pokémon in\nfierce winds brimming with love and hate. This may also\nlower their Attack stats.",
+    0
+   ],
+   "832": [
+    "The user attacks by emitting a mysterious power.\nThis also boosts the user’s Sp. Atk stat.",
+    0
+   ],
+   "833": [
+    "The user rampages around spewing flames for two to\nthree turns. The user then becomes confused.",
+    0
+   ],
+   "834": [
+    "The user shrouds itself in water and slams into the target\nwith its whole body to inflict damage. This also damages\nthe user quite a lot.",
+    0
+   ],
+   "835": [
+    "The user launches its amassed chlorophyll to inflict\ndamage on the target. This also damages the user.",
+    0
+   ],
+   "836": [
+    "The user hurls giant chunks of ice at the target to inflict\ndamage. This may also make the target flinch.",
+    0
+   ],
+   "837": [
+    "The user performs an intense dance to usher in victory,\nboosting its Attack, Defense, and Speed stats.",
+    0
+   ],
+   "838": [
+    "The user smashes into the target in a full-body tackle.\nThis also lowers the user’s Defense and Sp. Def stats.",
+    0
+   ],
+   "839": [
+    "The user launches countless toxic barbs to inflict\ndamage. This may also poison the target. This move’s\npower is doubled if the target is already poisoned.",
+    0
+   ],
+   "840": [
+    "The user slashes the target with aura-enriched wings.\nThis also boosts the user’s Speed stat. This move has\na heightened chance of landing a critical hit.",
+    0
+   ],
+   "841": [
+    "The user attacks the target with spine-chilling resentment.\nThis also lowers the target’s Attack stat.",
+    0
+   ],
+   "842": [
+    "The user makes its skin as hard as an iron shield, sharply\nboosting its Defense stat.",
+    0
+   ],
+   "843": [
+    "The user kicks, then fires three arrows. This move has a\nheightened chance of landing a critical hit and may also\nlower the target’s Defense stat or make it flinch.",
+    0
+   ],
+   "844": [
+    "The user attacks with myriad fireballs. This may also\nleave the target with a burn. This move’s power is\ndoubled if the target has a status condition.",
+    0
+   ],
+   "845": [
+    "The user slashes its shell blade at the target. Shell\nsplinters left behind by this attack remain scattered\nunder the target as spikes.",
+    0
+   ],
+   "846": [
+    "The user attacks with savagely cold winds that cause\nboth body and spirit to tremble. This may also lower the\nSpeed stats of opposing Pokémon.",
+    0
+   ],
+   "847": [
+    "The user summons a thunderous tempest and savagely\nattacks with lightning and wind. This may also leave\nopposing Pokémon with paralysis.",
+    0
+   ],
+   "848": [
+    "The user attacks by wrapping opposing Pokémon in\nfierce winds and searingly hot sand. This may also leave\nthem with a burn.",
+    0
+   ],
+   "849": [
+    "The user receives a blessing from the crescent moon,\nrestoring HP and curing status conditions for itself and\nits ally Pokémon currently in the battle.",
+    0
+   ],
+   "850": [
+    "The user lifts its spirits, curing its own status conditions\nand boosting its Sp. Atk and Sp. Def stats.",
+    0
+   ],
+   "851": [
+    "If the user has Terastallized, it unleashes energy of its\nTera Type. This move inflicts damage using the Attack or\nSp. Atk stat—whichever is higher for the user.",
+    4
+   ],
+   "852": [
+    "The user spins a silken trap, protecting itself from\ndamage while lowering the Speed stat of any attacker\nthat makes direct contact.",
+    0
+   ],
+   "853": [
+    "The user attacks by kicking up into the air and slamming\nits heel down upon the target. This may also confuse the\ntarget. If it misses, the user takes damage instead.",
+    0
+   ],
+   "854": [
+    "The user attacks to avenge its allies. The more defeated\nallies there are in the user’s party, the greater the move’s\npower.",
+    0
+   ],
+   "855": [
+    "The user attacks by unleashing a peculiar light that even\naffects the mind. This also harshly lowers the target’s\nSp. Def stat.",
+    0
+   ],
+   "856": [
+    "The user attacks with elegant poise. If the user has a\nTatsugiri in its mouth, this move boosts one of the user’s\nstats based on the Tatsugiri’s form.",
+    0
+   ],
+   "857": [
+    "The user summons a torrent around its fist and punches\nat blinding speed. This move always goes first.",
+    0
+   ],
+   "858": [
+    "The user emits an incredibly spicy extract, sharply\nboosting the target’s Attack stat and harshly lowering\nthe target’s Defense stat.",
+    0
+   ],
+   "859": [
+    "The user spins furiously by straining its legs, inflicting\ndamage on the target. This also harshly lowers the user’s\nSpeed stat.",
+    0
+   ],
+   "860": [
+    "The user’s fellows gather in droves to perform a combo\nattack that hits the target one to ten times in a row.",
+    0
+   ],
+   "861": [
+    "The user covers its feet in thin ice and twirls around,\nslamming into the target. This move’s spinning motion\nalso destroys the terrain.",
+    0
+   ],
+   "862": [
+    "The user throws its entire body into a reckless charge.\nAfter this move is used, attacks on the user cannot miss\nand will inflict double damage until the user’s next turn.",
+    0
+   ],
+   "863": [
+    "The user bestows a loving blessing, reviving a party\nPokémon that has fainted and restoring half that\nPokémon’s max HP.",
+    0
+   ],
+   "864": [
+    "The user salt cures the target, inflicting damage every\nturn. Steel and Water types are more strongly affected\nby this move.",
+    0
+   ],
+   "865": [
+    "The user performs a perfectly timed triple dive, hitting\nthe target with splashes of water three times in a row.",
+    0
+   ],
+   "866": [
+    "The user performs a spin attack that can also eliminate\nthe effects of such moves as Bind, Wrap, and Leech\nSeed. This also poisons opposing Pokémon.",
+    0
+   ],
+   "867": [
+    "The user captures the very essence of the target in a\nsketch. This changes the Abilities of the user and its ally\nPokémon to that of the target.",
+    0
+   ],
+   "868": [
+    "The user sharply boosts its Attack, Sp. Atk, and Speed\nstats by using its own HP.",
+    0
+   ],
+   "869": [
+    "The user slashes at the target after kowtowing to make\nthe target let down its guard. This attack never misses.",
+    0
+   ],
+   "870": [
+    "The user throws a rigged bouquet of flowers at the\ntarget. This attack never misses and always lands a\ncritical hit.",
+    0
+   ],
+   "871": [
+    "The user blows out raging flames as if singing a song,\nscorching the target. This also boosts the user’s\nSp. Atk stat.",
+    0
+   ],
+   "872": [
+    "The user toys with the target and attacks it using\nlight and fluid dance steps. This also boosts the\nuser’s Speed stat.",
+    0
+   ],
+   "873": [
+    "The user performs a tackle like a raging bull. This move’s\ntype depends on the user’s form. It can also break\nbarriers, such as Light Screen and Reflect.",
+    0
+   ],
+   "874": [
+    "The user attacks by throwing out a mass of coins. This\nalso lowers the user’s Sp. Atk stat. Money is earned after\nthe battle.",
+    0
+   ],
+   "875": [
+    "The user rends the target with an ethereal blade. This\nmove’s power is boosted by 50 percent if the user is on\nElectric Terrain.",
+    0
+   ],
+   "876": [
+    "The user blasts the target with boiling-hot water. This\nmove’s power is not lowered in harsh sunlight but rather\nboosted by 50 percent.",
+    0
+   ],
+   "877": [
+    "The user summons a ruinous disaster. This cuts the\ntarget’s HP in half.",
+    0
+   ],
+   "878": [
+    "The user transforms and crashes to the ground, causing\na massive prehistoric explosion. This move’s power is\nboosted more than usual if it’s a supereffective hit.",
+    0
+   ],
+   "879": [
+    "The user races forward at ultrafast speeds, piercing its\ntarget with futuristic electricity. This move’s power is\nboosted more than usual if it’s a supereffective hit.",
+    0
+   ],
+   "880": [
+    "The user creates a substitute for itself using its own HP\nbefore switching places with a party Pokémon in waiting.",
+    0
+   ],
+   "881": [
+    "The user tells a chillingly bad joke before switching\nplaces with a party Pokémon in waiting. This summons a\nsnowstorm lasting five turns.",
+    0
+   ],
+   "882": [
+    "The user tidies up and removes the effects of Spikes,\nStealth Rock, Sticky Web, Toxic Spikes, and Substitute.\nThis also boosts the user’s Attack and Speed stats.",
+    0
+   ],
+   "883": [
+    "The user summons a snowstorm lasting five turns.\nThis boosts the Defense stats of Ice types.",
+    0
+   ],
+   "884": [
+    "The user attacks by pouncing on the target. This also\nlowers the target’s Speed stat.",
+    0
+   ],
+   "885": [
+    "The user attacks suddenly as if leaping out from tall\ngrass. The user’s nimble footwork boosts its Speed stat.",
+    0
+   ],
+   "886": [
+    "The user attacks the target by showering it with water\nthat’s so cold it saps the target’s power. This also lowers\nthe target’s Attack stat.",
+    0
+   ],
+   "887": [
+    "The user spins the pointed part of its body at high speed\nto pierce the target. This attack can hit a target using a\nmove such as Protect or Detect.",
+    0
+   ],
+   "888": [
+    "The user shoots mystical beams from its eyes to inflict\ndamage. The target is hit twice in a row.",
+    0
+   ],
+   "889": [
+    "The user converts its rage into energy to attack. The\nmore times the user has been hit by attacks, the greater\nthe move’s power.",
+    0
+   ],
+   "890": [
+    "The user shoots its own armor out as blazing projectiles.\nThis also lowers the user’s Defense and Sp. Def stats.",
+    0
+   ],
+   "891": [
+    "The user focuses its bitter feelings toward the world of\nthe living into a slashing attack. The user’s HP is restored\nby up to half the damage taken by the target.",
+    0
+   ],
+   "892": [
+    "The user discharges all the electricity from its body to\nperform a high-damage attack. After using this move,\nthe user will no longer be Electric type.",
+    0
+   ],
+   "893": [
+    "The user swings its whole body around to attack with its\nhuge hammer. This move can’t be used twice in a row.",
+    0
+   ],
+   "894": [
+    "The user retaliates with much greater force against\nthe opponent that last inflicted damage on it.",
+    0
+   ],
+   "895": [
+    "The user expels pressurized water to cut at the target like\na blade. This move has a heightened chance of landing a\ncritical hit.",
+    0
+   ],
+   "896": [
+    "-\n-\n-",
+    0
+   ],
+   "897": [
+    "-\n-\n-",
+    0
+   ],
+   "898": [
+    "-\n-\n-",
+    0
+   ],
+   "899": [
+    "-\n-\n-",
+    0
+   ],
+   "900": [
+    "-\n-\n-",
+    0
+   ],
+   "901": [
+    "The user unleashes the full brunt of its spirit from a full\nmoon that shines as red as blood. This move can’t be\nused twice in a row.",
+    0
+   ],
+   "902": [
+    "The user fires a blast of tea that it mixed. The user’s HP\nis restored by up to half the damage taken by the target.\nThis may also leave the target with a burn.",
+    0
+   ],
+   "903": [
+    "The user sets off an explosion of sticky candy syrup,\nwhich coats the target and causes the target’s Speed\nstat to drop each turn for three turns.",
+    0
+   ],
+   "904": [
+    "The user strikes with an ivy-wrapped cudgel. This move’s\ntype changes depending on the mask worn by the user,\nand it has a heightened chance of landing a critical hit.",
+    0
+   ],
+   "905": [
+    "The user gathers electricity on the first turn, boosting its\nSp. Atk stat, then fires a high-voltage shot on the next\nturn. The shot will be fired immediately in rain.",
+    0
+   ],
+   "906": [
+    "With the power of its crystals, the user bombards and\neliminates the target. When used by Terapagos in its\nStellar Form, this move damages all opposing Pokémon.",
+    0
+   ],
+   "907": [
+    "The user shoots a beam of light to inflict damage.\nSometimes all the user’s heads shoot beams in unison,\ndoubling the move’s power.",
+    0
+   ],
+   "908": [
+    "The user’s intensely hot fur protects it from attacks and\nalso burns any attacker that makes direct contact with it.",
+    0
+   ],
+   "909": [
+    "This move enables the user to attack first with a jolt of\nelectricity. This move fails if the target is not readying\nan attack.",
+    0
+   ],
+   "910": [
+    "The user wields the light that has accumulated atop its\nhead to cleave the target. This move hits even if the\ntarget protects itself.",
+    0
+   ],
+   "911": [
+    "The user attacks by launching particle blades at the\ntarget twice in a row. This attack never misses.",
+    0
+   ],
+   "912": [
+    "The target is crushed with an arm, a claw, or the like to\ninflict damage. The more HP the target has left, the\ngreater the move’s power.",
+    0
+   ],
+   "913": [
+    "The user raises its allies’ morale with a draconic cry so\nthat their future attacks have a heightened chance of\nlanding critical hits. This rouses Dragon types more.",
+    0
+   ],
+   "914": [
+    "The user attacks the target using its angelic voice.\nThis also confuses the target if its stats have been\nboosted during the turn.",
+    0
+   ],
+   "915": [
+    "Spurred by desperation, the user attacks the target.\nThis move’s power is doubled if the user’s previous\nmove failed.",
+    0
+   ],
+   "916": [
+    "The user electrifies its body and drops onto the target\nto inflict damage. If this move misses, the user takes\ndamage instead.",
+    0
+   ],
+   "917": [
+    "The user attacks the target with unpleasant sound waves.\nFor two turns, the target is prevented from recovering\nHP through moves, Abilities, or held items.",
+    0
+   ],
+   "918": [
+    "The user reacts to the target’s movement and strikes\nwith the heel of its palm, making the target flinch. This\nmove fails if the target is not readying a priority move.",
+    0
+   ],
+   "919": [
+    "The user pours toxins into the target by wrapping them\nin a toxic, corrosive chain. This may also leave the target\nbadly poisoned.",
+    0
+   ],
+   "920": [
+    "The user attacks the target with a light that returns everything to nothing.",
+    0
+   ]
+  }
+ },
+ "118": {
+  "align": true,
+  "changes": {
+   "729": [
+    "———",
+    0
+   ],
+   "730": [
+    "———",
+    0
+   ],
+   "731": [
+    "———",
+    0
+   ],
+   "732": [
+    "———",
+    0
+   ],
+   "733": [
+    "———",
+    0
+   ],
+   "734": [
+    "———",
+    0
+   ],
+   "735": [
+    "———",
+    0
+   ],
+   "736": [
+    "———",
+    0
+   ],
+   "737": [
+    "———",
+    0
+   ],
+   "738": [
+    "———",
+    0
+   ],
+   "739": [
+    "———",
+    0
+   ],
+   "740": [
+    "———",
+    0
+   ],
+   "741": [
+    "———",
+    0
+   ],
+   "742": [
+    "Double Iron Bash",
+    0
+   ],
+   "743": [
+    "———",
+    0
+   ],
+   "744": [
+    "Dynamax Cannon",
+    0
+   ],
+   "745": [
+    "Snipe Shot",
+    0
+   ],
+   "746": [
+    "Jaw Lock",
+    0
+   ],
+   "747": [
+    "Stuff Cheeks",
+    0
+   ],
+   "748": [
+    "No Retreat",
+    0
+   ],
+   "749": [
+    "Tar Shot",
+    0
+   ],
+   "750": [
+    "Magic Powder",
+    0
+   ],
+   "751": [
+    "Dragon Darts",
+    0
+   ],
+   "752": [
+    "Teatime",
+    0
+   ],
+   "753": [
+    "Octolock",
+    4
+   ],
+   "754": [
+    "Bolt Beak",
+    0
+   ],
+   "755": [
+    "Fishious Rend",
+    0
+   ],
+   "756": [
+    "Court Change",
+    0
+   ],
+   "757": [
+    "———",
+    0
+   ],
+   "758": [
+    "———",
+    0
+   ],
+   "759": [
+    "———",
+    0
+   ],
+   "760": [
+    "———",
+    0
+   ],
+   "761": [
+    "———",
+    0
+   ],
+   "762": [
+    "———",
+    0
+   ],
+   "763": [
+    "———",
+    0
+   ],
+   "764": [
+    "———",
+    0
+   ],
+   "765": [
+    "———",
+    0
+   ],
+   "766": [
+    "———",
+    0
+   ],
+   "767": [
+    "———",
+    0
+   ],
+   "768": [
+    "———",
+    0
+   ],
+   "769": [
+    "———",
+    0
+   ],
+   "770": [
+    "———",
+    0
+   ],
+   "771": [
+    "———",
+    0
+   ],
+   "772": [
+    "———",
+    0
+   ],
+   "773": [
+    "———",
+    0
+   ],
+   "774": [
+    "———",
+    0
+   ],
+   "775": [
+    "Clangorous Soul",
+    0
+   ],
+   "776": [
+    "Body Press",
+    0
+   ],
+   "777": [
+    "Decorate",
+    0
+   ],
+   "778": [
+    "Drum Beating",
+    0
+   ],
+   "779": [
+    "Snap Trap",
+    0
+   ],
+   "780": [
+    "Pyro Ball",
+    0
+   ],
+   "781": [
+    "Behemoth Blade",
+    0
+   ],
+   "782": [
+    "Behemoth Bash",
+    0
+   ],
+   "783": [
+    "Aura Wheel",
+    4
+   ],
+   "784": [
+    "Breaking Swipe",
+    0
+   ],
+   "785": [
+    "Branch Poke",
+    0
+   ],
+   "786": [
+    "Overdrive",
+    4
+   ],
+   "787": [
+    "Apple Acid",
+    4
+   ],
+   "788": [
+    "Grav Apple",
+    0
+   ],
+   "789": [
+    "Spirit Break",
+    0
+   ],
+   "790": [
+    "Strange Steam",
+    0
+   ],
+   "791": [
+    "Life Dew",
+    0
+   ],
+   "792": [
+    "Obstruct",
+    4
+   ],
+   "793": [
+    "False Surrender",
+    0
+   ],
+   "794": [
+    "Meteor Assault",
+    0
+   ],
+   "795": [
+    "Eternabeam",
+    4
+   ],
+   "796": [
+    "Steel Beam",
+    0
+   ],
+   "797": [
+    "Expanding Force",
+    4
+   ],
+   "798": [
+    "Steel Roller",
+    0
+   ],
+   "799": [
+    "Scale Shot",
+    0
+   ],
+   "800": [
+    "Meteor Beam",
+    0
+   ],
+   "801": [
+    "Shell Side Arm",
+    0
+   ],
+   "802": [
+    "Misty Explosion",
+    0
+   ],
+   "803": [
+    "Grassy Glide",
+    0
+   ],
+   "804": [
+    "Rising Voltage",
+    0
+   ],
+   "805": [
+    "Terrain Pulse",
+    0
+   ],
+   "806": [
+    "Skitter Smack",
+    0
+   ],
+   "807": [
+    "Burning Jealousy",
+    0
+   ],
+   "808": [
+    "Lash Out",
+    0
+   ],
+   "809": [
+    "Poltergeist",
+    0
+   ],
+   "810": [
+    "Corrosive Gas",
+    0
+   ],
+   "811": [
+    "Coaching",
+    0
+   ],
+   "812": [
+    "Flip Turn",
+    0
+   ],
+   "813": [
+    "Triple Axel",
+    0
+   ],
+   "814": [
+    "Dual Wingbeat",
+    0
+   ],
+   "815": [
+    "Scorching Sands",
+    0
+   ],
+   "816": [
+    "Jungle Healing",
+    0
+   ],
+   "817": [
+    "Wicked Blow",
+    0
+   ],
+   "818": [
+    "Surging Strikes",
+    0
+   ],
+   "819": [
+    "Thunder Cage",
+    0
+   ],
+   "820": [
+    "Dragon Energy",
+    0
+   ],
+   "821": [
+    "Freezing Glare",
+    0
+   ],
+   "822": [
+    "Fiery Wrath",
+    0
+   ],
+   "823": [
+    "Thunderous Kick",
+    0
+   ],
+   "824": [
+    "Glacial Lance",
+    0
+   ],
+   "825": [
+    "Astral Barrage",
+    4
+   ],
+   "826": [
+    "Eerie Spell",
+    4
+   ],
+   "827": [
+    "Dire Claw",
+    0
+   ],
+   "828": [
+    "Psyshield Bash",
+    0
+   ],
+   "829": [
+    "Power Shift",
+    0
+   ],
+   "830": [
+    "Stone Axe",
+    0
+   ],
+   "831": [
+    "Springtide Storm",
+    0
+   ],
+   "832": [
+    "Mystical Power",
+    0
+   ],
+   "833": [
+    "Raging Fury",
+    0
+   ],
+   "834": [
+    "Wave Crash",
+    0
+   ],
+   "835": [
+    "Chloroblast",
+    0
+   ],
+   "836": [
+    "Mountain Gale",
+    0
+   ],
+   "837": [
+    "Victory Dance",
+    0
+   ],
+   "838": [
+    "Headlong Rush",
+    0
+   ],
+   "839": [
+    "Barb Barrage",
+    0
+   ],
+   "840": [
+    "Esper Wing",
+    4
+   ],
+   "841": [
+    "Bitter Malice",
+    0
+   ],
+   "842": [
+    "Shelter",
+    0
+   ],
+   "843": [
+    "Triple Arrows",
+    0
+   ],
+   "844": [
+    "Infernal Parade",
+    4
+   ],
+   "845": [
+    "Ceaseless Edge",
+    0
+   ],
+   "846": [
+    "Bleakwind Storm",
+    0
+   ],
+   "847": [
+    "Wildbolt Storm",
+    0
+   ],
+   "848": [
+    "Sandsear Storm",
+    0
+   ],
+   "849": [
+    "Lunar Blessing",
+    0
+   ],
+   "850": [
+    "Take Heart",
+    0
+   ],
+   "851": [
+    "Tera Blast",
+    0
+   ],
+   "852": [
+    "Silk Trap",
+    0
+   ],
+   "853": [
+    "Axe Kick",
+    4
+   ],
+   "854": [
+    "Last Respects",
+    0
+   ],
+   "855": [
+    "Lumina Crash",
+    0
+   ],
+   "856": [
+    "Order Up",
+    4
+   ],
+   "857": [
+    "Jet Punch",
+    0
+   ],
+   "858": [
+    "Spicy Extract",
+    0
+   ],
+   "859": [
+    "Spin Out",
+    0
+   ],
+   "860": [
+    "Population Bomb",
+    0
+   ],
+   "861": [
+    "Ice Spinner",
+    4
+   ],
+   "862": [
+    "Glaive Rush",
+    0
+   ],
+   "863": [
+    "Revival Blessing",
+    0
+   ],
+   "864": [
+    "Salt Cure",
+    0
+   ],
+   "865": [
+    "Triple Dive",
+    0
+   ],
+   "866": [
+    "Mortal Spin",
+    0
+   ],
+   "867": [
+    "Doodle",
+    0
+   ],
+   "868": [
+    "Fillet Away",
+    0
+   ],
+   "869": [
+    "Kowtow Cleave",
+    0
+   ],
+   "870": [
+    "Flower Trick",
+    0
+   ],
+   "871": [
+    "Torch Song",
+    0
+   ],
+   "872": [
+    "Aqua Step",
+    4
+   ],
+   "873": [
+    "Raging Bull",
+    0
+   ],
+   "874": [
+    "Make It Rain",
+    0
+   ],
+   "875": [
+    "Psyblade",
+    0
+   ],
+   "876": [
+    "Hydro Steam",
+    0
+   ],
+   "877": [
+    "Ruination",
+    0
+   ],
+   "878": [
+    "Collision Course",
+    0
+   ],
+   "879": [
+    "Electro Drift",
+    4
+   ],
+   "880": [
+    "Shed Tail",
+    0
+   ],
+   "881": [
+    "Chilly Reception",
+    0
+   ],
+   "882": [
+    "Tidy Up",
+    0
+   ],
+   "883": [
+    "Snowscape",
+    0
+   ],
+   "884": [
+    "Pounce",
+    0
+   ],
+   "885": [
+    "Trailblaze",
+    0
+   ],
+   "886": [
+    "Chilling Water",
+    0
+   ],
+   "887": [
+    "Hyper Drill",
+    0
+   ],
+   "888": [
+    "Twin Beam",
+    0
+   ],
+   "889": [
+    "Rage Fist",
+    0
+   ],
+   "890": [
+    "Armor Cannon",
+    4
+   ],
+   "891": [
+    "Bitter Blade",
+    0
+   ],
+   "892": [
+    "Double Shock",
+    0
+   ],
+   "893": [
+    "Gigaton Hammer",
+    0
+   ],
+   "894": [
+    "Comeuppance",
+    0
+   ],
+   "895": [
+    "Aqua Cutter",
+    4
+   ],
+   "896": [
+    "Blazing Torque",
+    0
+   ],
+   "897": [
+    "Wicked Torque",
+    0
+   ],
+   "898": [
+    "Noxious Torque",
+    0
+   ],
+   "899": [
+    "Combat Torque",
+    0
+   ],
+   "900": [
+    "Magical Torque",
+    0
+   ],
+   "901": [
+    "Blood Moon",
+    0
+   ],
+   "902": [
+    "Matcha Gotcha",
+    0
+   ],
+   "903": [
+    "Syrup Bomb",
+    0
+   ],
+   "904": [
+    "Ivy Cudgel",
+    4
+   ],
+   "905": [
+    "Electro Shot",
+    4
+   ],
+   "906": [
+    "Tera Starstorm",
+    0
+   ],
+   "907": [
+    "Fickle Beam",
+    0
+   ],
+   "908": [
+    "Burning Bulwark",
+    0
+   ],
+   "909": [
+    "Thunderclap",
+    0
+   ],
+   "910": [
+    "Mighty Cleave",
+    0
+   ],
+   "911": [
+    "Tachyon Cutter",
+    0
+   ],
+   "912": [
+    "Hard Press",
+    0
+   ],
+   "913": [
+    "Dragon Cheer",
+    0
+   ],
+   "914": [
+    "Alluring Voice",
+    4
+   ],
+   "915": [
+    "Temper Flare",
+    0
+   ],
+   "916": [
+    "Supercell Slam",
+    0
+   ],
+   "917": [
+    "Psychic Noise",
+    0
+   ],
+   "918": [
+    "Upper Hand",
+    4
+   ],
+   "919": [
+    "Malignant Chain",
+    0
+   ],
+   "920": [
+    "Nihil Light",
+    0
+   ]
+  }
+ }
+}

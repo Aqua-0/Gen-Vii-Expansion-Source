@@ -1,0 +1,193 @@
+commandID,name,parameter_bytes,parameters
+0000,LabelPokemon,0,
+0100,PokemonMovePosition,28,"trg Int, pos ListFloat, relative Bool, isRotPos Bool, isFlip Bool"
+0200,PokemonMoveRelativePoke,44,"moveTrg Int, posTrg Int, node Int, ofs ListFloat, rate Int, isFlip Bool, isRot Bool, isRotPos Bool, forceUpdate Bool"
+0300,PokemonMoveReset,4,trg Int
+0400,PokemonMoveResetAll,0,
+0500,PokemonScale,20,"trg Int, scale ListFloat, relative Bool"
+0600,PokemonRotate,24,"trg Int, scale ListFloat, relative Bool, isFlip Bool"
+0700,PokemonRotatePoke,16,"trgPoke Int, dirPoke Int, node Int, ofs Float"
+0800,PokemonRotateSpecialPos,32,"trgPoke Int, pos Int, ofs ListFloat, isFlip Bool, isRot Bool, rotOfs Float"
+0900,PokemonRotateOrder,8,"trgPoke Int, rotOrder Int"
+0A00,PokemonVisible,8,"trg Int, visible Bool"
+0B00,PokemonVisibleOther,4,visible Bool
+0C00,PokemonVisibleAll,4,visible Bool
+0D00,PokemonVisibleShadow,8,"trg Int, visible Bool"
+0E00,PokemonMotion,12,"trg Int, motion Int, loop Bool"
+0F00,PokemonMotionResource?,16,"trg Int, file Int, param3 Int, param4 Int"
+1000,PokemonMotionResourceTapu?,28,"param1 Unknown, param2 Int, param3 Int, param4 Int, param5 Int, param6 Int, param7 Unknown"
+1100,PokemonMotionStopResource,8,"trg Int, slot Int"
+1200,PokemonAttackMotion,8,"alternate_timing? Bool, motion Int"
+1300,PokemonSetMotionSpeed,8,"trg Int, speed Float"
+1400,PokemonIntroMotion,4,trg Int
+1500,PokemonEdgeEnable,8,"trg Int, visible Bool"
+1600,PokemonShaderCol,36,"trg Int, start_col ListFloat, start_pow Float, end_col ListFloat, end_pow Float"
+1700,PokemonShaderFullPower,8,"trg Int, isEnable Bool"
+1800,PokemonFollowMode,76,"trg Int, grpNo Int, node String, isPos Bool, isRot Bool, isScl Bool, pos ListFloat, rot ListFloat"
+1900,PokemonSpMoveReset,4,trg Int
+1A00,PokemonSpMoveShake,28,"trg Int, srate Float, erate Float, sdec Float, edec Float, axis Int, isFlip Bool"
+1B00,PokemonSetOriginScale,4,trg Int
+1C00,PokemonSetEnableFloat,12,"trg Int, enable Bool, visible Bool"
+1D00,PokemonRareEffect,4,trg Int
+1E00,PokemonLookAt,20,"trg Int, node Int, ofs ListFloat"
+1F00,PokemonSetEye,12,"trg Int, type Int, pokeGroup Bool"
+2000,LabelCamera,0,
+2100,CameraMovePosition,36,"pos ListFloat, trg ListFloat, fov Float, move Int, relative Bool"
+2200,CameraMoveRelativePoke,60,"poke Int, node Int, pos ListFloat, trg ListFloat, fov Float, rate Int, isFlip Bool, isScale Bool, isRot Bool, forceUpdate Bool, move Int"
+2300,CameraMoveSpecialPos,44,"posTrg Int, pos ListFloat, trg ListFloat, fov Float, isFlip Bool, isRot Bool, move Int"
+2400,CameraReset,4,move Int
+2500,CameraRotateTrg,16,"angle Int, move Int, isFlip Int, flipTrg Int"
+2600,CameraRotatePos,16,"angle Int, move Int, isFlip Int, flipTrg Int"
+2700,CameraRotatePosPoke,8,"posTrg Int, move Int"
+2800,CameraShake,16,"srate Float, erate Float, dec Float, axis Int"
+2900,CameraAnimationPoke,44,"camFile Int, anmFile Int, trg Int, node Int, pos ListFloat, isFlip Bool, isScale Bool, isRot Bool, forceUpdate Bool"
+2A00,CameraAnimationPosition,24,"camFile Int, anmFile Int, pos ListFloat, isFlip Bool"
+2B00,CameraAnimationTrainer,72,"camFile Int, anmFile Int, trg Int, node String, pos ListFloat, isFlip Bool, isScale Bool, isRot Bool, forceUpdate Bool"
+2C00,CameraAnimationDoubleIntro,52,"envfile Int, motfileA Int, motfileB Int, motfileC Int, trgA Int, trgB Int, node Int, pos ListFloat, isFlip Bool, isRot Bool, forceUpdate Bool"
+2D00,CameraAnimationEnd,4,isHoldPos Bool
+2E00,CameraAnimationRotate,4,pos Float
+2F00,CameraAnimationScale,12,pos ListFloat
+3000,CameraAnimationChangeSpeed,4,speed Float
+3100,LabelParticle,0,
+3200,ParticleCreate,20,"file Int, index Int, isMulti Bool, drawType Int, rotOrder Int"
+3300,ParticleStop,0,
+3400,ParticleDelete,0,
+3500,ParticleMovePosition,16,"pos ListFloat, relative Bool"
+3600,ParticleMoveRelativePoke,44,"trg Int, node Int, pos ListFloat, rate Int, isFlip Bool, isScale Bool, isRot Bool, isRotPos Bool, forceUpdate Bool"
+3700,ParticleMoveSpecialPos,24,"pos Int, ofs ListFloat, isFlip Bool, isRot Bool"
+3800,ParticleMoveRelativeModel,36,"grpNo Int, node String"
+3900,ParticleScale,16,"scale ListFloat, relative Bool"
+3A00,ParticleRotate,16,"scale ListFloat, relative Bool"
+3B00,ParticleRotatePoke,16,"dirPoke Int, node Int, ofs Float, vertical Bool"
+3C00,USUMcommand60,16,"param1 unknown, param2 unknown, param3 unknown, param4 unknown"
+3D00,ParticleFollowModel,72,"grpNo Int, node String, isPos Bool, isRot Bool, isScl Bool, pos ListFloat, rot ListFloat"
+3E00,ParticleFollowPoke,32,"isEnable Bool, pos Int, node Int, posOfs ListFloat, isRot Bool, isScl Bool"
+3F00,ParticleFollowTrainer,76,"isEnable Bool, trg Int, node String, isPos Bool, isRot Bool, isScl Bool, pos ListFloat, rot ListFloat"
+4000,ParticleSetAutoRotate,4,isEnable Bool
+4100,ParticlCameraAutoRotate,4,length Float
+4200,ParticleSpMoveReset,0,
+4300,ParticleSpMoveShake,20,"srate Float, erate Float, sdec Float, edec Float, axis Int"
+4400,LabelModel,0,
+4500,ModelCreate,16,"file Int, isMulti Bool, drawType Int, rotOrder Int"
+4600,ModelCreateBall,8,"index Int, trgChara Int"
+4700,ModelDelete,0,
+4800,ModelMovePosition,16,"pos ListFloat, relative Bool"
+4900,ModelMoveRelativePoke,44,"trg Int, node Int, pos ListFloat, rate Int, isFlip Bool, isScale Bool, isRot Bool, isRotPos Bool, forceUpdate Bool"
+4A00,ModelMoveSpecialPos,24,"pos Int, ofs ListFloat, isFlip Bool, isRot Bool"
+4B00,ModelScale,16,"scale ListFloat, relative Bool"
+4C00,ModelRotate,16,"scale ListFloat, relative Bool"
+4D00,ModelRotatePoke,16,"dirPoke Int, node Int, ofs Float, vertical Bool"
+4E00,ModelRotateOffset,16,"scale ListFloat, relative Bool"
+4F00,ModelVisible,4,visible Bool
+5000,ModelFollowModel,72,"grpNo Int, node String, isPos Bool, isRot Bool, isScl Bool, pos ListFloat, rot ListFloat"
+5100,ModelFollowPoke,32,"isEnable Bool, pos Int, node Int, posOfs ListFloat, isRot Bool, isScl Bool"
+5200,ModelFollowTrainer,84,"isEnable Bool, trg Int, node String, isPos Bool, isRot Bool, isScl Bool, pos ListFloat, rot ListFloat, changeLight Bool, checkVisible Bool"
+5300,ModelAttachTrainer,44,"isEnable Bool, trg Int, node String, changeLight Bool"
+5400,ModelSetAutoRotate,4,isEnable Bool
+5500,ModelAutoCameraRotate,4,length Float
+5600,ModelSetConstantColor,52,"matName String, colNo Int, col ListFloat, alpha Float"
+5700,ModelLightDir,20,"dir ListFloat, flip Bool, flipTrg Int"
+5800,ModelSetAnimation,12,"file Int, loop Bool, slot Int"
+5900,USUMcommand89,4,param1 Unknown
+5A00,ModelSetAnimationSpeed,8,"speed Float, slot Int"
+5B00,ModelReplaceTexture,40,"file Int, matName String, texNo Int"
+5C00,ModelReplaceTextureTrainer,44,"trg Int, type Int, matName String, texNo Int"
+5D00,ModelSpMoveReset,0,
+5E00,ModelSpMoveShake,20,"srate Float, erate Float, sdec Float, edec Float, axis Int"
+5F00,LabelSound,0,
+6000,Sound2DPlay,28,"file Int, category Int, player Int, volume Int, pan Int, pantype Int, pitch Int, tempo Int"
+6100,SoundCtrlVolume,8,"start_vol Int, end_vol Int"
+6200,SoundCtrlPan,8,"start_pan Int, end_pan Int"
+6300,SoundCtrlPitch,8,"start_pitch Int, end_pitch Int"
+6400,SoundCtrlTempo,8,"start_tempo Int, end_tempo Int"
+6500,SoundPlayVoice,4,trg Int
+6600,SoundPlayVoiceId,8,"param1 Unknown, param2 Unknown"
+6700,Sound3DSetParam,24,"priReduction Int, panRange Float, sonic Float, interiaSize Float, maxVolDist Float, unitDist Float"
+6800,Sound3DPlay,24,"file Int, category Int, player Int, volume Int, pan Int, pitch Int, debug Int"
+6900,Sound3DStop,4,fade Int
+6A00,Sound3DMovePosition,16,"pos ListFloat, relative Bool"
+6B00,Sound3DMoveRelativePoke,24,"trg Int, node Int, pos ListFloat, rate Int"
+6C00,Sound3DMoveSpecialPos,24,"pos Int, ofs ListFloat, isFlip Bool, isRot Bool"
+6D00,Sound3DFollowPoke,20,"pos Int, node Int, posOfs ListFloat"
+6E00,Sound3DFollowObj,20,"type Int, trg Int, ofs ListFloat"
+6F00,Sound3DVoicePlay,16,"trg Int, volume Int, pitch Int, IsPinch Int"
+7000,Sound3DVoicePlayId,16,"param1 Unknown, param2 Int, param3 Int, volume Int, param5 Unknown"
+7100,SoundBGMVolume,4,volume Int
+7200,SoundZukanSE,8,"param1 Unknown, param2 Int"
+7300,LabelDisp,0,
+7400,GaugeDisp,12,"trg Int, visible Bool, isUpdate Bool"
+7500,GaugeDispAll,4,visible Bool
+7600,GaugeDamage,4,trg Int
+7700,BallBarDisp,4,trg Int
+7800,HitBack,8,"trg Int, isDefault Bool"
+7900,LabelEffectSp,0,
+7A00,EffSpBackColFlg,20,"visible Bool, col ListFloat, alpha Float"
+7B00,EffSpBackColSet,16,"col ListFloat, alpha Float"
+7C00,EffDispBg,8,"isDisp Bool, maskLink Bool"
+7D00,EffSpFadeIn,4,type Int
+7E00,EffSpFadeOut,16,"type Int, col ListFloat"
+7F00,EffLightDirection,12,dir ListFloat
+8000,EffCharaLightDirection,20,"flipTrg Int, reset Int, dir ListFloat"
+8100,EffCharaLightEnv,12,"trg Int, type Int, enable Bool"
+8200,EffCharaLightFile,12,"trg Int, envfile Int, enable Bool"
+8300,EffPokeLightDirection,20,"type Int, trg Int, dir ListFloat"
+8400,LabelCluster,0,
+8500,ClusterCreate,80,"file Int, fileAnm Int, useAnm Bool, drawType Int, rotOrder Int, spawnMax Int, spawnTime Int, spawnInterval Int, spawnNum Int, spawnRate Int, spawnLife Int, spawnType Int, spawnAxis Int, spawnSize ListFloat, spawnDegS Int, spawnDegE Int, spawnLen Int, isMulti Bool"
+8600,ClusterCreateEffect,72,"file Int, drawType Int, rotOrder Int, spawnMax Int, spawnTime Int, spawnInterval Int, spawnNum Int, spawnRate Int, spawnLife Int, spawnType Int, spawnAxis Int, spawnSize ListFloat, spawnDegS Int, spawnDegE Int, spawnLen Int, isMulti Bool"
+8700,ClusterMovePosition,16,"pos ListFloat, relative Bool"
+8800,ClusterMoveRelativePoke,44,"trg Int, node Int, pos ListFloat, rate Int, isFlip Bool, isScale Bool, isRot Bool, isRotPos Bool, forceUpdate Bool"
+8900,ClusterMoveSpecialPos,24,"pos Int, ofs ListFloat, isFlip Bool, isRot Bool"
+8A00,ClusterScale,16,"scale ListFloat, relative Bool"
+8B00,ClusterRotate,16,"scale ListFloat, relative Bool"
+8C00,ClusterRotatePoke,16,"dirPoke Int, node Int, ofs Float, vertical Bool"
+8D00,ClusterSpeedDiffuse,24,"center Int, offset ListFloat, spd Float, acc Float"
+8E00,ClusterSpeedDir,24,"rot ListFloat, rotRand Int, spd Float, acc Float"
+8F00,ClusterAccelGravity,24,"type Int, pos ListFloat, relative Bool, power Float"
+9000,ClusterStartScale,28,"min ListFloat, max ListFloat, sync Bool"
+9100,ClusterStartRotate,24,"min ListFloat, max ListFloat"
+9200,ClusterAnimeScale,80,"frame1 Int, scale1 ListFloat, frame2 Int, scale2 ListFloat, frame3 Int, scale3 ListFloat, frame4 Int, scale4 ListFloat, frame5 Int, scale5 ListFloat"
+9300,ClusterAnimeRotate,80,"frame1 Int, rotate1 ListFloat, frame2 Int, rotate2 ListFloat, frame3 Int, rotate3 ListFloat, frame4 Int, rotate4 ListFloat, frame5 Int, rotate5 ListFloat"
+9400,ClusterSetRefrect,20,"pos Float, relative Bool, refDir Int, refAct Int, brake Float"
+9500,ClusterSetSpawnTime,4,spawnTime Int
+9600,ClusterSetChild,12,"parent Int, type Int, follow Bool"
+9700,LabelTrainer,0,
+9800,TrainerMove,20,"trg Int, pos ListFloat, relative Bool"
+9900,TrainerMoveReset,8,"trg Int, origin Bool"
+9A00,TrainerRotate,20,"trg Int, rot ListFloat, relative Bool"
+9B00,TrainerDisp,8,"trg Int, isDisp Bool"
+9C00,TrainerDispAll,4,isDisp Bool
+9D00,TrainerDispOther,4,isDisp Bool
+9E00,TrainerDispShadow,8,"trg Int, isDisp Bool"
+9F00,TrainerChangeMotion,12,"trg Int, state Int, loop Int"
+A000,TrainerChangeMotionResource,12,"trg Int, file Int, loop Bool"
+A100,TrainerChangeMotionKisekae,12,"trg Int, file Int, loop Bool"
+A200,TrainerChangeMotionSpeed,8,"trg Int, speed Float"
+A300,TrainerSetMotionFrame,8,"trg Int, frame Float"
+A400,TrainerEdgeEnable,8,"trg Int, visible Bool"
+A500,LabelSpecial,0,
+A600,MessageDispStd,8,"MsgId Int, option Int"
+A700,MessageDispSet,8,"MsgId Int, option Int"
+A800,MessageHide,0,
+A900,SpecialWaitSequence,4,waitType Int
+AA00,SpecialSyncDemoFade,0,
+AB00,SpecialChangeWeather,4,type Int
+AC00,SpecialChangePokemon,8,"trg Int, noLoad Bool"
+AD00,SpecialTameVisible,8,"trg Int, visible Bool"
+AE00,SpecialMigawariVisible,8,"trg Int, visible Bool"
+AF00,SpecialMigawariVisibleZenryoku,8,"trg Int, visible Bool"
+B000,SpecialChainAttakDefine,48,"start1 Int, end1 Int, start2 Int, end2 Int, start3 Int, end3 Int, start4 Int, end4 Int, start5 Int, end5 Int, start6 Int, end6 Int"
+B100,SpecialFieldEffectCreate,4,type Int
+B200,SpecialDeleteCamera,8,"envfile Int, motfile Int"
+B300,SpecialDeleteParticle,4,file Int
+B400,SpecialDeleteModel,4,file Int
+B500,SpecialDeleteModelAnime,4,file Int
+B600,SpecialDeleteKisekaeAnime,4,file Int
+B700,SpecialFesTrainerSetup,4,isDisp Bool
+B800,MessageDispSFes,4,option Int
+B900,LabelRotom,0,
+BA00,RotomStartEvent,4,type Int
+BB00,RotomStartMessage,8,"type Int, opt Int"
+BC00,RotomDelete,0,
+BD00,TestLabel,0,
+BE00,TestSpecialCommand,20,"valType Int, valInt Int, ValVec ListFloat"
+BF00,DummyLabel,0,

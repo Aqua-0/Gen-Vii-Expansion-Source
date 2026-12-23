@@ -1,0 +1,2 @@
+.section .p2259a4,"ax"
+    bl APPLY_EVOLUTION_ITEM    @ ITEM EVOLUTION

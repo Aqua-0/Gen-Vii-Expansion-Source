@@ -1,0 +1,176 @@
+group,slot,move,name,byte,bit
+tm,0,526,Work Up,40,0
+tm,1,337,Dragon Claw,40,1
+tm,2,473,Psyshock,40,2
+tm,3,347,Calm Mind,40,3
+tm,4,46,Roar,40,4
+tm,5,92,Toxic,40,5
+tm,6,258,Hail,40,6
+tm,7,339,Bulk Up,40,7
+tm,8,474,Venoshock,41,0
+tm,9,237,Hidden Power,41,1
+tm,10,241,Sunny Day,41,2
+tm,11,269,Taunt,41,3
+tm,12,58,Ice Beam,41,4
+tm,13,59,Blizzard,41,5
+tm,14,63,Hyper Beam,41,6
+tm,15,113,Light Screen,41,7
+tm,16,182,Protect,42,0
+tm,17,240,Rain Dance,42,1
+tm,18,355,Roost,42,2
+tm,19,219,Safeguard,42,3
+tm,20,218,Frustration,42,4
+tm,21,76,Solar Beam,42,5
+tm,22,479,Smack Down,42,6
+tm,23,85,Thunderbolt,42,7
+tm,24,87,Thunder,43,0
+tm,25,89,Earthquake,43,1
+tm,26,216,Return,43,2
+tm,27,141,Leech Life,43,3
+tm,28,94,Psychic,43,4
+tm,29,247,Shadow Ball,43,5
+tm,30,280,Brick Break,43,6
+tm,31,104,Double Team,43,7
+tm,32,115,Reflect,44,0
+tm,33,482,Sludge Wave,44,1
+tm,34,53,Flamethrower,44,2
+tm,35,188,Sludge Bomb,44,3
+tm,36,201,Sandstorm,44,4
+tm,37,126,Fire Blast,44,5
+tm,38,317,Rock Tomb,44,6
+tm,39,332,Aerial Ace,44,7
+tm,40,259,Torment,45,0
+tm,41,263,Facade,45,1
+tm,42,488,Flame Charge,45,2
+tm,43,156,Rest,45,3
+tm,44,213,Attract,45,4
+tm,45,168,Thief,45,5
+tm,46,490,Low Sweep,45,6
+tm,47,496,Round,45,7
+tm,48,497,Echoed Voice,46,0
+tm,49,315,Overheat,46,1
+tm,50,211,Steel Wing,46,2
+tm,51,411,Focus Blast,46,3
+tm,52,412,Energy Ball,46,4
+tm,53,206,False Swipe,46,5
+tm,54,503,Scald,46,6
+tm,55,374,Fling,46,7
+tm,56,451,Charge Beam,47,0
+tm,57,507,Sky Drop,47,1
+tm,58,693,Brutal Swing,47,2
+tm,59,511,Quash,47,3
+tm,60,261,Will-O-Wisp,47,4
+tm,61,512,Acrobatics,47,5
+tm,62,373,Embargo,47,6
+tm,63,153,Explosion,47,7
+tm,64,421,Shadow Claw,48,0
+tm,65,371,Payback,48,1
+tm,66,684,Smart Strike,48,2
+tm,67,416,Giga Impact,48,3
+tm,68,397,Rock Polish,48,4
+tm,69,694,Aurora Veil,48,5
+tm,70,444,Stone Edge,48,6
+tm,71,521,Volt Switch,48,7
+tm,72,86,Thunder Wave,49,0
+tm,73,360,Gyro Ball,49,1
+tm,74,14,Swords Dance,49,2
+tm,75,19,Fly,49,3
+tm,76,244,Psych Up,49,4
+tm,77,523,Bulldoze,49,5
+tm,78,524,Frost Breath,49,6
+tm,79,157,Rock Slide,49,7
+tm,80,404,X-Scissor,50,0
+tm,81,525,Dragon Tail,50,1
+tm,82,611,Infestation,50,2
+tm,83,398,Poison Jab,50,3
+tm,84,138,Dream Eater,50,4
+tm,85,447,Grass Knot,50,5
+tm,86,207,Swagger,50,6
+tm,87,214,Sleep Talk,50,7
+tm,88,369,U-turn,51,0
+tm,89,164,Substitute,51,1
+tm,90,430,Flash Cannon,51,2
+tm,91,433,Trick Room,51,3
+tm,92,528,Wild Charge,51,4
+tm,93,57,Surf,51,5
+tm,94,555,Snarl,51,6
+tm,95,267,Nature Power,51,7
+tm,96,399,Dark Pulse,52,0
+tm,97,127,Waterfall,52,1
+tm,98,605,Dazzling Gleam,52,2
+tm,99,590,Confide,52,3
+special_tutor,0,520,Grass Pledge,56,0
+special_tutor,1,519,Fire Pledge,56,1
+special_tutor,2,518,Water Pledge,56,2
+special_tutor,3,338,Frenzy Plant,56,3
+special_tutor,4,307,Blast Burn,56,4
+special_tutor,5,308,Hydro Cannon,56,5
+special_tutor,6,434,Draco Meteor,56,6
+special_tutor,7,620,Dragon Ascent,56,7
+bp_tutor,0,450,Bug Bite,60,0
+bp_tutor,1,343,Covet,60,1
+bp_tutor,2,162,Super Fang,60,2
+bp_tutor,3,530,Dual Chop,60,3
+bp_tutor,4,324,Signal Beam,60,4
+bp_tutor,5,442,Iron Head,60,5
+bp_tutor,6,402,Seed Bomb,60,6
+bp_tutor,7,529,Drill Run,60,7
+bp_tutor,8,340,Bounce,61,0
+bp_tutor,9,67,Low Kick,61,1
+bp_tutor,10,441,Gunk Shot,61,2
+bp_tutor,11,253,Uproar,61,3
+bp_tutor,12,9,Thunder Punch,61,4
+bp_tutor,13,7,Fire Punch,61,5
+bp_tutor,14,8,Ice Punch,61,6
+bp_tutor,15,277,Magic Coat,61,7
+bp_tutor,16,335,Block,62,0
+bp_tutor,17,414,Earth Power,62,1
+bp_tutor,18,492,Foul Play,62,2
+bp_tutor,19,356,Gravity,62,3
+bp_tutor,20,393,Magnet Rise,62,4
+bp_tutor,21,334,Iron Defense,62,5
+bp_tutor,22,387,Last Resort,62,6
+bp_tutor,23,276,Superpower,62,7
+bp_tutor,24,527,Electroweb,63,0
+bp_tutor,25,196,Icy Wind,63,1
+bp_tutor,26,401,Aqua Tail,63,2
+bp_tutor,27,428,Zen Headbutt,63,3
+bp_tutor,28,406,Dragon Pulse,63,4
+bp_tutor,29,304,Hyper Voice,63,5
+bp_tutor,30,231,Iron Tail,63,6
+bp_tutor,31,20,Bind,63,7
+bp_tutor,32,173,Snore,64,0
+bp_tutor,33,282,Knock Off,64,1
+bp_tutor,34,235,Synthesis,64,2
+bp_tutor,35,257,Heat Wave,64,3
+bp_tutor,36,272,Role Play,64,4
+bp_tutor,37,215,Heal Bell,64,5
+bp_tutor,38,366,Tailwind,64,6
+bp_tutor,39,143,Sky Attack,64,7
+bp_tutor,40,220,Pain Split,65,0
+bp_tutor,41,202,Giga Drain,65,1
+bp_tutor,42,409,Drain Punch,65,2
+bp_tutor,43,264,Focus Punch,65,3
+bp_tutor,44,351,Shock Wave,65,4
+bp_tutor,45,352,Water Pulse,65,5
+bp_tutor,46,380,Gastro Acid,65,6
+bp_tutor,47,388,Worry Seed,65,7
+bp_tutor,48,180,Spite,66,0
+bp_tutor,49,495,After You,66,1
+bp_tutor,50,270,Helping Hand,66,2
+bp_tutor,51,271,Trick,66,3
+bp_tutor,52,478,Magic Room,66,4
+bp_tutor,53,472,Wonder Room,66,5
+bp_tutor,54,283,Endeavor,66,6
+bp_tutor,55,200,Outrage,66,7
+bp_tutor,56,278,Recycle,67,0
+bp_tutor,57,289,Snatch,67,1
+bp_tutor,58,446,Stealth Rock,67,2
+bp_tutor,59,285,Skill Swap,67,3
+bp_tutor,60,477,Telekinesis,67,4
+bp_tutor,61,502,Ally Switch,67,5
+bp_tutor,62,432,Defog,67,6
+bp_tutor,63,710,Liquidation,67,7
+bp_tutor,64,707,Stomping Tantrum,68,0
+bp_tutor,65,675,Throat Chop,68,1
+bp_tutor,66,673,Laser Focus,68,2
