@@ -1,0 +1,44 @@
+{
+  "format": "gen7-expansion-mechanics-cro-expansion-v1",
+  "profile_id": "usum_1.2",
+  "target": "RomFS/Battle.cro",
+  "growth": "0x20000",
+  "fill_byte": "00",
+  "hash_mode": "preserve_retail_hash_block",
+  "expected": {
+    "module_name": "Battle",
+    "file_size": "0x13d000",
+    "hash_block_sha256": "27b7e39d07b8b5ce56c05bd5d1cd4d7d96c691afd366bd4c239f218adb8e2992",
+    "segment_table": "0x10d008",
+    "segment_count": 5,
+    "code_segment": [
+      "0x180",
+      "0xfcea4",
+      0
+    ],
+    "rodata_segment": [
+      "0xfe000",
+      "0xe69c",
+      1
+    ],
+    "data_segment": [
+      "0x13bd88",
+      "0xe68",
+      2
+    ],
+    "bss_segment": [
+      "0x0",
+      "0xbaa0",
+      3
+    ],
+    "named_export_count": "0x6",
+    "import_module_count": "0x4",
+    "external_relocation_count": "0xb37",
+    "named_import_count": "0x37c",
+    "indexed_import_count": "0x0",
+    "anonymous_import_count": "0xb1",
+    "offset_export_count": "0x0",
+    "internal_relocation_count": "0x202b",
+    "static_relocation_count": "0x0"
+  }
+}

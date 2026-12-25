@@ -1,4 +1,4 @@
-/* UM 1.0. r5 = battle state, r8 = owner. Native queued commands, never
+/* r5 = battle state, r8 = owner. Native queued commands, never
    client UI calls. The caller's saved LR is restored by its own epilogue. */
 .macro window op
     mov r0,r5
@@ -6,7 +6,7 @@
     mov r2,r8
     bl RUN_BATTLE_EFFECT
 .endm
-.macro line id, who=r8, other=#0, queue=0x116060
+.macro line id, who=r8, other=#0, queue=QUEUE_NOTICE
     mov r0,r5
     ldr r1,=msg_\id
     mov r2,\who
@@ -75,7 +75,7 @@ notice_tea:
     window 1
     pop {r0-r3}
     bl PATCH_QUEUE_HP_CHANGE
-    line MotenashiNoKokoro,r8,r9,0x116054
+    line MotenashiNoKokoro,r8,r9,QUEUE_NOTICE_PAIR
     window 2
     b BATTLE_TARGET_1125C0
 /* Post-use event, once per berry. No window from power or AI probes. */
@@ -158,7 +158,7 @@ notice_sun:
     mov r1,r8
     mov r2,#1
     bl PATCH_QUEUE_WEATHER_CHANGE
-    line HihiironoKodo,r8,#0,0x116054
+    line HihiironoKodo,r8,#0,QUEUE_NOTICE_PAIR
     b PATCH_FINISH_ABILITY_EVENT
 1:  window 1
     line HihiironoKodo2
@@ -173,7 +173,7 @@ notice_terrain:
     mov r1,r8
     mov r2,#3
     bl PATCH_QUEUE_TERRAIN_CHANGE
-    line HydroEngine,r8,#0,0x116054
+    line HydroEngine,r8,#0,QUEUE_NOTICE_PAIR
     b PATCH_FINISH_ABILITY_EVENT
 1:  window 1
     line HydroEngine2

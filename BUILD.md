@@ -71,10 +71,12 @@ On Linux, run
 python build.py game --profile um10 --scope complete --output out/my-mod
 ```
 
-For **1.2**, keep the base game in `game` and put the matching update's decompressed executable at `update/code.bin`. Select `um12` or `us12` and add `--update-code update/code.bin`. The build uses base RomFS and the update executable. For example, Ultra Sun 1.2 on Windows uses
+For **1.2**, keep the base game in `game` for the data archives and models. Extract the matching update to `update` with its decompressed executable in `ExeFS/code.bin` and its CRO files in `RomFS`. Install the same update on the system you play on.
+
+Select `um12` or `us12`. The builder looks for `RomFS` beside the update's `ExeFS` folder. You can also specify it directly with `--update-romfs`, as in this Ultra Sun 1.2 example on Windows.
 
 ```powershell
-.venv\Scripts\python.exe build.py game --profile us12 --update-code update/code.bin --scope complete --output out/my-sun-mod
+.venv\Scripts\python.exe build.py game --profile us12 --update-code update/ExeFS/code.bin --update-romfs update/RomFS --scope complete --output out/my-sun-mod
 ```
 
 The first complete build can take a while. It compresses added models and saves a cache under `build/model-cache`. Later builds reuse unchanged bundles. Keep several GB of free space. If the model files live elsewhere, add `--expansion-models "folder containing index.bin"` with your folder name.

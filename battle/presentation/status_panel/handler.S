@@ -65,7 +65,7 @@ status_blocked:
     bl status_add
 status_factors:
 1:  adr r0,1b
-    ldr r1,=1b - 0xe047c
+    ldr r1,=1b - STATUS_FACTOR_POINTER
     sub r0,r0,r1
     ldr r0,[r0]
     cmp r0,#0

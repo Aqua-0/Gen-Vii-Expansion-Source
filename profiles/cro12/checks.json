@@ -1,0 +1,38 @@
+{
+  "RomFS/Battle.cro": {
+    "cro12": "f2b087063bd4fb24db745ac830d068decad863a9585afb852f03c5cfee7b7cb4",
+    "home_sha": "fcace273f7f3dfef396e7bf3b0e413659b54c474387ffa7609423ae2faaaf113"
+  },
+  "RomFS/Bag.cro": {
+    "cro12": "5b680e8b82864306e2114a560227ffea02af3e09198f337d59a76d7edf34e81a",
+    "home_sha": "b093b2953595a2791b30e46f96abe8791c9d891429355abcf1458f565d179029"
+  },
+  "RomFS/Finder.cro": {
+    "cro12": "92dfeb52ece7729eca97d22296b1efd350fca3ada719285dfae199bfac6f3dff",
+    "home_sha": "7f4cbff025f602e6d7c979906243f74b436ae73f64ab2e8954ee8082847cb108"
+  },
+  "RomFS/FinderStudioCapture.cro": {
+    "cro12": "e7709669aa57d3e00bfbb07836104bdc42566ba1d66b29e7035a03cc9ab4193b",
+    "home_sha": "99e75aedf7eb376e971caacb5775eb7a63e01583b203b2b6928b157ffa2f3ddf"
+  },
+  "RomFS/FinderStudioDecoration.cro": {
+    "cro12": "27c4fa248f572fc715fb7705d78627d38f21c7d380e3b99742d8809dc936c127",
+    "home_sha": "7f895e133fc98eb6f88e7a9bdce981848c0368524b67d726f670327b3259c5b1"
+  },
+  "RomFS/FinderStudioViewer.cro": {
+    "cro12": "2318534c53a2177045f8b3b7ac66c6b05a6bae0a385b04594a6604c57558f37f",
+    "home_sha": "5f758a5a28185df4970926d26496878b8f16f342f5c58c363e5e8f5a17392b72"
+  },
+  "RomFS/MyAlbum.cro": {
+    "cro12": "a562998b8cadf03305d32e818ed8c59a2fbd7ea87483a120fdb216e80f7a06ca",
+    "home_sha": "9aa536160a4dcd47bf6158f440abd21b64e5b85c2e463468960760e2174a6565"
+  },
+  "RomFS/Box.cro": {
+    "cro12": "a52d751ded6d9bf0ab3513ae8aa0385d5d2ec15bea4ee62669dc74fde2f85394",
+    "home_sha": "f25842be19c4fe7fe36e46c05427a9caa86be30f15117a4384e3e185ec51880f"
+  },
+  "RomFS/Status.cro": {
+    "cro12": "a469f024ea95020db455a3741520852ca82e548745c76b26d1b4024c350cecaa",
+    "home_sha": "9b35a13ad5fd7fae74409c8a33dc9eda9ebd0ce16b21dfd0673bca5408233302"
+  }
+}

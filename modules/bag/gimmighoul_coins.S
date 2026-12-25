@@ -2,7 +2,7 @@
 .arm
 
 /*
- * Custom use-item evolution behavior for the pinned Ultra Sun 1.0 Bag.cro.
+ * Custom use-item evolution behavior for Bag.cro.
  *
  * Gimmighoul Coin is deliberately cloned from the stock use-on-Pokemon
  * evolution-item path.  The evolution GARC therefore remains authoritative

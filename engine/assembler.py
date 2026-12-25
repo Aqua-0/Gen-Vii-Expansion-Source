@@ -25,7 +25,8 @@ def assemble(src, profile=None, target=None):
     includes = []
     if profile is not None:
         script = profile / script.relative_to(ROOT)
-        includes = [profile / (target + '.inc')]
+        if target is not None:
+            includes = [profile / (target + '.inc')]
     with tempfile.TemporaryDirectory() as tmp:
         obj=Path(tmp)/'patch.o'
         elf=Path(tmp)/'patch.elf'

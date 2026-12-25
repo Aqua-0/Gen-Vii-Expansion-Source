@@ -1,28 +1,39 @@
-"""UM 1.0 module patch sites. All addresses are CRO file offsets."""
+"""Patch each module using its revision-specific offsets. All addresses are CRO file offsets."""
 import hashlib,json,struct,tempfile
 from pathlib import Path
-from engine.assembler import apply,ROOT
+from engine.assembler import apply,ROOT,DEFAULT_PROFILE
 from engine.cro import expand_verified_source
 
-from .bag.sites import BAG
+from .bag.sites import bag_sites
 from .photo import sites as photo
 from .storage import sites as storage
-SITES={'Bag': BAG, **photo.SITES, **storage.SITES}
+SITES={'Bag': bag_sites(0x15e00), **photo.SITES, **storage.SITES}
 
-def build_module(name,source):
+def build_module(name, source, profile=DEFAULT_PROFILE):
+    sites = SITES[name]
+    if profile != DEFAULT_PROFILE:
+        changes = json.loads((profile/'modules/sites.json').read_text(encoding='utf-8'))[name]
+        if name == 'Bag':
+            # The updated Bag code extends into the old coin handler slot.
+            sites = bag_sites(0x15e40)
+        offsets = {int(k, 16): int(v, 16) for k, v in changes.items()}
+        sites = {offsets.get(i, i): op for i, op in sites.items()}
+
     if name=='Bag':
-        spec=json.loads((ROOT/'modules/bag/layout.json').read_text(encoding='utf-8'))
+        folder = (ROOT if profile == DEFAULT_PROFILE else profile)/'modules'
+        spec=json.loads((folder/'bag/layout.json').read_text(encoding='utf-8'))
         source=expand_verified_source(source,spec)[0]
     b=bytearray(source)
     if name=='Bag':
         for unit in ('gimmighoul_coins','reins_of_unity'):
-            apply(b,ROOT/'modules/bag'/(unit+'.S'))
+            layout = profile if profile != DEFAULT_PROFILE and unit == 'gimmighoul_coins' else None
+            apply(b, ROOT/'modules/bag'/(unit+'.S'), layout)
     with tempfile.TemporaryDirectory() as td:
         src=Path(td)/'sites.S'
         src.write_text('.syntax unified\n.arm\n'+''.join(
-            f'.section .p{i:x},"ax"\n {op}\n' for i,op in SITES[name].items()))
+            f'.section .p{i:x},"ax"\n {op}\n' for i,op in sites.items()))
         src.with_suffix('.ld').write_text('SECTIONS {\n'+''.join(
-            f'.p{i:x} 0x{i:x} : {{ *(.p{i:x}) }}\n' for i in SITES[name])+'}\n')
+            f'.p{i:x} 0x{i:x} : {{ *(.p{i:x}) }}\n' for i in sites)+'}\n')
         apply(b,src)
     if name!='Bag':
         # The original Status patch used a longer header region.

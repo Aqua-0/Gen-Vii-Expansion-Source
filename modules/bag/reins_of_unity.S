@@ -2,7 +2,7 @@
 .arm
 
 /*
- * Reins of Unity support for the pinned Ultra Sun 1.0 Bag.cro.
+ * Reins of Unity support for Bag.cro.
  *
  * The implementation deliberately reuses the retail fusion presentation,
  * party removal/restoration, and serialization fusion save data serialization.  Slot 1 is

@@ -20,12 +20,17 @@ def config(profile):
     return json.loads((profile/'target.json').read_text(encoding='utf-8'))
 
 
+def cro_profile(profile):
+    # Both editions share the same CROs within a game revision.
+    return profile.parent/config(profile).get('cro_profile', DEFAULT_PROFILE.name)
+
+
 def pinned_files(profile):
     # Start with the 39 shared fingerprints. Edition-specific files replace
     # whole entries, so no output can accidentally inherit another code hash.
     base = profile.parent/config(profile).get('base_profile', profile.name)
     result = {}
-    for folder in dict.fromkeys((DEFAULT_PROFILE, base, profile)):
+    for folder in dict.fromkeys((DEFAULT_PROFILE, base, cro_profile(profile), profile)):
         for name, entry in json.loads((folder/'checks.json').read_text(encoding='utf-8')).items():
             result[name] = dict(entry, retail=entry[folder.name])
     return result
@@ -63,27 +68,46 @@ def build_code(dump, original, profile, update_code=None, check=False):
     return code
 
 
-def build_battle(dump, profile=DEFAULT_PROFILE, check=False):
-    # Both editions have the same base Battle.cro. Its fingerprint gates
-    # every use of the shared expansion layout, including update builds.
+def module_input(dump, profile, name, update_romfs, expected):
+    if update_romfs is not None and 'base_profile' not in config(profile):
+        raise ValueError('--update-romfs requires a 1.2 profile')
+    folder = update_romfs if update_romfs is not None else dump/'RomFS'
+    path = folder/Path(name).name
+    if 'base_profile' in config(profile) and not path.is_file():
+        raise ValueError(f'Missing {path}. Supply the extracted 1.2 RomFS with --update-romfs.')
+    label = profile.name+' '+name
+    if 'base_profile' in config(profile):
+        label += ' from --update-romfs'
+    return verified_input(path, expected, label)
+
+
+def build_battle(dump, profile=DEFAULT_PROFILE, check=False, update_romfs=None):
     checks = pinned_files(profile)[BATTLE]
-    source = verified_input(dump/BATTLE, checks['retail'], BATTLE)
-    spec = json.loads((DEFAULT_PROFILE/'battle/layout.json').read_text(encoding='utf-8'))
+    source = module_input(dump, profile, BATTLE, update_romfs, checks['retail'])
+    layout = cro_profile(profile)
+    spec = json.loads((layout/'battle/layout.json').read_text(encoding='utf-8'))
     expanded, rec, _ = expand_verified_source(source, spec)
-    if len(rec.writes) != config(DEFAULT_PROFILE)['relocations']:
+    if len(rec.writes) != config(layout)['relocations']:
         raise ValueError('Unexpected number of relocated fields')
     battle = bytearray(expanded)
-    patch_units(battle, 'battle', False, DEFAULT_PROFILE)
+    patch_units(battle, 'battle', False, layout)
     if check and sha(battle) != checks['home_sha']:
         raise ValueError(f'{BATTLE} mismatch {sha(battle)}')
     return battle
 
 
-def build(dump, original=False, profile=DEFAULT_PROFILE, update_code=None, check=False):
-    return build_overlay(dump, original, 'pair', profile, update_code, check)
+def build(dump, original=False, profile=DEFAULT_PROFILE, update_code=None, check=False, update_romfs=None):
+    return build_overlay(dump, original, 'pair', profile, update_code, check, update_romfs)
 
 
-def build_overlay(dump, original, scope, profile=DEFAULT_PROFILE, update_code=None, check=False):
+def build_overlay(dump, original, scope, profile=DEFAULT_PROFILE, update_code=None,
+                  check=False, update_romfs=None):
+    if update_romfs is None and update_code is not None:
+        root = update_code.parent
+        for folder in ([root, root.parent] if root.name.lower() == "exefs" else [root]):
+            if (folder/'RomFS/Battle.cro').is_file():
+                update_romfs = folder/'RomFS'
+                break
     checks = pinned_files(profile)
     result = {}
     if scope in ('code', 'pair', 'all'):
@@ -91,13 +115,13 @@ def build_overlay(dump, original, scope, profile=DEFAULT_PROFILE, update_code=No
     elif update_code is not None:
         raise ValueError('--update-code requires code, pair or all scope')
     if scope in ('battle', 'pair', 'all'):
-        result['romfs/Battle.cro'] = build_battle(dump, profile, check)
+        result['romfs/Battle.cro'] = build_battle(dump, profile, check, update_romfs)
     if scope in ('modules', 'all'):
         from modules.patcher import SITES, build_module
         for module in SITES:
             name = 'RomFS/'+module+'.cro'
-            data = verified_input(dump/name, checks[name]['retail'], name)
-            generated = build_module(module, data)
+            data = module_input(dump, profile, name, update_romfs, checks[name]['retail'])
+            generated = build_module(module, data, cro_profile(profile))
             if check and sha(generated) != checks[name]['home_sha']:
                 raise ValueError('Module output mismatch '+name+' '+sha(generated))
             result['romfs/'+module+'.cro'] = generated
@@ -123,6 +147,8 @@ def main():
                    help='Default um10. Use us10 for Ultra Sun.')
     p.add_argument('--update-code', type=Path,
                    help='Extracted 1.2 code.bin to use with a matching 1.0 dump')
+    p.add_argument('--update-romfs', type=Path,
+                   help='Extracted 1.2 RomFS directory containing Battle.cro and other modules')
     p.add_argument('--scope', choices=(*SCOPES, 'complete'), default='pair')
     p.add_argument('--models', type=Path, default=None,
                    help='Path to extracted HOME models for --scope complete')
@@ -150,7 +176,7 @@ def main():
         p.error('Initialize the models submodule or use --expansion-models PATH')
     try:
         results = build_overlay(args.dump, args.original_outlines, 'all' if complete else args.scope,
-                                profile, args.update_code, args.check)
+                                profile, args.update_code, args.check, args.update_romfs)
     except (ValueError, OSError, subprocess.CalledProcessError, ImportError) as exc:
         p.error(str(exc))
     for key, data in results.items():

@@ -14,5 +14,6 @@
     "flip": "0x4bfb50",
     "cries": "0x4bbcf8"
   },
-  "base_profile": "um10"
+  "base_profile": "um10",
+  "cro_profile": "cro12"
 }

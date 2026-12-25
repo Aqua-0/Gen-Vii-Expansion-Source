@@ -30,7 +30,7 @@
   },
   "RomFS/FinderStudioViewer.cro": {
     "um10": "de954e347516029f67a691ca6222fc021f43c839c6586b36a66e200096ea4562",
-    "home_sha": "8b9b215a55d3eed3b767b332fce0faadcd294056111948b7c1fcbe1456e10158"
+    "home_sha": "2964b21939168a269c7adf014008c1cdb632cd5fbbd9664e343c0910d7ae496d"
   },
   "RomFS/MyAlbum.cro": {
     "um10": "dae85820f4999690371e789a542e5bbb125669812e2ee5e46a9488008254d0f4",
@@ -38,7 +38,7 @@
   },
   "RomFS/Status.cro": {
     "um10": "51922c6225cf79070455c555e88f2fa950ac3d378381ccb594c6916803c12d53",
-    "home_sha": "c149f4fe615653d04806dd88db571556590ab64850d290f25744c2b3b0831a99"
+    "home_sha": "4ccb5187f7f15085b5f0020380f67d400ad92371b5bb1f3872c791ad3e43db56"
   },
   "RomFS/a/0/1/1": {
     "um10": "f5f2cdc538087ae07f61da5ea32229e6e4b17aaf4828b07ed8eaf16fdd37f1da",
@@ -150,7 +150,7 @@
   },
   "RomFS/a/3/2/6": {
     "um10": "f2964b25ebadd677380d9c1046246977b16845db5516db3df53e62a3a90d7c14",
-    "home_sha": "0836d205050859a20120232a6fe8a5286ea20f8a05acb60d8f08b4566c027dcf"
+    "home_sha": "342ddd0e1085fca096a57f6c0ecf727c730b5afba9c83d01ca455a6622dbe194"
   },
   "RomFS/a/3/3/0": {
     "um10": "73b48272cc8b3efb5f3640f704d3f0eb58529f55c379300ce697472faf6101fe",
