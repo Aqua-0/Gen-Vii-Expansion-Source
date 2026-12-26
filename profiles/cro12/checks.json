@@ -1,11 +1,11 @@
 {
   "RomFS/Battle.cro": {
     "cro12": "f2b087063bd4fb24db745ac830d068decad863a9585afb852f03c5cfee7b7cb4",
-    "home_sha": "f0e1d410eb9792dfdc95426e332ea24111b13e609ec828663cd44ef606bdb1dc"
+    "home_sha": "a0f1513c73f8ee084cf09b60be6c40081852093767a7be07417a0cbb2def5df9"
   },
   "RomFS/Bag.cro": {
     "cro12": "5b680e8b82864306e2114a560227ffea02af3e09198f337d59a76d7edf34e81a",
-    "home_sha": "a8ae6df702439a18ba36e0c32e1f8285c374dc04694b216f87e69c2e863dd18e"
+    "home_sha": "d9d222a68a11af17861395f6ee4697cb6e9078a8645047dcfb903d140b4f7ac0"
   },
   "RomFS/Finder.cro": {
     "cro12": "92dfeb52ece7729eca97d22296b1efd350fca3ada719285dfae199bfac6f3dff",

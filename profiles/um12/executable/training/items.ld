@@ -22,6 +22,6 @@ SECTIONS {
  .read_sp_attack 0x3b0c84 : { *(.read_sp_attack) }
  .read_sp_defense 0x3b0d24 : { *(.read_sp_defense) }
  .read_speed 0x3b0dc4 : { *(.read_speed) }
- .text 0x4bba00 : { *(.text) }
- ASSERT(. <= 0x4bbaa4, "Training code overlaps evolution checks")
+ .text 0x24d10 : { *(.text) }
+ ASSERT(. <= 0x24db4, "Training code overlaps evolution checks")
 }

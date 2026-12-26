@@ -31,6 +31,9 @@ additional_level_checks:
     bne     check_known_move
     b       level_passed
 
+    .ltorg
+
+.section .branches, "ax"
 /* Use the original nature even if a mint changed stat growth. */
 amped:
     ldr     r0, [r6, #12]

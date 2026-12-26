@@ -1,5 +1,10 @@
 {
   "title": "00040000001B5000",
+  "layeredfs": {
+    "text": "0x4b99f0",
+    "rodata": "0x566948",
+    "data": "0x5a3d48"
+  },
   "bases": {
     "executable/abilities/storage": "0x100000",
     "executable/audio/cry_lookup": "0x100000",

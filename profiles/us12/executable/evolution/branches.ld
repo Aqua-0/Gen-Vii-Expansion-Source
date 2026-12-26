@@ -10,6 +10,8 @@ check_progress = 0x4bbe14;
 SECTIONS {
  .trade_branch 0x3add70 : { *(.trade_branch) }
  .level_branch 0x3adfb4 : { *(.level_branch) }
- .text 0x4bbaa4 : { *(.text) }
- ASSERT(. <= 0x4bbb28, "Evolution checks overlap Ultra Space")
+ .text 0x24db4 : { *(.text) }
+ ASSERT(. <= 0x24e00, "Evolution checks exceed alignment padding")
+ .branches 0x2b3c0 : { *(.branches) }
+ ASSERT(. <= 0x2b400, "Evolution branches exceed alignment padding")
 }

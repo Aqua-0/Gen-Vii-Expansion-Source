@@ -48,6 +48,16 @@ def retail_code(dump):
     return path if path.exists() else path.with_name('.code.bin')
 
 
+def check_layeredfs(retail, code, layout):
+    # Luma installs the redirector after .text and the path after .rodata
+    # (or .data if there is no room). Offsets are relative to code.bin.
+    for segment, size in (('text', 0x130), ('rodata', 0x28), ('data', 0x28)):
+        start = int(layout[segment], 16)
+        end = start + size
+        if end > len(code) or code[start:end] != retail[start:end]:
+            raise ValueError(f'Patch overlaps LayeredFS {segment} space at {start:#x}')
+
+
 def build_code(dump, original, profile, update_code=None, check=False):
     target = config(profile)
     checks = pinned_files(profile)[CODE]
@@ -59,9 +69,15 @@ def build_code(dump, original, profile, update_code=None, check=False):
         base = profile.parent/target['base_profile']
         verified_input(path, pinned_files(base)[CODE]['retail'], base.name+' '+CODE)
         path = update_code
-    code = bytearray(verified_input(path, checks['retail'], profile.name+' '+CODE))
+    retail = verified_input(path, checks['retail'], profile.name+' '+CODE)
+    # Training and evolution routines occupy alignment gaps before the video tables.
+    for start, end in ((0x24d10, 0x24e00), (0x2b3c0, 0x2b400)):
+        if retail[start:end] != b'\xff' * (end - start):
+            raise ValueError(f'Expected executable padding at {start:#x}')
+    code = bytearray(retail)
     patch_units(code, 'code', original, profile)
     tables.install(code, ROOT/'executable', target['tables'])
+    check_layeredfs(retail, code, target['layeredfs'])
     expected = checks['original' if original else 'home_sha']
     if check and sha(code) != expected:
         raise ValueError(f'{CODE} mismatch {sha(code)} expected {expected}')
