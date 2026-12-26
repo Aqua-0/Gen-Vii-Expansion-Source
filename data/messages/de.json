@@ -3802,6 +3802,10 @@
    "2130": [
     "Der Panzer von \u0010\u0002Ă\u0000 von \u0010\u0002Ā\n\nfunkelt und verzerrt die\nWechselwirkungen zwischen den Typen!",
     0
+   ],
+   "2131": [
+    "\u0010\u0002Ă\u0000 kommt dank der Fluchttasche zurück!",
+    0
    ]
   }
  },
@@ -4329,6 +4333,78 @@
    "1023": [
     "Einer der mysteriösen Mega-Steine. Wird er von\neinem Darkrai getragen, kann es im Kampf eine\nMega-Entwicklung durchführen.",
     0
+   ],
+   "522": [
+    "Der Träger wird nicht mehr durch Fallen und\nandere Objekte beeinträchtigt, die auf dem\nBoden liegen.",
+    0
+   ],
+   "523": [
+    "Schlägt eine Attacke des Trägers mangels\nGenauigkeit fehl, steigt im Gegenzug dessen\nInitiative stark an.",
+    0
+   ],
+   "524": [
+    "Erleidet der Träger eine Senkung seiner\nStatuswerte, wird er mit einem\nTeam-Mitglied ausgewechselt.",
+    0
+   ],
+   "525": [
+    "Senkt die Initiative des Trägers, wenn\nBizarroraum wirkt.",
+    0
+   ],
+   "526": [
+    "Erhöht bei Einsatz einer Geräusch-Attacke\nden Spezial-Angriff des Trägers.",
+    0
+   ],
+   "527": [
+    "Der Träger ist gegen die Effekte von Regen\nund Sonnenlicht geschützt.",
+    0
+   ],
+   "528": [
+    "Verhindert, dass Attacken oder Fähigkeiten\nanderer Pokémon die Statuswerte des Trägers\nsenken.",
+    0
+   ],
+   "529": [
+    "Schützt den Träger vor Zusatzeffekten\ngegnerischer Attacken.",
+    0
+   ],
+   "530": [
+    "Der Träger erzielt mit Serien-Attacken\nhäufiger eine hohe Trefferzahl.",
+    0
+   ],
+   "531": [
+    "Ein Item zum Tragen. Es ermöglicht dem\nTräger einmalig, die Statuswerterhöhungen\neines Gegners zu kopieren.",
+    0
+   ],
+   "885": [
+    "Verstärkt Faustattacken des Trägers und\nverhindert dabei den direkten Kontakt mit\ndem Ziel.",
+    0
+   ],
+   "886": [
+    "Verhindert, dass andere Pokémon die\nFähigkeit des Trägers ändern oder\nunterdrücken.",
+    0
+   ],
+   "887": [
+    "Dieses besondere Metall löst bei einem\nbestimmten Pokémon die Entwicklung aus.",
+    0
+   ],
+   "888": [
+    "Wechselt zwischen der ersten regulären und\nder versteckten Fähigkeit eines Pokémon.",
+    0
+   ],
+   "889": [
+    "Mit diesem Kabel entwickeln sich bestimmte\nPokémon auch ohne Tausch.",
+    0
+   ],
+   "890": [
+    "Ein mit Beeren gefüllter Mochi, der alle\nBasispunkte eines Pokémon zurücksetzt.",
+    0
+   ],
+   "891": [
+    "Legt fest, welches Wesen die Statuswerte\neines Pokémon beeinflusst. Mehrfach\nverwendbar.",
+    0
+   ],
+   "892": [
+    "Trägt Arceus diese Tafel, passen sich sein\nTyp und der von Urteilskraft dem Ziel an.",
+    0
    ]
   }
  },
@@ -4654,6 +4730,78 @@
    "1023": [
     "Darkrainit",
     2
+   ],
+   "522": [
+    "Plateauschuhe",
+    32
+   ],
+   "523": [
+    "Fehlschlagschutz",
+    0
+   ],
+   "524": [
+    "Fluchttasche",
+    1
+   ],
+   "525": [
+    "Bizarroservice",
+    0
+   ],
+   "526": [
+    "Halsspray",
+    2
+   ],
+   "527": [
+    "Allzweckschirm",
+    0
+   ],
+   "528": [
+    "Neutralschmuck",
+    0
+   ],
+   "529": [
+    "Tarnumhang",
+    0
+   ],
+   "530": [
+    "Gezinkter Würfel",
+    0
+   ],
+   "531": [
+    "Kopierkraut",
+    2
+   ],
+   "885": [
+    "Boxhandschuh",
+    0
+   ],
+   "886": [
+    "Fähigkeitenschild",
+    0
+   ],
+   "887": [
+    "Legierungsmetall",
+    2
+   ],
+   "888": [
+    "Fähigkeiten-Pflaster",
+    2
+   ],
+   "889": [
+    "Verbindungsschnur",
+    1
+   ],
+   "890": [
+    "Neuanfangs-Mochi",
+    0
+   ],
+   "891": [
+    "Wesens-Minze",
+    1
+   ],
+   "892": [
+    "Legendentafel",
+    1
    ]
   }
  },
@@ -4979,6 +5127,78 @@
    "1023": [
     "Darkrainite",
     2
+   ],
+   "522": [
+    "Plateauschuhe",
+    32
+   ],
+   "523": [
+    "Fehlschlagschutze",
+    0
+   ],
+   "524": [
+    "Fluchttaschen",
+    1
+   ],
+   "525": [
+    "Bizarroservice",
+    0
+   ],
+   "526": [
+    "Halssprays",
+    2
+   ],
+   "527": [
+    "Allzweckschirme",
+    0
+   ],
+   "528": [
+    "Neutralschmuck",
+    0
+   ],
+   "529": [
+    "Tarnumhänge",
+    0
+   ],
+   "530": [
+    "Gezinkte Würfel",
+    0
+   ],
+   "531": [
+    "Kopierkräuter",
+    2
+   ],
+   "885": [
+    "Boxhandschuhe",
+    0
+   ],
+   "886": [
+    "Fähigkeitenschilde",
+    0
+   ],
+   "887": [
+    "Legierungsmetall",
+    2
+   ],
+   "888": [
+    "Fähigkeiten-Pflaster",
+    2
+   ],
+   "889": [
+    "Verbindungsschnüre",
+    1
+   ],
+   "890": [
+    "Neuanfangs-Mochi",
+    0
+   ],
+   "891": [
+    "Wesens-Minzen",
+    1
+   ],
+   "892": [
+    "Legendentafeln",
+    1
    ]
   }
  },
@@ -5304,6 +5524,78 @@
    "1023": [
     "Darkrainit\u0010\u0003ᄁþĀe",
     2
+   ],
+   "522": [
+    "Plateauschuhe\u0010\u0003ᄁþ\u0000",
+    32
+   ],
+   "523": [
+    "Fehlschlagschutz\u0010\u0003ᄁþĀe",
+    0
+   ],
+   "524": [
+    "Fluchttasche\u0010\u0003ᄁþĀn",
+    1
+   ],
+   "525": [
+    "Bizarroservice\u0010\u0003ᄁþ\u0000",
+    0
+   ],
+   "526": [
+    "Halsspray\u0010\u0003ᄁþĀs",
+    2
+   ],
+   "527": [
+    "Allzweckschirm\u0010\u0003ᄁþĀe",
+    0
+   ],
+   "528": [
+    "Neutralschmuck\u0010\u0003ᄁþ\u0000",
+    0
+   ],
+   "529": [
+    "Tarnumh\u0010\u0003ᄁþЃangänge",
+    0
+   ],
+   "530": [
+    "Gezinkte\u0010\u0003ᄁþ\u0001r Würfel",
+    0
+   ],
+   "531": [
+    "Kopierkr\u0010\u0003ᄁþԃautäuter",
+    2
+   ],
+   "885": [
+    "Boxhandschuh\u0010\u0003ᄁþĀe",
+    0
+   ],
+   "886": [
+    "Fähigkeitenschild\u0010\u0003ᄁþĀe",
+    0
+   ],
+   "887": [
+    "Legierungsmetall\u0010\u0003ᄁþ\u0000",
+    2
+   ],
+   "888": [
+    "Fähigkeiten-Pflaster\u0010\u0003ᄁþ\u0000",
+    2
+   ],
+   "889": [
+    "Verbindungsschn\u0010\u0003ᄁþ̂urüre",
+    1
+   ],
+   "890": [
+    "Neuanfangs-Mochi\u0010\u0003ᄁþ\u0000",
+    0
+   ],
+   "891": [
+    "Wesens-Minze\u0010\u0003ᄁþĀn",
+    1
+   ],
+   "892": [
+    "Legendentafel\u0010\u0003ᄁþĀn",
+    1
    ]
   }
  },

@@ -233,8 +233,8 @@ slot,name,member,variant,file,git_blob
 0923-00,Pawmot,2572,shiny,shiny/923.png,aa0e93294f54c59df27a830f1691939d817ff802
 0924-00,Tandemaus,2573,portraits,924.png,83c39620d6cd372c8f55a56c44d548876b3fe329
 0924-00,Tandemaus,2574,shiny,shiny/924.png,34b305824b2a17724d65dff2c616adeb60310a87
-0925-00,Maushold,2575,portraits,925.png,885956d7d66642aa905f8746b68e79ff70f387d6
-0925-00,Maushold,2576,shiny,shiny/925.png,ba937fc8f42e3af0b58c25e11b5c8834c25abf8f
+0925-00,Maushold Family of Three,2575,portraits,10257.png,e0819c59370a3d473e23b9e0cb07e35deca0e97b
+0925-00,Maushold Family of Three,2576,shiny,shiny/10257.png,f21bfece627f577a124d3b283657f9391c1bc0cf
 0926-00,Fidough,2577,portraits,926.png,c630c7c7327bc3712e74d9abf4d993570f0be7df
 0926-00,Fidough,2578,shiny,shiny/926.png,4a2cf2a4f73183b09c1fd76d39e894a85d674d3a
 0927-00,Dachsbun,2579,portraits,927.png,8a746c59e5db0f777a017a31493c48b8d836e1ae
@@ -663,8 +663,8 @@ slot,name,member,variant,file,git_blob
 0905-01,Therian Enamorus,3002,shiny,shiny/10249.png,5da0dbfeac6c3a294ceaf314eec24d1238fa423a
 0916-01,Female Oinkologne,3003,portraits,10254.png,afad032df4ec813f8e88057ed2b9752fa6ac6974
 0916-01,Female Oinkologne,3004,shiny,shiny/10254.png,1545feabf6d77f5265c4567a550397c6f87db2e2
-0925-01,Maushold Family of Three,3005,portraits,10257.png,e0819c59370a3d473e23b9e0cb07e35deca0e97b
-0925-01,Maushold Family of Three,3006,shiny,shiny/10257.png,f21bfece627f577a124d3b283657f9391c1bc0cf
+0925-01,Maushold Family of Four,3005,portraits,925.png,885956d7d66642aa905f8746b68e79ff70f387d6
+0925-01,Maushold Family of Four,3006,shiny,shiny/925.png,ba937fc8f42e3af0b58c25e11b5c8834c25abf8f
 0931-01,Blue Squawkabilly,3007,portraits,10260.png,a935821392504adb0d418675e6ddc8aecbd5346b
 0931-01,Blue Squawkabilly,3008,shiny,shiny/10260.png,bf6c5b9d6fbf2ac481dfc21c393c65dd4ded8efa
 0931-02,Yellow Squawkabilly,3009,portraits,10261.png,9e928daca641618d11c10fd344d85844ca9fcb2f

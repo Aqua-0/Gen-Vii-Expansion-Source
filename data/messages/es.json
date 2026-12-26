@@ -3802,6 +3802,10 @@
    "2130": [
     "¡El \u0010\u0002Ă\u0000 de \u0010\u0002Ā\n ha hecho brillar\nsu caparazón y ha alterado su\ncompatibilidad entre tipos!",
     0
+   ],
+   "2131": [
+    "¡\u0010\u0002Ă\u0000 regresa gracias a la Mochila Escape!",
+    0
    ]
   }
  },
@@ -4329,6 +4333,78 @@
    "1023": [
     "Una de las misteriosas Megapiedras. Permite\nmegaevolucionar a Darkrai en combate.",
     4
+   ],
+   "522": [
+    "Anula los efectos de aquello que se coloca\na los pies del Pokémon para obstaculizarlo,\ncomo las trampas.",
+    0
+   ],
+   "523": [
+    "Aumenta mucho la Velocidad cuando el\nPokémon yerra el movimiento debido a la\nprecisión.",
+    0
+   ],
+   "524": [
+    "Si el portador ve reducidas sus\ncaracterísticas, será sustituido por otro\nPokémon del equipo.",
+    0
+   ],
+   "525": [
+    "Si lo lleva un Pokémon, reduce su Velocidad\ncuando se usa Espacio Raro.",
+    0
+   ],
+   "526": [
+    "Aumenta el Ataque Especial al emplear un\nmovimiento que usa sonido.",
+    0
+   ],
+   "527": [
+    "El portador se vuelve invulnerable a los\nefectos de la lluvia y del sol.",
+    0
+   ],
+   "528": [
+    "Impide que los movimientos o habilidades de\notros Pokémon reduzcan las características\ndel portador.",
+    0
+   ],
+   "529": [
+    "Protege a quien la lleve de los efectos\nsecundarios de los movimientos de sus\nrivales.",
+    0
+   ],
+   "530": [
+    "Un dado que siempre cae favorablemente. Los\nmovimientos de ataque múltiple de quien lo\nlleve golpearán más veces.",
+    0
+   ],
+   "531": [
+    "Permite a quien la lleve copiar una sola\nvez los aumentos de características de un\nrival.",
+    0
+   ],
+   "885": [
+    "Potencia los movimientos con los puños y\nevita que hagan contacto directo con el\nrival.",
+    0
+   ],
+   "886": [
+    "Un escudo muy bonito de aspecto singular.\nImpide que otros Pokémon cambien la\nhabilidad del Pokémon que lo lleva.",
+    0
+   ],
+   "887": [
+    "Curioso metal que hace evolucionar a una\ndeterminada especie de Pokémon. Está\nformado por distintas capas.",
+    0
+   ],
+   "888": [
+    "Permite alternar entre la primera habilidad\nnormal de un Pokémon y su habilidad oculta.",
+    0
+   ],
+   "889": [
+    "Un cordón que permite evolucionar a ciertos\nPokémon sin intercambiarlos.",
+    0
+   ],
+   "890": [
+    "La masa de este mochi está preparada con\nbayas. Restablece todos los puntos de base\nde un Pokémon.",
+    0
+   ],
+   "891": [
+    "Permite elegir qué naturaleza influye en\nlas características de un Pokémon. Es\nreutilizable.",
+    0
+   ],
+   "892": [
+    "Si la lleva Arceus, su tipo y el de\nSentencia se adaptan al objetivo.",
+    0
    ]
   }
  },
@@ -4653,6 +4729,78 @@
    ],
    "1023": [
     "Darkrainita",
+    1
+   ],
+   "522": [
+    "Botas Gruesas",
+    33
+   ],
+   "523": [
+    "Seguro Fallo",
+    0
+   ],
+   "524": [
+    "Mochila Escape",
+    1
+   ],
+   "525": [
+    "Servicio Raro",
+    0
+   ],
+   "526": [
+    "Espray Bucal",
+    0
+   ],
+   "527": [
+    "Parasol Multiuso",
+    0
+   ],
+   "528": [
+    "Amuleto Puro",
+    0
+   ],
+   "529": [
+    "Capa Furtiva",
+    1
+   ],
+   "530": [
+    "Dado Trucado",
+    0
+   ],
+   "531": [
+    "Hierba Copia",
+    1
+   ],
+   "885": [
+    "Guante de Boxeo",
+    0
+   ],
+   "886": [
+    "Escudo Habilidad",
+    0
+   ],
+   "887": [
+    "Metal Compuesto",
+    0
+   ],
+   "888": [
+    "Parche Habilidad",
+    0
+   ],
+   "889": [
+    "Cordón Unión",
+    0
+   ],
+   "890": [
+    "Mochi Reinicio",
+    0
+   ],
+   "891": [
+    "Menta Naturaleza",
+    1
+   ],
+   "892": [
+    "Tabla Legendaria",
     1
    ]
   }
@@ -4979,6 +5127,78 @@
    "1023": [
     "Darkrainitas",
     65
+   ],
+   "522": [
+    "Botas Gruesas",
+    33
+   ],
+   "523": [
+    "Seguros Fallo",
+    32
+   ],
+   "524": [
+    "Mochilas Escape",
+    33
+   ],
+   "525": [
+    "Servicios Raros",
+    32
+   ],
+   "526": [
+    "Espráis Bucales",
+    32
+   ],
+   "527": [
+    "Parasoles Multiuso",
+    32
+   ],
+   "528": [
+    "Amuletos Puros",
+    32
+   ],
+   "529": [
+    "Capas Furtivas",
+    33
+   ],
+   "530": [
+    "Dados Trucados",
+    32
+   ],
+   "531": [
+    "Hierbas Copia",
+    33
+   ],
+   "885": [
+    "Guantes de Boxeo",
+    32
+   ],
+   "886": [
+    "Escudos Habilidad",
+    32
+   ],
+   "887": [
+    "Metales Compuestos",
+    32
+   ],
+   "888": [
+    "Parches Habilidad",
+    32
+   ],
+   "889": [
+    "Cordones Unión",
+    32
+   ],
+   "890": [
+    "Mochis Reinicio",
+    32
+   ],
+   "891": [
+    "Mentas Naturaleza",
+    33
+   ],
+   "892": [
+    "Tablas Legendarias",
+    33
    ]
   }
  },
@@ -5303,6 +5523,78 @@
    ],
    "1023": [
     "Darkrainita\u0010\u0003ᄁþĀs",
+    1
+   ],
+   "522": [
+    "Botas Gruesas\u0010\u0003ᄁþ\u0000",
+    33
+   ],
+   "523": [
+    "Seguro\u0010\u0003ᄁþĀs Fallo",
+    0
+   ],
+   "524": [
+    "Mochila\u0010\u0003ᄁþĀs Escape",
+    1
+   ],
+   "525": [
+    "Servicio\u0010\u0003ᄁþ܅ Raros Raros",
+    0
+   ],
+   "526": [
+    "Espr\u0010\u0003ᄁþଈay Bucaláis Bucales",
+    0
+   ],
+   "527": [
+    "Parasol\u0010\u0003ᄁþȀes Multiuso",
+    0
+   ],
+   "528": [
+    "Amuleto\u0010\u0003ᄁþ܅ Puros Puros",
+    0
+   ],
+   "529": [
+    "Capa\u0010\u0003ᄁþਈ Furtivas Furtivas",
+    1
+   ],
+   "530": [
+    "Dado\u0010\u0003ᄁþਈ Trucados Trucados",
+    0
+   ],
+   "531": [
+    "Hierba\u0010\u0003ᄁþĀs Copia",
+    1
+   ],
+   "885": [
+    "Guante\u0010\u0003ᄁþĀs de Boxeo",
+    0
+   ],
+   "886": [
+    "Escudo\u0010\u0003ᄁþĀs Habilidad",
+    0
+   ],
+   "887": [
+    "Metal\u0010\u0003ᄁþഊ Compuestoes Compuestos",
+    0
+   ],
+   "888": [
+    "Parche\u0010\u0003ᄁþĀs Habilidad",
+    0
+   ],
+   "889": [
+    "Cord\u0010\u0003ᄁþЂónones Unión",
+    0
+   ],
+   "890": [
+    "Mochi\u0010\u0003ᄁþĀs Reinicio",
+    0
+   ],
+   "891": [
+    "Menta\u0010\u0003ᄁþĀs Naturaleza",
+    1
+   ],
+   "892": [
+    "Tabla\u0010\u0003ᄁþഋ Legendarias Legendarias",
     1
    ]
   }

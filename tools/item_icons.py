@@ -1,4 +1,4 @@
-"""Regenerate the 80 a061 replacement members with python -m tools.item_icons."""
+"""Regenerate the 98 a061 replacement members with python -m tools.item_icons."""
 import csv
 import io
 import struct
@@ -47,8 +47,8 @@ def encode(image):
 def compile_icons():
     with (ROOT/'manifest.csv').open(encoding='utf-8') as f:
         rows = list(csv.DictReader(f))
-    if [int(r['member']) for r in rows] != list(range(769, 849)):
-        raise ValueError('Expected all 80 item icons in a061 order')
+    if [int(r['member']) for r in rows] != list(range(769, 867)):
+        raise ValueError('Expected all 98 item icons in a061 order')
     for row in rows:
         yield encode(canvas(row))
 

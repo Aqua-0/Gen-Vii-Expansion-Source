@@ -2,7 +2,7 @@
   "format": "gen7-expansion-mechanics-cro-expansion-v1",
   "profile_id": "usum_1.2",
   "target": "RomFS/Bag.cro",
-  "growth": "0x1000",
+  "growth": "0x2000",
   "fill_byte": "00",
   "hash_mode": "preserve_retail_hash_block",
   "expected": {

@@ -4,7 +4,7 @@ method,trigger,argument
 2,Day friendship,0
 3,Night friendship,0
 4,Level up,0
-5,Trade,0
+5,Trade (minimum level if set),0
 6,Trade with held item,item
 7,Trade Shelmet and Karrablast,0
 8,Use item,item
@@ -40,5 +40,14 @@ method,trigger,argument
 38,Version specific night,version
 39,Summit,0
 40,Dusk,0
-41,Ultra Space level up,0
+41,Ultra Space level up,optional move ID (0 for none)
 42,Ultra Space item,item
+46,Level up with an Amped nature,0
+49,Level up while conscious with missing HP,minimum missing HP
+50,Level up after walking in the lead slot,steps (up to 1000)
+51,Level up after using Rage Fist (Primeape) or Psyshield Bash (Stantler),uses
+52,Level up with encryption constant divisible by 100,0
+53,Critical hits in one battle (Galarian Farfetch’d),hits
+54,Level up after recoil without fainting (male White-Striped Basculin),HP lost
+55,Level up after recoil without fainting (female White-Striped Basculin),HP lost
+58,Level up with encryption constant divisible by 100 and known move,move ID

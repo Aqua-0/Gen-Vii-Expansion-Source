@@ -21,7 +21,7 @@
 item_post_evolution_handler:
     ldr     r12, =869
     cmp     r7, r12
-    bne     1f
+    bne     clear_progress
     cmp     r5, #6
     bhi     1f
 

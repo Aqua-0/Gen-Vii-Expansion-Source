@@ -25,8 +25,8 @@ def build_module(name, source, profile=DEFAULT_PROFILE):
         source=expand_verified_source(source,spec)[0]
     b=bytearray(source)
     if name=='Bag':
-        for unit in ('gimmighoul_coins','reins_of_unity'):
-            layout = profile if profile != DEFAULT_PROFILE and unit == 'gimmighoul_coins' else None
+        for unit in ('gimmighoul_coins','reins_of_unity','training'):
+            layout = profile if profile != DEFAULT_PROFILE and unit != 'reins_of_unity' else None
             apply(b, ROOT/'modules/bag'/(unit+'.S'), layout)
     with tempfile.TemporaryDirectory() as td:
         src=Path(td)/'sites.S'

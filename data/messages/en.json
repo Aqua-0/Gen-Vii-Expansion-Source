@@ -3802,6 +3802,10 @@
    "2130": [
     "\u0010\u0002Ā\n’s \u0010\u0002Ă\u0000 made its shell\ngleam! It’s distorting type matchups!",
     0
+   ],
+   "2131": [
+    "\u0010\u0002Ă\u0000 is switched out with the Eject Pack!",
+    0
    ]
   }
  },
@@ -4329,6 +4333,78 @@
    "1023": [
     "One of a variety of mysterious Mega Stones. A Darkrai\nholding this stone will be able to Mega Evolve during\nbattle.",
     4
+   ],
+   "522": [
+    "Protects the holder from entry hazards.",
+    4
+   ],
+   "523": [
+    "Sharply raises Speed if the holder’s move\nmisses due to accuracy. Used once.",
+    4
+   ],
+   "524": [
+    "Switches the holder out when one of its\nstats falls. Used once.",
+    4
+   ],
+   "525": [
+    "Lowers the holder’s Speed when Trick Room\nis active. Used once.",
+    4
+   ],
+   "526": [
+    "Raises Sp. Atk after the holder uses a\nsound-based move. Used once.",
+    4
+   ],
+   "527": [
+    "Shields the holder from the effects of\nrain and harsh sunlight.",
+    4
+   ],
+   "528": [
+    "Protects the holder from stat reductions\ncaused by other Pokémon.",
+    4
+   ],
+   "529": [
+    "Protects the holder from additional\neffects of incoming attacks.",
+    4
+   ],
+   "530": [
+    "Makes the holder’s multistrike moves\nmore likely to hit many times.",
+    4
+   ],
+   "531": [
+    "Copies an opposing Pokémon’s stat\nincreases once.",
+    4
+   ],
+   "885": [
+    "Boosts punching moves and keeps them\nfrom making contact.",
+    4
+   ],
+   "886": [
+    "Protects the holder’s Ability from being\nchanged or suppressed.",
+    4
+   ],
+   "887": [
+    "A special metal that makes Duraludon\nevolve.",
+    4
+   ],
+   "888": [
+    "Switches a Pokémon between its Hidden\nAbility and its first regular Ability.",
+    4
+   ],
+   "889": [
+    "A cable that makes certain Pokémon\nevolve without a trade.",
+    4
+   ],
+   "890": [
+    "Resets all of a Pokémon’s effort points\nto zero.",
+    4
+   ],
+   "891": [
+    "Choose the nature that determines a\nPokémon’s stats. Can be used repeatedly.",
+    4
+   ],
+   "892": [
+    "When Arceus uses Judgment, this plate\nchanges its type to suit the target.",
+    4
    ]
   }
  },
@@ -4653,6 +4729,78 @@
    ],
    "1023": [
     "Darkranite",
+    0
+   ],
+   "522": [
+    "Heavy-Duty Boots",
+    32
+   ],
+   "523": [
+    "Blunder Policy",
+    0
+   ],
+   "524": [
+    "Eject Pack",
+    4
+   ],
+   "525": [
+    "Room Service",
+    0
+   ],
+   "526": [
+    "Throat Spray",
+    0
+   ],
+   "527": [
+    "Utility Umbrella",
+    0
+   ],
+   "528": [
+    "Clear Amulet",
+    0
+   ],
+   "529": [
+    "Covert Cloak",
+    0
+   ],
+   "530": [
+    "Loaded Dice",
+    0
+   ],
+   "531": [
+    "Mirror Herb",
+    0
+   ],
+   "885": [
+    "Punching Glove",
+    0
+   ],
+   "886": [
+    "Ability Shield",
+    4
+   ],
+   "887": [
+    "Metal Alloy",
+    0
+   ],
+   "888": [
+    "Ability Patch",
+    4
+   ],
+   "889": [
+    "Linking Cord",
+    0
+   ],
+   "890": [
+    "Fresh-Start Mochi",
+    0
+   ],
+   "891": [
+    "Nature Mint",
+    32
+   ],
+   "892": [
+    "Legend Plate",
     0
    ]
   }
@@ -4979,6 +5127,78 @@
    "1023": [
     "Darkranites",
     0
+   ],
+   "522": [
+    "Heavy-Duty Boots",
+    32
+   ],
+   "523": [
+    "Blunder Policies",
+    0
+   ],
+   "524": [
+    "Eject Packs",
+    4
+   ],
+   "525": [
+    "Room Service",
+    0
+   ],
+   "526": [
+    "Throat Sprays",
+    0
+   ],
+   "527": [
+    "Utility Umbrellas",
+    0
+   ],
+   "528": [
+    "Clear Amulets",
+    0
+   ],
+   "529": [
+    "Covert Cloaks",
+    0
+   ],
+   "530": [
+    "Loaded Dice",
+    0
+   ],
+   "531": [
+    "Mirror Herbs",
+    0
+   ],
+   "885": [
+    "Punching Gloves",
+    0
+   ],
+   "886": [
+    "Ability Shields",
+    4
+   ],
+   "887": [
+    "Metal Alloys",
+    0
+   ],
+   "888": [
+    "Ability Patches",
+    4
+   ],
+   "889": [
+    "Linking Cords",
+    0
+   ],
+   "890": [
+    "Fresh-Start Mochi",
+    0
+   ],
+   "891": [
+    "Nature Mint",
+    0
+   ],
+   "892": [
+    "Legend Plates",
+    0
    ]
   }
  },
@@ -5303,6 +5523,78 @@
    ],
    "1023": [
     "Darkranite\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "522": [
+    "Heavy-Duty Boots\u0010\u0003ᄁþ\u0000",
+    32
+   ],
+   "523": [
+    "Blunder Polic\u0010\u0003ᄁþ́yies",
+    0
+   ],
+   "524": [
+    "Eject Pack\u0010\u0003ᄁþĀs",
+    4
+   ],
+   "525": [
+    "Room Service\u0010\u0003ᄁþ\u0000",
+    0
+   ],
+   "526": [
+    "Throat Spray\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "527": [
+    "Utility Umbrella\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "528": [
+    "Clear Amulet\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "529": [
+    "Covert Cloak\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "530": [
+    "Loaded Dice\u0010\u0003ᄁþ\u0000",
+    0
+   ],
+   "531": [
+    "Mirror Herb\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "885": [
+    "Punching Glove\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "886": [
+    "Ability Shield\u0010\u0003ᄁþĀs",
+    4
+   ],
+   "887": [
+    "Metal Alloy\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "888": [
+    "Ability Patch\u0010\u0003ᄁþȀes",
+    4
+   ],
+   "889": [
+    "Linking Cord\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "890": [
+    "Fresh-Start Mochi\u0010\u0003ᄁþ\u0000",
+    0
+   ],
+   "891": [
+    "Nature Mint\u0010\u0003ᄁþ\u0000",
+    32
+   ],
+   "892": [
+    "Legend Plate\u0010\u0003ᄁþĀs",
     0
    ]
   }

@@ -1,5 +1,46 @@
+plate_affinity = 0x7f580;
+plate_combine = 0x7f57c;
+plate_usable = 0x60160;
+plate_damage = 0x18684;
+plate_set_type = 0x8de48;
+plate_get_type = 0x8e1a0;
+plate_set_form = 0x8ed7c;
+plate_read_field = 0x92a00;
+plate_fainted = 0x93cc0;
+plate_command = 0x8901c;
+plate_stock_check = 0xb71cc;
+stock_item_search = 0x824e0;
+stock_item_return = 0x82544;
+effective_weather = 0x84edc;
+cloak_status = 0xd8508;
+cloak_damage = 0xd84cc;
+cloak_effect = 0xd9a5c;
+cloak_reaction = 0xd8f84;
+cloak_hit = 0xdcd54;
+request_consumption = 0x89fe8;
+mark_activation = 0x61264;
+can_eject = 0x613e0;
+party_progress = 0x5bbd6c;
+battle_take_hp = 0x90dc0;
 SECTIONS
 {
+  .evo_critical 0x18b94 : { *(.evo_critical) }
+  .evo_copy 0x29078 : { *(.evo_copy) }
+  .evo_setup 0x61c88 : { *(.evo_setup) }
+  .evo_hp 0x84e68 : { *(.evo_hp) }
+  .evo_faint 0x90de4 : { *(.evo_faint) }
+  .evo_zero 0x91704 : { *(.evo_zero) }
+  .plate_RuntimeHook 0x152ec : { *(.plate_RuntimeHook) }
+  .plate_AiCanBenchHook 0x26068 : { *(.plate_AiCanBenchHook) }
+  .plate_UnremovableHook 0x6b19c : { *(.plate_UnremovableHook) }
+  .plate_UITypeHook 0x6db0c : { *(.plate_UITypeHook) }
+  .plate_AiAffinityHook 0x7b8d8 : { *(.plate_AiAffinityHook) }
+  .plate_AiDamageAffinityHook 0x7bd4c : { *(.plate_AiDamageAffinityHook) }
+  .plate_AiDamageParamHook 0x7bda0 : { *(.plate_AiDamageParamHook) }
+  .plate_AiDamageCallHook 0x7bdd0 : { *(.plate_AiDamageCallHook) }
+  .item_weather 0x188e8 : { *(.item_weather) }
+  .item_miss 0x1d55c : { *(.item_miss) }
+  .item_registration 0x824dc : { *(.item_registration) }
   . = 0xfe000; .text.move_alias : { *(.text.move_alias) }
   . = 0xfe300; .text.ability_dispatch : { *(.text.ability_dispatch) }
   . = 0xfe400; .text.ability_handler : { *(.text.ability_handler) }
@@ -74,5 +115,11 @@ SECTIONS
 
   . = 0x117000; .text.unified_messages : { *(.text.unified_messages) }
   ASSERT(. <= 0x11d000, "message reserve overflow")
+  .text.held_items 0x11d000 : { *(.text.held_items) }
+  ASSERT(. <= 0x11d800, "Held items overflow")
+  .text.legend_plate 0x11d800 : { *(.text.legend_plate) }
+  ASSERT(. <= 0x11dd80, "Legend Plate overflow")
+  .text.battle_evolution 0x11dd80 : { *(.text.battle_evolution) }
+  ASSERT(. <= 0x11e000, "Battle evolution overflow")
   /DISCARD/ : { *(.ARM.attributes) *(.comment) *(.note*) }
 }

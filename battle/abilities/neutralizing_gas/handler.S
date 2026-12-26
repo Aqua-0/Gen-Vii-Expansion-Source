@@ -47,7 +47,7 @@ expanded_ability_gas_blocks_factor:
     bl      ability_ignores_neutralizing_gas
     cmp     r0, #0
     bne     2f
-    bl      expanded_ability_neutralizing_gas_active
+    bl      gas_against_holder
     pop     {r4, pc}
 2:
     mov     r0, #0

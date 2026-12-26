@@ -197,3 +197,8 @@
 .include "battle/moves/double_shock/messages.S"
 .include "battle/moves/poltergeist/messages.S"
 .include "battle/abilities/protosynthesis_quark_drive/messages.S"
+.include "battle/items/registration.S"
+.include "battle/items/passive.S"
+.include "battle/items/consumable.S"
+.include "battle/items/legend_plate.S"
+.include "battle/events/evolution.S"

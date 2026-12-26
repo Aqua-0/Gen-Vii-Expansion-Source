@@ -26,7 +26,7 @@ expanded_ability_event_dispatch:
     b       delegate_to_move_dispatch
 1:
     cmp     r0, #REM_FACTOR_ABILITY
-    bne     delegate_to_move_dispatch
+    bne     check_item_event
     mov     r0, r7
     bl      expanded_ability_is_custom_ability
     cmp     r0, #0

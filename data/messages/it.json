@@ -3802,6 +3802,10 @@
    "2130": [
     "\u0010\u0001ဂ\u0010\u0002ᔁ\u0000\u0010\u0002Ă\u0000 di \u0010\u0002Ā\n fa risplendere la\nsua corazza e altera i rapporti tra i tipi!",
     0
+   ],
+   "2131": [
+    "\u0010\u0002봆\u0000\u0010\u0002Ă\u0000 è sostituito grazie allo Zainofuga!",
+    0
    ]
   }
  },
@@ -4329,6 +4333,78 @@
    "1023": [
     "Una delle misteriose Megapietre. Data a Darkrai,\ngli permette di megaevolversi durante la lotta.",
     4
+   ],
+   "522": [
+    "Protegge il Pokémon che ce l’ha dagli\neffetti di trappole e di altri ostacoli\npiazzati ai suoi piedi.",
+    8
+   ],
+   "523": [
+    "Se una mossa non va a segno a causa della\nscarsa precisione, la Velocità aumenta di\nmolto.",
+    8
+   ],
+   "524": [
+    "Strumento da dare a un Pokémon. Se le sue\nstatistiche diminuiscono, viene sostituito\nda un altro Pokémon della squadra.",
+    8
+   ],
+   "525": [
+    "Se un Pokémon ha questo strumento quando il\ncampo di lotta è sotto l’effetto di\nDistortozona, la sua Velocità diminuisce.",
+    8
+   ],
+   "526": [
+    "Aumenta l’Attacco Speciale quando il\nPokémon usa una mossa basata sul suono.",
+    8
+   ],
+   "527": [
+    "Strumento da dare a un Pokémon. Protegge\ndagli effetti causati dalla pioggia e dalla\nluce solare intensa.",
+    8
+   ],
+   "528": [
+    "Impedisce che le abilità o le mosse di\naltri Pokémon riducano le statistiche di\nchi lo porta.",
+    8
+   ],
+   "529": [
+    "Manto con cappuccio che protegge chi lo\nindossa dagli effetti aggiuntivi delle\nmosse subite.",
+    8
+   ],
+   "530": [
+    "Permette a chi lo porta di mandare a segno\npiù colpi con le mosse multicolpo.",
+    8
+   ],
+   "531": [
+    "Strumento monouso da dare a un Pokémon.\nPermette di fare propri gli aumenti di\nstatistiche di un Pokémon avversario.",
+    8
+   ],
+   "885": [
+    "Potenzia le mosse sferrate con i pugni e\nimpedisce il contatto diretto con il\nbersaglio.",
+    8
+   ],
+   "886": [
+    "Impedisce agli altri Pokémon di modificare\no annullare l’abilità di chi lo porta.",
+    8
+   ],
+   "887": [
+    "Metallo particolare che fa evolvere\ndeterminate specie di Pokémon. È composto\nda vari strati.",
+    8
+   ],
+   "888": [
+    "Permette di passare dalla prima abilità\ncomune di un Pokémon a quella speciale e\nviceversa.",
+    8
+   ],
+   "889": [
+    "Un filo che permette a certi Pokémon di\nevolversi senza bisogno di uno scambio.",
+    8
+   ],
+   "890": [
+    "Mochi preparato con un impasto a base di\nbacche. Azzera tutti i punti base.",
+    8
+   ],
+   "891": [
+    "Permette di scegliere la natura che\ninfluenza le statistiche del Pokémon. Si\npuò riutilizzare.",
+    8
+   ],
+   "892": [
+    "Se la tiene Arceus, il suo tipo e quello di\nGiudizio si adattano al bersaglio.",
+    8
    ]
   }
  },
@@ -4653,6 +4729,78 @@
    ],
    "1023": [
     "Darkraite",
+    1
+   ],
+   "522": [
+    "Scarponi robusti",
+    40
+   ],
+   "523": [
+    "Fiascopolizza",
+    1
+   ],
+   "524": [
+    "Zainofuga",
+    8
+   ],
+   "525": [
+    "Distorservizio",
+    0
+   ],
+   "526": [
+    "Spray gola",
+    8
+   ],
+   "527": [
+    "Superombrello",
+    0
+   ],
+   "528": [
+    "Ciondolochiaro",
+    0
+   ],
+   "529": [
+    "Anonimanto",
+    4
+   ],
+   "530": [
+    "Dado truccato",
+    0
+   ],
+   "531": [
+    "Foglia carbone",
+    1
+   ],
+   "885": [
+    "Guantone",
+    0
+   ],
+   "886": [
+    "Scudo abilità",
+    8
+   ],
+   "887": [
+    "Metallo composito",
+    16
+   ],
+   "888": [
+    "Cerotto abilità",
+    0
+   ],
+   "889": [
+    "Filo dell’unione",
+    0
+   ],
+   "890": [
+    "Mochi del ripristino",
+    0
+   ],
+   "891": [
+    "Menta Natura",
+    1
+   ],
+   "892": [
+    "Lastraleggenda",
     1
    ]
   }
@@ -4979,6 +5127,78 @@
    "1023": [
     "Darkraiti",
     1
+   ],
+   "522": [
+    "Scarponi robusti",
+    40
+   ],
+   "523": [
+    "Fiascopolizze",
+    1
+   ],
+   "524": [
+    "Zainifuga",
+    8
+   ],
+   "525": [
+    "Distorservizi",
+    0
+   ],
+   "526": [
+    "Spray gola",
+    8
+   ],
+   "527": [
+    "Superombrelli",
+    0
+   ],
+   "528": [
+    "Ciondolichiari",
+    0
+   ],
+   "529": [
+    "Anonimanti",
+    4
+   ],
+   "530": [
+    "Dadi truccati",
+    0
+   ],
+   "531": [
+    "Foglie carbone",
+    1
+   ],
+   "885": [
+    "Guantoni",
+    0
+   ],
+   "886": [
+    "Scudi abilità",
+    8
+   ],
+   "887": [
+    "Metallo composito",
+    16
+   ],
+   "888": [
+    "Cerotti abilità",
+    0
+   ],
+   "889": [
+    "Fili dell’unione",
+    0
+   ],
+   "890": [
+    "Mochi del ripristino",
+    0
+   ],
+   "891": [
+    "Mente Natura",
+    1
+   ],
+   "892": [
+    "Lastreleggenda",
+    1
    ]
   }
  },
@@ -5303,6 +5523,78 @@
    ],
    "1023": [
     "Darkrait\u0010\u0003ᄁþāei",
+    1
+   ],
+   "522": [
+    "Scarponi robusti\u0010\u0003ᄁþ\u0000",
+    40
+   ],
+   "523": [
+    "Fiascopolizz\u0010\u0003ᄁþāae",
+    1
+   ],
+   "524": [
+    "Zain\u0010\u0003ᄁþāoifuga",
+    8
+   ],
+   "525": [
+    "Distorservizi\u0010\u0003ᄁþ\u0001o",
+    0
+   ],
+   "526": [
+    "Spray gola\u0010\u0003ᄁþ\u0000",
+    8
+   ],
+   "527": [
+    "Superombrell\u0010\u0003ᄁþāoi",
+    0
+   ],
+   "528": [
+    "Ciondol\u0010\u0003ᄁþ܇ochiaroichiari",
+    0
+   ],
+   "529": [
+    "Anonimant\u0010\u0003ᄁþāoi",
+    4
+   ],
+   "530": [
+    "Dad\u0010\u0003ᄁþਊo truccatoi truccati",
+    0
+   ],
+   "531": [
+    "Fogli\u0010\u0003ᄁþāae carbone",
+    1
+   ],
+   "885": [
+    "Guanton\u0010\u0003ᄁþāei",
+    0
+   ],
+   "886": [
+    "Scud\u0010\u0003ᄁþāoi abilità",
+    8
+   ],
+   "887": [
+    "Metallo composito\u0010\u0003ᄁþ\u0000",
+    16
+   ],
+   "888": [
+    "Cerott\u0010\u0003ᄁþāoi abilità",
+    0
+   ],
+   "889": [
+    "Fil\u0010\u0003ᄁþāoi dell’unione",
+    0
+   ],
+   "890": [
+    "Mochi del ripristino\u0010\u0003ᄁþ\u0000",
+    0
+   ],
+   "891": [
+    "Ment\u0010\u0003ᄁþāae Natura",
+    1
+   ],
+   "892": [
+    "Lastr\u0010\u0003ᄁþāaeleggenda",
     1
    ]
   }

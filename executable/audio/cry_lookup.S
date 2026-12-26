@@ -2,7 +2,6 @@
     .arm
     .text
     .global full_cry_lookup_cave
-    .global full_cry_lookup_table
 
 /*
  * Form-aware Pokémon-cry lookup.
@@ -19,8 +18,7 @@
  * one-wave CWARs beginning at member 5334.  Base clips occupy indices
  * species-808 (0..217).  Form slots span 218..287, with 285 unmapped.
  *
- * A generated sorted table is appended immediately at
- * full_cry_lookup_table.  Each record is:
+ * A generated sorted table lives in read-only padding.  Each record is:
  *
  *   u16 key       = species | (form << 11)
  *   u16 clip      = 0..287, or 0x8000 for base-cry fallback
@@ -40,7 +38,7 @@ full_cry_lookup_cave:
     bhs     stock_replay
 
     orr     r0, r4, r6, lsl #11
-    adr     r1, full_cry_lookup_table
+    ldr     r1, =cry_table
 1:
     ldr     r2, [r1], #4
     uxth    r3, r2
@@ -77,6 +75,3 @@ route_clip:
 base_voice_id:
     /* high u16 = first appended CWAR, low u16 = shared CSEQ. */
     .word   0x14d614d5
-
-full_cry_lookup_table:
-    /* Generated {u16 key, u16 clip} records are appended by the builder. */

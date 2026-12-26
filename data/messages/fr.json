@@ -3802,6 +3802,10 @@
    "2130": [
     "\u0010\u0002Ă\u0000 \u0010\u0002ᐈ\n\u0010\u0002Ā\n fait briller sa\ncarapace et fausse les affinités de type !",
     0
+   ],
+   "2131": [
+    "\u0010\u0002봆\u0000\u0010\u0002Ă\u0000 se retire grâce au Sac Fuite!",
+    0
    ]
   }
  },
@@ -4329,6 +4333,78 @@
    "1023": [
     "Une variété de Méga-Gemme.\nTenue par Darkrai, elle lui permet de\nméga-évoluer durant un combat.",
     4
+   ],
+   "522": [
+    "Objet à tenir. Le porteur ne subit plus les\neffets des pièges ou autres entraves posés\nsur le terrain.",
+    4
+   ],
+   "523": [
+    "Objet à tenir. Si une capacité échoue à\ncause de son manque de Précision, la\nVitesse du lanceur augmente beaucoup.",
+    4
+   ],
+   "524": [
+    "Si les stats du porteur baissent, il\nrevient vers son Dresseur et cède sa place\nà un coéquipier.",
+    4
+   ],
+   "525": [
+    "Objet à tenir. Lorsqu’une distorsion est\nactive, l’objet est consommé pour baisser\nla Vitesse du porteur.",
+    4
+   ],
+   "526": [
+    "Augmente l’Attaque Spéciale du porteur\nlorsqu’il utilise une capacité basée sur le\nson.",
+    4
+   ],
+   "527": [
+    "Objet à tenir. Il protège le porteur des\neffets de la pluie et des rayons du soleil.",
+    4
+   ],
+   "528": [
+    "Empêche les talents et les capacités des\nautres Pokémon de faire baisser les stats\ndu porteur.",
+    4
+   ],
+   "529": [
+    "Protège le porteur des effets additionnels\ndes capacités qu’il subit.",
+    4
+   ],
+   "530": [
+    "Permet au porteur de frapper plus de fois\navec les capacités qui portent plusieurs\ncoups.",
+    4
+   ],
+   "531": [
+    "Permet au porteur de copier une seule fois\nles hausses de stats d’un adversaire.",
+    4
+   ],
+   "885": [
+    "Renforce les capacités coups de poing du\nporteur et lui évite tout contact avec sa\ncible.",
+    4
+   ],
+   "886": [
+    "Objet à tenir. Un bouclier à l’aspect\nunique et mignon. Il empêche l’adversaire\nde changer le talent du porteur.",
+    4
+   ],
+   "887": [
+    "Un morceau de métal étrange qui permet de\nfaire évoluer une certaine espèce de\nPokémon.",
+    4
+   ],
+   "888": [
+    "Permet de passer du premier talent\nordinaire d’un Pokémon à son talent caché,\net inversement.",
+    4
+   ],
+   "889": [
+    "Un cordon qui permet de faire évoluer\ncertains Pokémon sans les échanger.",
+    4
+   ],
+   "890": [
+    "Un mochi contenant des Baies qui\nréinitialise tous les points de base d’un\nPokémon.",
+    4
+   ],
+   "891": [
+    "Permet de choisir la nature qui influence\nles stats d’un Pokémon. Réutilisable.",
+    4
+   ],
+   "892": [
+    "Si Arceus la tient, son type et celui de\nJugement s’adaptent à la cible.",
+    4
    ]
   }
  },
@@ -4653,6 +4729,78 @@
    ],
    "1023": [
     "Darkraïte",
+    1
+   ],
+   "522": [
+    "Grosses Bottes",
+    33
+   ],
+   "523": [
+    "Assurance Échec",
+    5
+   ],
+   "524": [
+    "Sac Fuite",
+    0
+   ],
+   "525": [
+    "Chariot Distordu",
+    0
+   ],
+   "526": [
+    "Spray Gorge",
+    0
+   ],
+   "527": [
+    "Parapluie Solide",
+    0
+   ],
+   "528": [
+    "Talisman Sain",
+    0
+   ],
+   "529": [
+    "Cape Obscure",
+    1
+   ],
+   "530": [
+    "Dé Pipé",
+    0
+   ],
+   "531": [
+    "Feuille Copieuse",
+    1
+   ],
+   "885": [
+    "Gant de Boxe",
+    0
+   ],
+   "886": [
+    "Garde-Talent",
+    0
+   ],
+   "887": [
+    "Métal Composite",
+    0
+   ],
+   "888": [
+    "Patch Talent",
+    0
+   ],
+   "889": [
+    "Fil de Liaison",
+    0
+   ],
+   "890": [
+    "Mochi Renouveau",
+    0
+   ],
+   "891": [
+    "Aromate Nature",
+    4
+   ],
+   "892": [
+    "Plaque Légende",
     1
    ]
   }
@@ -4979,6 +5127,78 @@
    "1023": [
     "Darkraïtes",
     65
+   ],
+   "522": [
+    "Grosses Bottes",
+    33
+   ],
+   "523": [
+    "Assurances Échec",
+    37
+   ],
+   "524": [
+    "Sacs Fuite",
+    32
+   ],
+   "525": [
+    "Chariots Distordus",
+    32
+   ],
+   "526": [
+    "Sprays Gorge",
+    32
+   ],
+   "527": [
+    "Parapluies Solides",
+    32
+   ],
+   "528": [
+    "Talismans Sains",
+    32
+   ],
+   "529": [
+    "Capes Obscures",
+    33
+   ],
+   "530": [
+    "Dés Pipés",
+    32
+   ],
+   "531": [
+    "Feuilles Copieuses",
+    33
+   ],
+   "885": [
+    "Gants de Boxe",
+    32
+   ],
+   "886": [
+    "Garde-Talents",
+    32
+   ],
+   "887": [
+    "Métaux Composites",
+    32
+   ],
+   "888": [
+    "Patchs Talent",
+    32
+   ],
+   "889": [
+    "Fils de Liaison",
+    32
+   ],
+   "890": [
+    "Mochis Renouveau",
+    32
+   ],
+   "891": [
+    "Aromates Nature",
+    36
+   ],
+   "892": [
+    "Plaques Légende",
+    33
    ]
   }
  },
@@ -5303,6 +5523,78 @@
    ],
    "1023": [
     "Darkraïte\u0010\u0003ᄁþĀs",
+    1
+   ],
+   "522": [
+    "Grosses Bottes\u0010\u0003ᄁþ\u0000",
+    33
+   ],
+   "523": [
+    "Assurance\u0010\u0003ᄁþĀs Échec",
+    5
+   ],
+   "524": [
+    "Sac\u0010\u0003ᄁþĀs Fuite",
+    0
+   ],
+   "525": [
+    "Chariot\u0010\u0003ᄁþଉ Distordus Distordus",
+    0
+   ],
+   "526": [
+    "Spray\u0010\u0003ᄁþĀs Gorge",
+    0
+   ],
+   "527": [
+    "Parapluie\u0010\u0003ᄁþइ Solides Solides",
+    0
+   ],
+   "528": [
+    "Talisman\u0010\u0003ᄁþ܅ Sains Sains",
+    0
+   ],
+   "529": [
+    "Cape\u0010\u0003ᄁþਈ Obscures Obscures",
+    1
+   ],
+   "530": [
+    "Dé\u0010\u0003ᄁþ܅ Pipés Pipés",
+    0
+   ],
+   "531": [
+    "Feuille\u0010\u0003ᄁþଉ Copieuses Copieuses",
+    1
+   ],
+   "885": [
+    "Gant\u0010\u0003ᄁþĀs de Boxe",
+    0
+   ],
+   "886": [
+    "Garde-Talent\u0010\u0003ᄁþĀs",
+    0
+   ],
+   "887": [
+    "Méta\u0010\u0003ᄁþഋl Compositeux Composites",
+    0
+   ],
+   "888": [
+    "Patch\u0010\u0003ᄁþĀs Talent",
+    0
+   ],
+   "889": [
+    "Fil\u0010\u0003ᄁþĀs de Liaison",
+    0
+   ],
+   "890": [
+    "Mochi\u0010\u0003ᄁþĀs Renouveau",
+    0
+   ],
+   "891": [
+    "Aromate\u0010\u0003ᄁþĀs Nature",
+    4
+   ],
+   "892": [
+    "Plaque\u0010\u0003ᄁþĀs Légende",
     1
    ]
   }

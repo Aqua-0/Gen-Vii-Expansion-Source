@@ -33,16 +33,25 @@ item_icon_lookup_r2_to_r1:
     bx      lr
 
 check_reused_ids:
-    /* Reclaimed Data Card IDs 505..520 map to members 833..848. */
-    mov     r1, #512
-    sub     r1, r1, #7
-    cmp     r2, r1
-    blo     stock_lookup
-    add     r1, r1, #15
-    cmp     r2, r1
+    /* Data Cards 505..531 skip the Prism slot at 521. */
+    add     r1, r2, #7
+    sub     r1, r1, #512
+    cmp     r1, #26
+    bhi     check_unused_ids
+    cmp     r1, #16
+    beq     stock_lookup
+    subhi   r1, r1, #1
+    b       reclaimed_icon
+
+check_unused_ids:
+    sub     r1, r2, #880
+    sub     r1, r1, #5
+    cmp     r1, #7
     bhi     stock_lookup
-    add     r1, r2, #320
-    add     r1, r1, #8
+    add     r1, r1, #26
+reclaimed_icon:
+    add     r1, r1, #832
+    add     r1, r1, #1
     bx      lr
 
 stock_lookup:

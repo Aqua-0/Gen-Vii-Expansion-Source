@@ -1,6 +1,9 @@
 {
   "code": [
     {
+      "path": "executable/training/items"
+    },
+    {
       "path": "executable/abilities/storage"
     },
     {
@@ -17,6 +20,15 @@
     },
     {
       "path": "executable/evolution/item_effects"
+    },
+    {
+      "path": "executable/evolution/ultra_space"
+    },
+    {
+      "path": "executable/evolution/branches"
+    },
+    {
+      "path": "executable/evolution/progress"
     },
     {
       "path": "executable/forms/held_items"
