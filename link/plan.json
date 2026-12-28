@@ -40,6 +40,9 @@
       "path": "executable/models/missing_motion_key"
     },
     {
+      "path": "executable/models/battle_pool"
+    },
+    {
       "path": "link/executable_sites"
     },
     {
