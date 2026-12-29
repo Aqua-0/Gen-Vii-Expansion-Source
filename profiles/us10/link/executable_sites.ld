@@ -40,6 +40,7 @@ SECTIONS {
  .p2d2c2c 0x2d2c28 : { *(.p2d2c2c) }
  .p2d30c0 0x2d30bc : { *(.p2d30c0) }
  .p2d5bdc 0x2d5bd8 : { *(.p2d5bdc) }
+ .egg_model 0x347810 : { *(.egg_model) }
  .p342e90 0x342e8c : { *(.p342e90) }
  .p347c80 0x347c7c : { *(.p347c80) }
  .p347cb0 0x347cac : { *(.p347cb0) }

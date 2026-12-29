@@ -70,8 +70,8 @@ def build_code(dump, original, profile, update_code=None, check=False):
         verified_input(path, pinned_files(base)[CODE]['retail'], base.name+' '+CODE)
         path = update_code
     retail = verified_input(path, checks['retail'], profile.name+' '+CODE)
-    # Training and evolution routines occupy alignment gaps before the video tables.
-    for start, end in ((0x24d10, 0x24e00), (0x2b3c0, 0x2b400)):
+    # Training, evolution and preview routines occupy alignment gaps before the video tables.
+    for start, end in ((0x24d10, 0x24e00), (0x2b3c0, 0x2b400), (0x319c0, 0x31a00)):
         if retail[start:end] != b'\xff' * (end - start):
             raise ValueError(f'Expected executable padding at {start:#x}')
     code = bytearray(retail)

@@ -43,6 +43,9 @@
       "path": "executable/models/battle_pool"
     },
     {
+      "path": "executable/models/preview_heap"
+    },
+    {
       "path": "link/executable_sites"
     },
     {
