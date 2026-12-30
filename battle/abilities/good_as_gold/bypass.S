@@ -65,7 +65,7 @@ expanded_ability_good_as_gold_full:
     mov     r1, #HANDEX_TOKWIN_IN
     mov     r2, r8
     bl      RUN_BATTLE_EFFECT
-    mov     r0, r5
+    bl      gold_immunity_notice
     mov     r1, #HANDEX_TOKWIN_OUT
     mov     r2, r8
     bl      RUN_BATTLE_EFFECT

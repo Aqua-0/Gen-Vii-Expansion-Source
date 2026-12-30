@@ -5,7 +5,7 @@ field_move_charge_move:
     beq     finish_field_move_event         /* never inherit Solar Beam's penalty */
     cmp     r6, #EVENT_TAME_START_FIXED
     beq     2f
-    b       field_move_allow            /* retain Solar Beam's charge message */
+    b       charge_move_notice
 1:
     mov     r0, #EVAR_POKEID_ATK
     bl      READ_EVENT_FIELD
@@ -15,7 +15,7 @@ field_move_charge_move:
     cmp     r7, ip
     bne     finish_field_move_event         /* Meteor Beam never skips in sun */
     mov     r0, r5
-    bl      READ_WEATHER
+    bl      move_weather_r8
     bl      IS_RAIN
     cmp     r0, #0
     beq     finish_field_move_event

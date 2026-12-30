@@ -1,35 +1,44 @@
-expanded_ability_mega_sol:
-    cmp     r6, #REM_EVENT_WAZA_POWER
-    beq     1f
-    cmp     r6, #REM_EVENT_CHECK_TAMETURN_SKIP
-    bne     finish_ability_event
-    bl      attacker_is_ability_holder
+@ The retail weather entry is a tail branch. Only move callbacks in
+@ this range have checked the user and kept its battler ID in r4.
+.pushsection .move_weather_entry,"ax"
+    b       callback_weather
+.popsection
+
+callback_weather:
+    adr     r2, callback_weather
+    ldr     r3, =callback_weather - FIRST_MOVE_WEATHER_RETURN
+    sub     r2, r2, r3
+    sub     r2, lr, r2
+    ldr     r3, =MOVE_WEATHER_SPAN
+    cmp     r2, r3
+    bhi     effective_weather
+    mov     r1, r4
+
+@ r0 = battle state, r1 = user ID. Keep passive and field weather intact.
+move_weather:
+    cmp     r1, #24
+    bhs     effective_weather
+    push    {r4, lr}
+    mov     r4, r0
+    bl      LOOK_UP_BATTLER
     cmp     r0, #0
-    beq     finish_ability_event
-    mov     r0, #REM_EVAR_WAZAID
-    bl      READ_EVENT_FIELD
-    cmp     r0, #76                 /* Solar Beam */
-    ldrne   ip, =669                /* Solar Blade */
-    cmpne   r0, ip
-    bne     finish_ability_event
-    mov     r0, #REM_EVAR_GEN_FLAG
-    mov     r1, #1
-    bl      WRITE_EVENT_FIELD
-    b       finish_ability_event
-1:
-    bl      attacker_is_ability_holder
-    cmp     r0, #0
-    beq     finish_ability_event
-    mov     r0, #REM_EVAR_WAZA_TYPE
-    bl      READ_EVENT_FIELD
-    cmp     r0, #REM_TYPE_FIRE
-    moveq   r1, #0x1800
-    beq     2f
-    cmp     r0, #REM_TYPE_WATER
-    moveq   r1, #0x0800
-    bne     finish_ability_event
-2:
-    mov     r0, #EVAR_WAZA_POWER_RATIO
-    bl      SCALE_EVENT_FIELD
-    b       finish_ability_event
+    movne   r1, #FINAL_BPP_ABILITY_EFFECTIVE
+    blne    READ_BATTLER_FIELD
+    ldr     ip, =313
+    cmp     r0, ip
+    moveq   r0, #1                  @ ordinary sunlight
+    popeq   {r4, pc}
+    mov     r0, r4
+    pop     {r4, lr}
+    b       effective_weather
+move_weather_r8:
+    mov     r1, r8
+    b       move_weather
+
+@ Move callbacks that also respect Utility Umbrella.
+holder_move_weather:
+    push    {r4, lr}
+    mov     r1, r4
+    bl      move_weather
+    b       filter_holder_weather
     .ltorg

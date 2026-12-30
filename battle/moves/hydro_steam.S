@@ -6,7 +6,7 @@ field_move_hydro_steam:
     cmp     r0, r8
     bne     finish_field_move_event
     mov     r0, r5
-    bl      READ_WEATHER
+    bl      move_weather_r8
     bl      IS_SUNLIGHT
     cmp     r0, #0
     beq     finish_field_move_event

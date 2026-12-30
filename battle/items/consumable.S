@@ -145,7 +145,7 @@ apply_item:
     bne     finish_ability_event
     mov     r0, #2
     str     r0, [r4, #0x28]
-    ldr     r3, [r4, #0x1c]
+    bl      stat_item_notice
     cmp     r3, #0
     beq     1f
     ldr     r0, [r4, #0x20]

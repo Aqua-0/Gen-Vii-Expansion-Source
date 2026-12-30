@@ -15,6 +15,7 @@ RIPEN_TYPE_RESISTANCE_RETURN = ADDR(.ripen_type_resistance) + 4;
 .p6aad4 0x6aad4 : { *(.p6aad4) }
 .p6ac10 0x6ac10 : { *(.p6ac10) }
 .p77628 0x77628 : { *(.p77628) }
+.tera_shell_affinity 0x818f8 : { *(.tera_shell_affinity) }
 RIPEN_APICOT_RETURN = ADDR(.ripen_apicot) + 4;
 .ripen_apicot 0xb91f4 : { *(.ripen_apicot) }
 RIPEN_GANLON_RETURN = ADDR(.ripen_ganlon) + 4;
@@ -81,7 +82,6 @@ RIPEN_TEMPORARY_MICLE_RETURN = ADDR(.ripen_temporary_micle) + 4;
 .p1124c8 0x1124c8 : { *(.p1124c8) }
 .p1124d8 0x1124d8 : { *(.p1124d8) }
 .p1125bc 0x1125bc : { *(.p1125bc) }
-.p1127f4 0x1127f4 : { *(.p1127f4) }
 .p112860 0x112860 : { *(.p112860) }
 .p112890 0x112890 : { *(.p112890) }
 .p112904 0x112904 : { *(.p112904) }

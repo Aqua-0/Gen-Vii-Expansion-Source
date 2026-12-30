@@ -202,3 +202,4 @@
 .include "battle/items/consumable.S"
 .include "battle/items/legend_plate.S"
 .include "battle/events/evolution.S"
+.include "battle/messages/battle_notices.S"

@@ -1,3 +1,4 @@
+stock_bypass_table = 0xb6db4;
 plate_affinity = 0x7f3c0;
 plate_combine = 0x7f3bc;
 plate_usable = 0x5ffdc;
@@ -24,6 +25,9 @@ party_progress = 0x5b9d6c;
 battle_take_hp = 0x909e8;
 SECTIONS
 {
+  .substitute_notice 0x1e298 : { *(.substitute_notice) }
+  .binding_notice 0xcadd4 : { *(.binding_notice) }
+  .move_weather_entry 0x7b844 : { *(.move_weather_entry) }
   .evo_critical 0x18b94 : { *(.evo_critical) }
   .evo_copy 0x29078 : { *(.evo_copy) }
   .evo_setup 0x61b04 : { *(.evo_setup) }
@@ -38,6 +42,32 @@ SECTIONS
   .plate_AiDamageAffinityHook 0x7bba0 : { *(.plate_AiDamageAffinityHook) }
   .plate_AiDamageParamHook 0x7bbf4 : { *(.plate_AiDamageParamHook) }
   .plate_AiDamageCallHook 0x7bc24 : { *(.plate_AiDamageCallHook) }
+  .item_shield_filter 0x962c8 : { *(.item_shield_filter) }
+  .item_swift_swim 0xd45c8 : { *(.item_swift_swim) }
+  .item_chlorophyll 0xd7634 : { *(.item_chlorophyll) }
+  .item_solar_power 0xdbcb0 : { *(.item_solar_power) }
+  .item_harvest 0xd5f18 : { *(.item_harvest) }
+  .item_growth 0xc4060 : { *(.item_growth) }
+  .item_solar_beam 0xcd4c8 : { *(.item_solar_beam) }
+  .item_weather_ball_type 0xcde94 : { *(.item_weather_ball_type) }
+  .item_weather_ball_power 0xcd6c0 : { *(.item_weather_ball_power) }
+  .item_weather_ball_check 0xcd6d0 : { *(.item_weather_ball_check) }
+  .item_rain_dish 0xd1270 : { *(.item_rain_dish) }
+  .item_leaf_guard 0xd6bb0 : { *(.item_leaf_guard) }
+  .item_hydration 0xd6d5c : { *(.item_hydration) }
+  .item_dry_skin_sun 0xd4c7c : { *(.item_dry_skin_sun) }
+  .item_dry_skin_rain 0xd4c90 : { *(.item_dry_skin_rain) }
+  .item_skin_sun 0xd6eb8 : { *(.item_skin_sun) }
+  .item_skin_rain 0xd6ecc : { *(.item_skin_rain) }
+  .item_solar_recoil 0xdb290 : { *(.item_solar_recoil) }
+  .item_solar_chip 0xdc328 : { *(.item_solar_chip) }
+  .item_forecast 0xda9e8 : { *(.item_forecast) }
+  .item_forecast_entry 0xdd698 : { *(.item_forecast_entry) }
+  .item_flower_attack 0xdae84 : { *(.item_flower_attack) }
+  .item_flower_defense 0xdadfc : { *(.item_flower_defense) }
+  .item_flower_stat 0xdb914 : { *(.item_flower_stat) }
+  .item_flower_ally 0xdc0e8 : { *(.item_flower_ally) }
+  .item_flower_friend 0xdddf0 : { *(.item_flower_friend) }
   .item_weather 0x188e8 : { *(.item_weather) }
   .item_miss 0x1d55c : { *(.item_miss) }
   .item_registration 0x8231c : { *(.item_registration) }
@@ -113,6 +143,8 @@ SECTIONS
   . = 0x00114400; .text.runtime_post_hit_fixes : { *(.text.runtime_post_hit_fixes) }
   . = 0x00114800; .text.runtime_ability_windows : { *(.text.runtime_ability_windows) }
 
+  .text.battle_notices 0x115800 : { *(.text.battle_notices) }
+  ASSERT(SIZEOF(.text.battle_notices) <= 0x800, "Battle notices exceed reserved space")
   . = 0x116000; .text.unified_messages : { *(.text.unified_messages) }
   ASSERT(. <= 0x11c000, "message reserve overflow")
   .text.held_items 0x11c000 : { *(.text.held_items) }

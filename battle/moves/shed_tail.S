@@ -16,6 +16,7 @@ effect_shed_tail:
     mov     r0, r5
     mov     r1, r9
     bl      CREATE_SUBSTITUTE
+shed_tail_substitute_return:
     cmp     r0, #0
     beq     finish_move_event
     mov     r0, r9

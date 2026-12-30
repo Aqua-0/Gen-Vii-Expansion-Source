@@ -20,7 +20,8 @@ hazard_entry:
  * the sun/rain multiplier, leaving the field weather intact. */
 defender_weather:
     push    {r4, lr}
-    bl      effective_weather
+    ldrb    r1, [r8, #FINAL_BPP_ID]   @ attacker in the damage calculator
+    bl      move_weather
     mov     r4, r0
     bl      IS_SUNLIGHT
     cmp     r0, #0
@@ -89,7 +90,7 @@ deny_change:
     mov     r0, #REM_EVAR_FAIL
     mov     r1, #1
     bl      WRITE_EVENT_FIELD
-    b       finish_ability_event
+    b       blocked_change_notice
 
 /* Use the retail Shield Dust callbacks with the item as their factor. */
 .macro callback event, target

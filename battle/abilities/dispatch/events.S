@@ -184,7 +184,7 @@ expanded_ability_event_dispatch:
     beq     expanded_ability_piercing_drill
     ldr     ip, =313
     cmp     r7, ip
-    beq     expanded_ability_mega_sol
+    beq     finish_ability_event       @ Mega Sol is handled by the weather getter
     ldr     ip, =314
     cmp     r7, ip
     beq     expanded_ability_spicy_spray

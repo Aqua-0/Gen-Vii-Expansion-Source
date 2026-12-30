@@ -6,7 +6,112 @@
 .section .item_miss,"ax"
     bl      record_accuracy_miss
 
+.section .item_shield_filter,"ax"
+    bl      shield_bypass_check
+.section .item_growth,"ax"
+    bl      holder_move_weather
+.section .item_swift_swim,"ax"
+    bl      holder_weather
+.section .item_chlorophyll,"ax"
+    bl      holder_weather
+.section .item_solar_power,"ax"
+    bl      holder_weather
+.section .item_harvest,"ax"
+    bl      holder_weather_r5
+
+.section .item_solar_beam,"ax"
+    bl      holder_move_weather
+.section .item_weather_ball_type,"ax"
+    bl      holder_move_weather
+.section .item_weather_ball_power,"ax"
+    bl      holder_move_weather
+.section .item_weather_ball_check,"ax"
+    bl      holder_move_weather
+.section .item_rain_dish,"ax"
+    bl      holder_weather
+.section .item_leaf_guard,"ax"
+    bl      holder_weather
+.section .item_hydration,"ax"
+    bl      holder_weather
+.section .item_dry_skin_sun,"ax"
+    bl      holder_weather_r5
+.section .item_dry_skin_rain,"ax"
+    bl      holder_weather_r5
+.section .item_skin_sun,"ax"
+    bl      holder_weather_r5
+.section .item_skin_rain,"ax"
+    bl      holder_weather_r5
+.section .item_solar_recoil,"ax"
+    bl      holder_weather_field
+.section .item_solar_chip,"ax"
+    bl      holder_weather_field
+.section .item_forecast,"ax"
+    bl      holder_weather_r5
+.section .item_forecast_entry,"ax"
+    bl      holder_weather_r6
+.section .item_flower_attack,"ax"
+    bl      holder_weather_r5
+.section .item_flower_defense,"ax"
+    bl      holder_weather_r5
+.section .item_flower_stat,"ax"
+    bl      holder_weather
+.section .item_flower_ally,"ax"
+    bl      holder_weather_r5
+.section .item_flower_friend,"ax"
+    bl      holder_weather_r5
+
 .section .text.held_items,"ax"
+/* The stock skip callback already saved r4 and lr. Its caller supplied
+ * the candidate's battler ID immediately after the ability number. */
+shield_bypass_check:
+    push    {r4, lr}
+    mov     r4, r0
+    ldr     r0, [sp, #20]
+    bl      active_item
+    sub     r1, r1, #884
+    cmp     r1, #2
+    moveq   r0, #0
+    popeq   {r4, pc}
+    mov     r0, r4
+    pop     {r4, lr}
+    b       stock_bypass_table
+
+/* Use the owner saved by each callback. Weather-change events read
+ * their new weather directly from the event instead of the field. */
+holder_weather_field:
+    push    {r4, lr}
+    mov     r4, r5
+    bl      READ_EVENT_FIELD
+    b       filter_holder_weather
+holder_weather_r6:
+    mov     r1, r6
+    b       holder_weather_id
+holder_weather_r5:
+    mov     r1, r5
+    b       holder_weather_id
+holder_weather:
+    mov     r1, r4
+holder_weather_id:
+    push    {r4, lr}
+    mov     r4, r1
+    bl      effective_weather
+filter_holder_weather:
+    mov     r2, r0
+    cmp     r0, #1
+    cmpne   r0, #2
+    cmpne   r0, #5
+    cmpne   r0, #6
+    popne   {r4, pc}
+    mov     r0, r4
+    mov     r4, r2
+    bl      active_item
+    sub     r1, r1, #520
+    cmp     r1, #7
+    moveq   r0, #0
+    movne   r0, r4
+    pop     {r4, pc}
+
+
 register_held_item:
     mov     r4, #0
     sub     ip, r5, #520
@@ -79,7 +184,7 @@ check_item_event:
     cmp     r9, #7
     beq     finish_ability_event
     cmp     r9, #8
-    beq     clear_amulet
+    beq     clear_amulet_event
     cmp     r9, #9
     beq     covert_cloak
     cmp     r9, #10

@@ -3806,6 +3806,134 @@
    "2131": [
     "\u0010\u0002봆\u0000\u0010\u0002Ă\u0000 se retire grâce au Sac Fuite!",
     0
+   ],
+   "2132": [
+    "\u0010\u0002Ă\u0000 détache sa\nqueue pour créer un leurre !",
+    0
+   ],
+   "2133": [
+    "\u0010\u0001ဂ\u0010\u0002ᐁ\u0000\u0010\u0002Ă\u0000 sauvage détache sa\nqueue pour créer un leurre !",
+    0
+   ],
+   "2134": [
+    "\u0010\u0001ဂ\u0010\u0002ᐁ\u0000\u0010\u0002Ă\u0000 ennemi détache sa\nqueue pour créer un leurre !",
+    0
+   ],
+   "2135": [
+    "\u0010\u0001ဂ\u0010\u0002ᐁ\u0000\u0010\u0002Ă\u0000 Dominant détache\nsa queue pour créer un leurre !",
+    0
+   ],
+   "2136": [
+    "\u0010\u0002Ă\u0000 s’apprête à faire\nun mauvais jeu de mots...",
+    0
+   ],
+   "2137": [
+    "\u0010\u0001ဂ\u0010\u0002ᐁ\u0000\u0010\u0002Ă\u0000 sauvage s’apprête à\nfaire un mauvais jeu de mots...",
+    0
+   ],
+   "2138": [
+    "\u0010\u0001ဂ\u0010\u0002ᐁ\u0000\u0010\u0002Ă\u0000 ennemi s’apprête à\nfaire un mauvais jeu de mots...",
+    0
+   ],
+   "2139": [
+    "\u0010\u0001ဂ\u0010\u0002ᐁ\u0000\u0010\u0002Ă\u0000 Dominant s’apprête à\nfaire un mauvais jeu de mots...",
+    0
+   ],
+   "2140": [
+    "La puissance du cosmos afflue\ndans le corps \u0010\u0002ᐈ\u0000\u0010\u0002Ă\u0000 !",
+    0
+   ],
+   "2141": [
+    "La puissance du cosmos afflue dans\nle corps \u0010\u0001ဂ\u0010\u0002ᐆ\u0000\u0010\u0002Ă\u0000 sauvage !",
+    0
+   ],
+   "2142": [
+    "La puissance du cosmos afflue dans\nle corps \u0010\u0001ဂ\u0010\u0002ᐆ\u0000\u0010\u0002Ă\u0000 ennemi !",
+    0
+   ],
+   "2143": [
+    "La puissance du cosmos afflue dans\nle corps \u0010\u0001ဂ\u0010\u0002ᐆ\u0000\u0010\u0002Ă\u0000 Dominant !",
+    0
+   ],
+   "2144": [
+    "\u0010\u0002Ă\u0000 absorbe\nde l’électricité !",
+    0
+   ],
+   "2145": [
+    "\u0010\u0001ဂ\u0010\u0002ᐁ\u0000\u0010\u0002Ă\u0000 sauvage\nabsorbe de l’électricité !",
+    0
+   ],
+   "2146": [
+    "\u0010\u0001ဂ\u0010\u0002ᐁ\u0000\u0010\u0002Ă\u0000 ennemi\nabsorbe de l’électricité !",
+    0
+   ],
+   "2147": [
+    "\u0010\u0001ဂ\u0010\u0002ᐁ\u0000\u0010\u0002Ă\u0000 Dominant\nabsorbe de l’électricité !",
+    0
+   ],
+   "2148": [
+    "\u0010\u0002Ă\u0000 est tombé\ndans un Troquenard !",
+    0
+   ],
+   "2149": [
+    "\u0010\u0001ဂ\u0010\u0002ᐁ\u0000\u0010\u0002Ă\u0000 sauvage est\ntombé dans un Troquenard !",
+    0
+   ],
+   "2150": [
+    "\u0010\u0001ဂ\u0010\u0002ᐁ\u0000\u0010\u0002Ă\u0000 ennemi est\ntombé dans un Troquenard !",
+    0
+   ],
+   "2151": [
+    "\u0010\u0001ဂ\u0010\u0002ᐁ\u0000\u0010\u0002Ă\u0000 Dominant est\ntombé dans un Troquenard !",
+    0
+   ],
+   "2152": [
+    "Le talent \u0010\u0002ᐈ\u0000\u0010\u0002Ă\u0000 est protégé\npar l’effet \u0010\u0002ᐆ\u0001\u0010\u0002ĉ\u0001 !",
+    0
+   ],
+   "2153": [
+    "Le talent \u0010\u0001ဂ\u0010\u0002ᐆ\u0000\u0010\u0002Ă\u0000 sauvage est\nprotégé par l’effet \u0010\u0002ᐆ\u0001\u0010\u0002ĉ\u0001 !",
+    0
+   ],
+   "2154": [
+    "Le talent \u0010\u0001ဂ\u0010\u0002ᐆ\u0000\u0010\u0002Ă\u0000 ennemi est\nprotégé par l’effet \u0010\u0002ᐆ\u0001\u0010\u0002ĉ\u0001 !",
+    0
+   ],
+   "2155": [
+    "Le talent \u0010\u0001ဂ\u0010\u0002ᐆ\u0000\u0010\u0002Ă\u0000 Dominant est\nprotégé par l’effet \u0010\u0002ᐆ\u0001\u0010\u0002ĉ\u0001 !",
+    0
+   ],
+   "2156": [
+    "L’effet \u0010\u0002ᐆ\u0001\u0010\u0002ĉ\u0001 empêche les\nstats \u0010\u0002ᐈ\u0000\u0010\u0002Ă\u0000 de baisser !",
+    0
+   ],
+   "2157": [
+    "L’effet \u0010\u0002ᐆ\u0001\u0010\u0002ĉ\u0001 empêche les stats\n\u0010\u0001ဂ\u0010\u0002ᐆ\u0000\u0010\u0002Ă\u0000 sauvage de baisser !",
+    0
+   ],
+   "2158": [
+    "L’effet \u0010\u0002ᐆ\u0001\u0010\u0002ĉ\u0001 empêche les stats\n\u0010\u0001ဂ\u0010\u0002ᐆ\u0000\u0010\u0002Ă\u0000 ennemi de baisser !",
+    0
+   ],
+   "2159": [
+    "L’effet \u0010\u0002ᐆ\u0001\u0010\u0002ĉ\u0001 empêche les stats\n\u0010\u0001ဂ\u0010\u0002ᐆ\u0000\u0010\u0002Ă\u0000 Dominant de baisser !",
+    0
+   ],
+   "2160": [
+    "\u0010\u0002Ă\u0000 copie les changements de stats\nde la cible grâce à la Feuille Copieuse !",
+    0
+   ],
+   "2161": [
+    "\u0010\u0001ဂ\u0010\u0002ᐁ\u0000\u0010\u0002Ă\u0000 sauvage copie les changements de\nstats de la cible grâce à la Feuille Copieuse !",
+    0
+   ],
+   "2162": [
+    "\u0010\u0001ဂ\u0010\u0002ᐁ\u0000\u0010\u0002Ă\u0000 ennemi copie les changements de\nstats de la cible grâce à la Feuille Copieuse !",
+    0
+   ],
+   "2163": [
+    "\u0010\u0001ဂ\u0010\u0002ᐁ\u0000\u0010\u0002Ă\u0000 Dominant copie les changements de\nstats de la cible grâce à la Feuille Copieuse !",
+    0
    ]
   }
  },
