@@ -178,6 +178,7 @@
 .include "battle/moves/alluring_voice/after_hit.S"
 .include "battle/messages/ability_windows.S"
 .include "battle/abilities/quick_draw/timing.S"
+.include "battle/abilities/soundproof.S"
 .include "battle/messages/queue.S"
 .include "battle/messages/remove_item.S"
 .include "battle/moves/doodle/messages.S"

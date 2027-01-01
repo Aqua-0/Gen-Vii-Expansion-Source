@@ -132,3 +132,35 @@ def install(code,folder,layout):
     if len(packed) != 0x224 or any(code[cry_start:cry_start+len(packed)]):
         raise ValueError('Expected empty space for the cry lookup table')
     code[cry_start:cry_start+len(packed)] = packed
+
+
+def install_mega_sources(code, romfs, layout):
+    from archives import gameplay, resources
+
+    def expanded(key):
+        source = romfs/'a'/key[0]/key[1]/key[2]
+        return gameplay.split(key, resources.generate(key, source.read_bytes()))
+
+    personal = expanded('017')
+    routes = expanded('015')
+    sources = {}
+    for species in range(1, 1026):
+        row = gameplay.fields('017', personal[species])
+        first = row['form_index']
+        for form in range(row['form_count'] if first else 1):
+            index = first + form - 1 if form else species
+            for target, *_ in gameplay.fields('015', routes[index])['routes']:
+                key = species | (target << 11)
+                if not 0 < target < 32:
+                    raise ValueError(f'Invalid Mega destination {species}:{target}')
+                # Shared destinations (Greninja) default to the first source.
+                sources.setdefault(key, form)
+
+    # The party cleanup loop stops at the first key >= the current form.
+    entries = sorted(sources.items()) + [(0xffff, 0)]
+    data = b''.join(struct.pack('<HBx', *entry) for entry in entries)
+    start = int(layout['cries'], 16) + 0x224
+    end = start + len(data)
+    if end > (start | 0xfff) + 1 or any(code[start:end]):
+        raise ValueError('No space for Mega source forms after the cry table')
+    code[start:end] = data

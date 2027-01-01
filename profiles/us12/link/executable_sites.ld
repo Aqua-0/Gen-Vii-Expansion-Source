@@ -43,6 +43,8 @@ SECTIONS {
  .p2d5bdc 0x2d70f0 : { *(.p2d5bdc) }
  .egg_model 0x34932c : { *(.egg_model) }
  .p342e90 0x3448bc : { *(.p342e90) }
+ .party_species 0x346760 : { *(.party_species) }
+ .party_mega 0x346788 : { *(.party_mega) }
  .p347c80 0x3497ac : { *(.p347c80) }
  .p347cb0 0x3497dc : { *(.p347cb0) }
  .p3ab280 0x3ace28 : { *(.p3ab280) }

@@ -54,9 +54,6 @@ unified_effect_no_retreat:
     bl      attacker_is_move_user
     cmp     r0, #0
     beq     finish_move_event
-    mov     r0, #1
-    str     r0, [r4, #0x1c]
-    str     r0, [r4, #0x34]
     mov     r9, #1
 2:
     mov     r0, r5
@@ -67,6 +64,9 @@ unified_effect_no_retreat:
     add     r9, r9, #1
     cmp     r9, #6
     blo     2b
+    bl      no_retreat_try_self_trap
+    cmp     r0, #0
+    beq     finish_move_event
     mov     r0, r5
     mov     r1, r8
     mov     r2, r8

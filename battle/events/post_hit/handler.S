@@ -56,7 +56,7 @@ runtime_post_hit_event_dispatch:
     ldr     ip, =310
     cmp     r7, ip
     beq     after_hit_poison_puppeteer
-    b       runtime_ability_window_dispatch
+    b       soundproof_check_user
 
 runtime_post_hit_move:
     ldrh    r7, [r4, #0x38]        /* move ID */

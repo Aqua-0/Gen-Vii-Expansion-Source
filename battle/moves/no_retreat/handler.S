@@ -9,9 +9,6 @@ effect_no_retreat:
     bl      attacker_is_move_user
     cmp     r0, #0
     beq     finish_move_event
-    mov     r0, #1
-    str     r0, [r4, #0x1c]
-    str     r0, [r4, #0x34]
     mov     r9, #1
 2:
     mov     r0, r5
@@ -22,6 +19,9 @@ effect_no_retreat:
     add     r9, r9, #1
     cmp     r9, #6
     blo     2b
+    bl      no_retreat_try_self_trap
+    cmp     r0, #0
+    beq     finish_move_event
     mov     r0, r5
     mov     r1, r8
     mov     r2, r8
@@ -42,3 +42,22 @@ effect_no_retreat:
     beq     finish_move_event
     bl      effect_set_fail
     b       finish_move_event
+
+/* Jaw Lock and other existing traps allow the boosts without consuming
+ * No Retreat. Only mark it used when it applies its own trap. */
+.pushsection .text.unified_messages, "ax", %progbits
+.subsection 1
+no_retreat_try_self_trap:
+    push    {r4, lr}
+    mov     r0, r5
+    mov     r1, r8
+    bl      LOOK_UP_BATTLER
+    mov     r1, #FINAL_SICK_TRAP
+    bl      CHECK_BATTLER_STATUS
+    cmp     r0, #0
+    movne   r0, #0
+    moveq   r0, #1
+    streq   r0, [r4, #0x1c]
+    streq   r0, [r4, #0x34]
+    pop     {r4, pc}
+.popsection

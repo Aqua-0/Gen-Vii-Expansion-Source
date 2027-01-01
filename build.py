@@ -77,6 +77,7 @@ def build_code(dump, original, profile, update_code=None, check=False):
     code = bytearray(retail)
     patch_units(code, 'code', original, profile)
     tables.install(code, ROOT/'executable', target['tables'])
+    tables.install_mega_sources(code, dump/'RomFS', target['tables'])
     check_layeredfs(retail, code, target['layeredfs'])
     expected = checks['original' if original else 'home_sha']
     if check and sha(code) != expected:
